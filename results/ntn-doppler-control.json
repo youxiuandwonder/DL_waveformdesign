@@ -1,0 +1,509 @@
+{
+  "passed": true,
+  "maximum_matrix_path_difference": 1.159106867033638e-15,
+  "upstream_commit": "ab6adf60809e98d3a1127de1934c6933075bff45",
+  "summary": {
+    "short_delay": {
+      "cp": {
+        "original": {
+          "diagonal": 0.24430338541666666,
+          "within_block": 0.05712890625,
+          "full": 0.057047526041666664
+        },
+        "nominal_doppler_removed": {
+          "diagonal": 0.049235026041666664,
+          "within_block": 0.049153645833333336,
+          "full": 0.04931640625
+        }
+      },
+      "cos1_neg_010": {
+        "original": {
+          "diagonal": 0.23445638020833337,
+          "within_block": 0.056070963541666664,
+          "full": 0.056233723958333336
+        },
+        "nominal_doppler_removed": {
+          "diagonal": 0.048665364583333336,
+          "within_block": 0.048909505208333336,
+          "full": 0.048665364583333336
+        }
+      }
+    },
+    "long_delay": {
+      "cp": {
+        "original": {
+          "diagonal": 0.3186848958333333,
+          "within_block": 0.08357747395833334,
+          "full": 0.04150390624999999
+        },
+        "nominal_doppler_removed": {
+          "diagonal": 0.09692382812499999,
+          "within_block": 0.06461588541666666,
+          "full": 0.023193359375000003
+        }
+      },
+      "cos1_neg_010": {
+        "original": {
+          "diagonal": 0.3154296875,
+          "within_block": 0.08341471354166667,
+          "full": 0.042399088541666664
+        },
+        "nominal_doppler_removed": {
+          "diagonal": 0.093017578125,
+          "within_block": 0.06266276041666666,
+          "full": 0.021565755208333332
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "family": "short_delay",
+      "seed": 430000,
+      "symbol_count": 3072,
+      "openntn_parameters": {
+        "sample_rate_hz": 480000.0,
+        "carrier_hz": 2000000000.0,
+        "delay_spread_s": 1e-07,
+        "height_m": 600000.0,
+        "elevation_deg": 50.0,
+        "terminal_speed_mps": 0.0,
+        "num_samples": 80,
+        "seed": 430000,
+        "model": "A",
+        "backend": "openntn21",
+        "satellite_doppler_hz": 12000.0
+      },
+      "openntn_source": {
+        "openntn": "2.1.0",
+        "sionna": "2.0.1",
+        "torch": "2.9.1+cpu",
+        "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+        "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+        "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+        "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+        "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+        "tap_dtype": "complex128"
+      },
+      "ser": {
+        "cp": {
+          "original": {
+            "diagonal": 0.3896484375,
+            "within_block": 0.22493489583333334,
+            "full": 0.22526041666666666
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.19694010416666666,
+            "within_block": 0.19661458333333334,
+            "full": 0.197265625
+          }
+        },
+        "cos1_neg_010": {
+          "original": {
+            "diagonal": 0.3795572916666667,
+            "within_block": 0.22135416666666666,
+            "full": 0.2216796875
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.19466145833333334,
+            "within_block": 0.19563802083333334,
+            "full": 0.19466145833333334
+          }
+        }
+      },
+      "maximum_matrix_path_difference": 3.1401849173675503e-16
+    },
+    {
+      "family": "short_delay",
+      "seed": 430001,
+      "symbol_count": 3072,
+      "openntn_parameters": {
+        "sample_rate_hz": 480000.0,
+        "carrier_hz": 2000000000.0,
+        "delay_spread_s": 1e-07,
+        "height_m": 600000.0,
+        "elevation_deg": 50.0,
+        "terminal_speed_mps": 0.0,
+        "num_samples": 80,
+        "seed": 430001,
+        "model": "A",
+        "backend": "openntn21",
+        "satellite_doppler_hz": 12000.0
+      },
+      "openntn_source": {
+        "openntn": "2.1.0",
+        "sionna": "2.0.1",
+        "torch": "2.9.1+cpu",
+        "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+        "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+        "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+        "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+        "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+        "tap_dtype": "complex128"
+      },
+      "ser": {
+        "cp": {
+          "original": {
+            "diagonal": 0.19270833333333334,
+            "within_block": 0.0,
+            "full": 0.0
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.0,
+            "within_block": 0.0,
+            "full": 0.0
+          }
+        },
+        "cos1_neg_010": {
+          "original": {
+            "diagonal": 0.181640625,
+            "within_block": 0.0,
+            "full": 0.0
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.0,
+            "within_block": 0.0,
+            "full": 0.0
+          }
+        }
+      },
+      "maximum_matrix_path_difference": 8.95090418262362e-16
+    },
+    {
+      "family": "short_delay",
+      "seed": 430002,
+      "symbol_count": 3072,
+      "openntn_parameters": {
+        "sample_rate_hz": 480000.0,
+        "carrier_hz": 2000000000.0,
+        "delay_spread_s": 1e-07,
+        "height_m": 600000.0,
+        "elevation_deg": 50.0,
+        "terminal_speed_mps": 0.0,
+        "num_samples": 80,
+        "seed": 430002,
+        "model": "A",
+        "backend": "openntn21",
+        "satellite_doppler_hz": 12000.0
+      },
+      "openntn_source": {
+        "openntn": "2.1.0",
+        "sionna": "2.0.1",
+        "torch": "2.9.1+cpu",
+        "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+        "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+        "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+        "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+        "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+        "tap_dtype": "complex128"
+      },
+      "ser": {
+        "cp": {
+          "original": {
+            "diagonal": 0.21256510416666666,
+            "within_block": 0.0035807291666666665,
+            "full": 0.0029296875
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.0,
+            "within_block": 0.0,
+            "full": 0.0
+          }
+        },
+        "cos1_neg_010": {
+          "original": {
+            "diagonal": 0.20540364583333334,
+            "within_block": 0.0029296875,
+            "full": 0.0032552083333333335
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.0,
+            "within_block": 0.0,
+            "full": 0.0
+          }
+        }
+      },
+      "maximum_matrix_path_difference": 6.753223014464258e-16
+    },
+    {
+      "family": "short_delay",
+      "seed": 430003,
+      "symbol_count": 3072,
+      "openntn_parameters": {
+        "sample_rate_hz": 480000.0,
+        "carrier_hz": 2000000000.0,
+        "delay_spread_s": 1e-07,
+        "height_m": 600000.0,
+        "elevation_deg": 50.0,
+        "terminal_speed_mps": 0.0,
+        "num_samples": 80,
+        "seed": 430003,
+        "model": "A",
+        "backend": "openntn21",
+        "satellite_doppler_hz": 12000.0
+      },
+      "openntn_source": {
+        "openntn": "2.1.0",
+        "sionna": "2.0.1",
+        "torch": "2.9.1+cpu",
+        "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+        "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+        "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+        "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+        "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+        "tap_dtype": "complex128"
+      },
+      "ser": {
+        "cp": {
+          "original": {
+            "diagonal": 0.18229166666666666,
+            "within_block": 0.0,
+            "full": 0.0
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.0,
+            "within_block": 0.0,
+            "full": 0.0
+          }
+        },
+        "cos1_neg_010": {
+          "original": {
+            "diagonal": 0.17122395833333334,
+            "within_block": 0.0,
+            "full": 0.0
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.0,
+            "within_block": 0.0,
+            "full": 0.0
+          }
+        }
+      },
+      "maximum_matrix_path_difference": 9.930136612989092e-16
+    },
+    {
+      "family": "long_delay",
+      "seed": 431000,
+      "symbol_count": 3072,
+      "openntn_parameters": {
+        "sample_rate_hz": 480000.0,
+        "carrier_hz": 2000000000.0,
+        "delay_spread_s": 1e-05,
+        "height_m": 600000.0,
+        "elevation_deg": 50.0,
+        "terminal_speed_mps": 0.0,
+        "num_samples": 80,
+        "seed": 431000,
+        "model": "A",
+        "backend": "openntn21",
+        "satellite_doppler_hz": 12000.0
+      },
+      "openntn_source": {
+        "openntn": "2.1.0",
+        "sionna": "2.0.1",
+        "torch": "2.9.1+cpu",
+        "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+        "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+        "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+        "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+        "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+        "tap_dtype": "complex128"
+      },
+      "ser": {
+        "cp": {
+          "original": {
+            "diagonal": 0.3212890625,
+            "within_block": 0.13704427083333334,
+            "full": 0.030924479166666668
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.23307291666666666,
+            "within_block": 0.14322916666666666,
+            "full": 0.028971354166666668
+          }
+        },
+        "cos1_neg_010": {
+          "original": {
+            "diagonal": 0.3173828125,
+            "within_block": 0.13802083333333334,
+            "full": 0.031901041666666664
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.22623697916666666,
+            "within_block": 0.1416015625,
+            "full": 0.027994791666666668
+          }
+        }
+      },
+      "maximum_matrix_path_difference": 7.021666937153402e-16
+    },
+    {
+      "family": "long_delay",
+      "seed": 431001,
+      "symbol_count": 3072,
+      "openntn_parameters": {
+        "sample_rate_hz": 480000.0,
+        "carrier_hz": 2000000000.0,
+        "delay_spread_s": 1e-05,
+        "height_m": 600000.0,
+        "elevation_deg": 50.0,
+        "terminal_speed_mps": 0.0,
+        "num_samples": 80,
+        "seed": 431001,
+        "model": "A",
+        "backend": "openntn21",
+        "satellite_doppler_hz": 12000.0
+      },
+      "openntn_source": {
+        "openntn": "2.1.0",
+        "sionna": "2.0.1",
+        "torch": "2.9.1+cpu",
+        "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+        "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+        "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+        "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+        "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+        "tap_dtype": "complex128"
+      },
+      "ser": {
+        "cp": {
+          "original": {
+            "diagonal": 0.3271484375,
+            "within_block": 0.0615234375,
+            "full": 0.027669270833333332
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.0546875,
+            "within_block": 0.0341796875,
+            "full": 0.008138020833333334
+          }
+        },
+        "cos1_neg_010": {
+          "original": {
+            "diagonal": 0.3307291666666667,
+            "within_block": 0.060221354166666664,
+            "full": 0.029947916666666668
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.051106770833333336,
+            "within_block": 0.031901041666666664,
+            "full": 0.006510416666666667
+          }
+        }
+      },
+      "maximum_matrix_path_difference": 1.159106867033638e-15
+    },
+    {
+      "family": "long_delay",
+      "seed": 431002,
+      "symbol_count": 3072,
+      "openntn_parameters": {
+        "sample_rate_hz": 480000.0,
+        "carrier_hz": 2000000000.0,
+        "delay_spread_s": 1e-05,
+        "height_m": 600000.0,
+        "elevation_deg": 50.0,
+        "terminal_speed_mps": 0.0,
+        "num_samples": 80,
+        "seed": 431002,
+        "model": "A",
+        "backend": "openntn21",
+        "satellite_doppler_hz": 12000.0
+      },
+      "openntn_source": {
+        "openntn": "2.1.0",
+        "sionna": "2.0.1",
+        "torch": "2.9.1+cpu",
+        "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+        "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+        "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+        "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+        "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+        "tap_dtype": "complex128"
+      },
+      "ser": {
+        "cp": {
+          "original": {
+            "diagonal": 0.328125,
+            "within_block": 0.10091145833333333,
+            "full": 0.08235677083333333
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.08203125,
+            "within_block": 0.06640625,
+            "full": 0.047200520833333336
+          }
+        },
+        "cos1_neg_010": {
+          "original": {
+            "diagonal": 0.3271484375,
+            "within_block": 0.10026041666666667,
+            "full": 0.08365885416666667
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.076171875,
+            "within_block": 0.0625,
+            "full": 0.043619791666666664
+          }
+        }
+      },
+      "maximum_matrix_path_difference": 7.771561172376096e-16
+    },
+    {
+      "family": "long_delay",
+      "seed": 431003,
+      "symbol_count": 3072,
+      "openntn_parameters": {
+        "sample_rate_hz": 480000.0,
+        "carrier_hz": 2000000000.0,
+        "delay_spread_s": 1e-05,
+        "height_m": 600000.0,
+        "elevation_deg": 50.0,
+        "terminal_speed_mps": 0.0,
+        "num_samples": 80,
+        "seed": 431003,
+        "model": "A",
+        "backend": "openntn21",
+        "satellite_doppler_hz": 12000.0
+      },
+      "openntn_source": {
+        "openntn": "2.1.0",
+        "sionna": "2.0.1",
+        "torch": "2.9.1+cpu",
+        "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+        "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+        "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+        "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+        "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+        "tap_dtype": "complex128"
+      },
+      "ser": {
+        "cp": {
+          "original": {
+            "diagonal": 0.2981770833333333,
+            "within_block": 0.034830729166666664,
+            "full": 0.025065104166666668
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.017903645833333332,
+            "within_block": 0.0146484375,
+            "full": 0.008463541666666666
+          }
+        },
+        "cos1_neg_010": {
+          "original": {
+            "diagonal": 0.2864583333333333,
+            "within_block": 0.03515625,
+            "full": 0.024088541666666668
+          },
+          "nominal_doppler_removed": {
+            "diagonal": 0.0185546875,
+            "within_block": 0.0146484375,
+            "full": 0.008138020833333334
+          }
+        }
+      },
+      "maximum_matrix_path_difference": 6.280369834735101e-16
+    }
+  ]
+}

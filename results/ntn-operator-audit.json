@@ -1,0 +1,2288 @@
+{
+  "frame": {
+    "n": 16,
+    "cp": 4,
+    "active": [
+      -4,
+      -3,
+      -2,
+      -1,
+      1,
+      2,
+      3,
+      4
+    ],
+    "blocks": 4
+  },
+  "upstream_revision": "ab6adf60809e98d3a1127de1934c6933075bff45",
+  "absolute_tolerance": 2e-13,
+  "tx": {
+    "shape": [
+      20,
+      9
+    ],
+    "reflection_even_zero_mean_dimension": 9,
+    "direction_gram_residual_max_abs": 1.0658141036401503e-14,
+    "expected_energy_per_block": 8,
+    "expected_energy_per_frame": 32,
+    "registration_cases": "four individual modes at 0.12 and one joint vector (0.10, -0.05, 0.03, 0.02)",
+    "factor_checks": {
+      "1": {
+        "upstream_synthesis_max_abs": 8.326672684688674e-17,
+        "decimation_max_abs": 0.0,
+        "base_grid_expected_frame_energy_abs_error": 7.105427357601002e-15
+      },
+      "2": {
+        "upstream_synthesis_max_abs": 1.0007415106216804e-16,
+        "decimation_max_abs": 0.0,
+        "base_grid_expected_frame_energy_abs_error": 7.105427357601002e-15
+      },
+      "4": {
+        "upstream_synthesis_max_abs": 1.5515838457795457e-16,
+        "decimation_max_abs": 0.0,
+        "base_grid_expected_frame_energy_abs_error": 7.105427357601002e-15
+      },
+      "8": {
+        "upstream_synthesis_max_abs": 1.5515838457795457e-16,
+        "decimation_max_abs": 0.0,
+        "base_grid_expected_frame_energy_abs_error": 7.105427357601002e-15
+      }
+    },
+    "atoms": [
+      {
+        "mode": 1,
+        "physical_meaning": "CP-inclusive log-amplitude cosine harmonic 1",
+        "structure": "real Hermitian diagonal generator",
+        "unitary": false,
+        "adjoint_residual_max_abs": 0.0,
+        "gram_minus_identity_max_abs": 0.9755282581475768,
+        "native_execution": {
+          "class": "diagonal",
+          "per_block_work": "O(L)"
+        }
+      },
+      {
+        "mode": 2,
+        "physical_meaning": "CP-inclusive log-amplitude cosine harmonic 2",
+        "structure": "real Hermitian diagonal generator",
+        "unitary": false,
+        "adjoint_residual_max_abs": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "diagonal",
+          "per_block_work": "O(L)"
+        }
+      },
+      {
+        "mode": 3,
+        "physical_meaning": "CP-inclusive log-amplitude cosine harmonic 3",
+        "structure": "real Hermitian diagonal generator",
+        "unitary": false,
+        "adjoint_residual_max_abs": 0.0,
+        "gram_minus_identity_max_abs": 0.9755282581475773,
+        "native_execution": {
+          "class": "diagonal",
+          "per_block_work": "O(L)"
+        }
+      },
+      {
+        "mode": 4,
+        "physical_meaning": "CP-inclusive log-amplitude cosine harmonic 4",
+        "structure": "real Hermitian diagonal generator",
+        "unitary": false,
+        "adjoint_residual_max_abs": 0.0,
+        "gram_minus_identity_max_abs": 0.9045084971874751,
+        "native_execution": {
+          "class": "diagonal",
+          "per_block_work": "O(L)"
+        }
+      },
+      {
+        "mode": 5,
+        "physical_meaning": "CP-inclusive log-amplitude cosine harmonic 5",
+        "structure": "real Hermitian diagonal generator",
+        "unitary": false,
+        "adjoint_residual_max_abs": 0.0,
+        "gram_minus_identity_max_abs": 0.5000000000000021,
+        "native_execution": {
+          "class": "diagonal",
+          "per_block_work": "O(L)"
+        }
+      },
+      {
+        "mode": 6,
+        "physical_meaning": "CP-inclusive log-amplitude cosine harmonic 6",
+        "structure": "real Hermitian diagonal generator",
+        "unitary": false,
+        "adjoint_residual_max_abs": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "diagonal",
+          "per_block_work": "O(L)"
+        }
+      },
+      {
+        "mode": 7,
+        "physical_meaning": "CP-inclusive log-amplitude cosine harmonic 7",
+        "structure": "real Hermitian diagonal generator",
+        "unitary": false,
+        "adjoint_residual_max_abs": 0.0,
+        "gram_minus_identity_max_abs": 0.9755282581475775,
+        "native_execution": {
+          "class": "diagonal",
+          "per_block_work": "O(L)"
+        }
+      },
+      {
+        "mode": 8,
+        "physical_meaning": "CP-inclusive log-amplitude cosine harmonic 8",
+        "structure": "real Hermitian diagonal generator",
+        "unitary": false,
+        "adjoint_residual_max_abs": 0.0,
+        "gram_minus_identity_max_abs": 0.9045084971874748,
+        "native_execution": {
+          "class": "diagonal",
+          "per_block_work": "O(L)"
+        }
+      },
+      {
+        "mode": 9,
+        "physical_meaning": "CP-inclusive log-amplitude cosine harmonic 9",
+        "structure": "real Hermitian diagonal generator",
+        "unitary": false,
+        "adjoint_residual_max_abs": 0.0,
+        "gram_minus_identity_max_abs": 0.9755282581475777,
+        "native_execution": {
+          "class": "diagonal",
+          "per_block_work": "O(L)"
+        }
+      }
+    ]
+  },
+  "rx": {
+    "shape": [
+      105,
+      32,
+      32
+    ],
+    "every_output_input_pair_covered_exactly_once": true,
+    "arbitrary_complex_operator_reconstruction_max_abs": 0.0,
+    "dictionary_gram_residual_max_abs": 0.0,
+    "reference_dense_matrix_vector_work": "O(d^2)",
+    "atoms": [
+      {
+        "index": 0,
+        "source_minus_output_offset": [
+          0,
+          0
+        ],
+        "physical_meaning": "retain the same block and active-bin index",
+        "structure": "identity permutation",
+        "rank": 32,
+        "unitary": true,
+        "adjoint_atom_index": 0,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 0.0,
+        "native_execution": {
+          "class": "diagonal",
+          "supported_readouts": 32,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 1,
+        "source_minus_output_offset": [
+          0,
+          1
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 28,
+        "unitary": false,
+        "adjoint_atom_index": 2,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 28,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 2,
+        "source_minus_output_offset": [
+          0,
+          -1
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 28,
+        "unitary": false,
+        "adjoint_atom_index": 1,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 28,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 3,
+        "source_minus_output_offset": [
+          1,
+          0
+        ],
+        "physical_meaning": "read the same active bin from a different block for ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 24,
+        "unitary": false,
+        "adjoint_atom_index": 4,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 24,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 4,
+        "source_minus_output_offset": [
+          -1,
+          0
+        ],
+        "physical_meaning": "read the same active bin from a different block for ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 24,
+        "unitary": false,
+        "adjoint_atom_index": 3,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 24,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 5,
+        "source_minus_output_offset": [
+          1,
+          1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 21,
+        "unitary": false,
+        "adjoint_atom_index": 8,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 21,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 6,
+        "source_minus_output_offset": [
+          1,
+          -1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 21,
+        "unitary": false,
+        "adjoint_atom_index": 7,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 21,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 7,
+        "source_minus_output_offset": [
+          -1,
+          1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 21,
+        "unitary": false,
+        "adjoint_atom_index": 6,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 21,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 8,
+        "source_minus_output_offset": [
+          -1,
+          -1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 21,
+        "unitary": false,
+        "adjoint_atom_index": 5,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 21,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 9,
+        "source_minus_output_offset": [
+          0,
+          2
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 24,
+        "unitary": false,
+        "adjoint_atom_index": 10,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 24,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 10,
+        "source_minus_output_offset": [
+          0,
+          -2
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 24,
+        "unitary": false,
+        "adjoint_atom_index": 9,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 24,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 11,
+        "source_minus_output_offset": [
+          2,
+          0
+        ],
+        "physical_meaning": "read the same active bin from a different block for ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 16,
+        "unitary": false,
+        "adjoint_atom_index": 12,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 16,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 12,
+        "source_minus_output_offset": [
+          -2,
+          0
+        ],
+        "physical_meaning": "read the same active bin from a different block for ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 16,
+        "unitary": false,
+        "adjoint_atom_index": 11,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 16,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 13,
+        "source_minus_output_offset": [
+          1,
+          2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 18,
+        "unitary": false,
+        "adjoint_atom_index": 16,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 18,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 14,
+        "source_minus_output_offset": [
+          1,
+          -2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 18,
+        "unitary": false,
+        "adjoint_atom_index": 15,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 18,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 15,
+        "source_minus_output_offset": [
+          -1,
+          2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 18,
+        "unitary": false,
+        "adjoint_atom_index": 14,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 18,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 16,
+        "source_minus_output_offset": [
+          -1,
+          -2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 18,
+        "unitary": false,
+        "adjoint_atom_index": 13,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 18,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 17,
+        "source_minus_output_offset": [
+          2,
+          1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 14,
+        "unitary": false,
+        "adjoint_atom_index": 20,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 14,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 18,
+        "source_minus_output_offset": [
+          2,
+          -1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 14,
+        "unitary": false,
+        "adjoint_atom_index": 19,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 14,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 19,
+        "source_minus_output_offset": [
+          -2,
+          1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 14,
+        "unitary": false,
+        "adjoint_atom_index": 18,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 14,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 20,
+        "source_minus_output_offset": [
+          -2,
+          -1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 14,
+        "unitary": false,
+        "adjoint_atom_index": 17,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 14,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 21,
+        "source_minus_output_offset": [
+          2,
+          2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 12,
+        "unitary": false,
+        "adjoint_atom_index": 24,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 12,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 22,
+        "source_minus_output_offset": [
+          2,
+          -2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 12,
+        "unitary": false,
+        "adjoint_atom_index": 23,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 12,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 23,
+        "source_minus_output_offset": [
+          -2,
+          2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 12,
+        "unitary": false,
+        "adjoint_atom_index": 22,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 12,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 24,
+        "source_minus_output_offset": [
+          -2,
+          -2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 12,
+        "unitary": false,
+        "adjoint_atom_index": 21,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 12,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 25,
+        "source_minus_output_offset": [
+          0,
+          3
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 20,
+        "unitary": false,
+        "adjoint_atom_index": 26,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 20,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 26,
+        "source_minus_output_offset": [
+          0,
+          -3
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 20,
+        "unitary": false,
+        "adjoint_atom_index": 25,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 20,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 27,
+        "source_minus_output_offset": [
+          3,
+          0
+        ],
+        "physical_meaning": "read the same active bin from a different block for ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 8,
+        "unitary": false,
+        "adjoint_atom_index": 28,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 8,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 28,
+        "source_minus_output_offset": [
+          -3,
+          0
+        ],
+        "physical_meaning": "read the same active bin from a different block for ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 8,
+        "unitary": false,
+        "adjoint_atom_index": 27,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 8,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 29,
+        "source_minus_output_offset": [
+          1,
+          3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 15,
+        "unitary": false,
+        "adjoint_atom_index": 32,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 15,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 30,
+        "source_minus_output_offset": [
+          1,
+          -3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 15,
+        "unitary": false,
+        "adjoint_atom_index": 31,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 15,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 31,
+        "source_minus_output_offset": [
+          -1,
+          3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 15,
+        "unitary": false,
+        "adjoint_atom_index": 30,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 15,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 32,
+        "source_minus_output_offset": [
+          -1,
+          -3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 15,
+        "unitary": false,
+        "adjoint_atom_index": 29,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 15,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 33,
+        "source_minus_output_offset": [
+          3,
+          1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 7,
+        "unitary": false,
+        "adjoint_atom_index": 36,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 7,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 34,
+        "source_minus_output_offset": [
+          3,
+          -1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 7,
+        "unitary": false,
+        "adjoint_atom_index": 35,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 7,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 35,
+        "source_minus_output_offset": [
+          -3,
+          1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 7,
+        "unitary": false,
+        "adjoint_atom_index": 34,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 7,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 36,
+        "source_minus_output_offset": [
+          -3,
+          -1
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 7,
+        "unitary": false,
+        "adjoint_atom_index": 33,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 7,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 37,
+        "source_minus_output_offset": [
+          2,
+          3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 10,
+        "unitary": false,
+        "adjoint_atom_index": 40,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 10,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 38,
+        "source_minus_output_offset": [
+          2,
+          -3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 10,
+        "unitary": false,
+        "adjoint_atom_index": 39,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 10,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 39,
+        "source_minus_output_offset": [
+          -2,
+          3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 10,
+        "unitary": false,
+        "adjoint_atom_index": 38,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 10,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 40,
+        "source_minus_output_offset": [
+          -2,
+          -3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 10,
+        "unitary": false,
+        "adjoint_atom_index": 37,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 10,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 41,
+        "source_minus_output_offset": [
+          3,
+          2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 44,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 42,
+        "source_minus_output_offset": [
+          3,
+          -2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 43,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 43,
+        "source_minus_output_offset": [
+          -3,
+          2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 42,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 44,
+        "source_minus_output_offset": [
+          -3,
+          -2
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 41,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 45,
+        "source_minus_output_offset": [
+          3,
+          3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 5,
+        "unitary": false,
+        "adjoint_atom_index": 48,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 5,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 46,
+        "source_minus_output_offset": [
+          3,
+          -3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 5,
+        "unitary": false,
+        "adjoint_atom_index": 47,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 5,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 47,
+        "source_minus_output_offset": [
+          -3,
+          3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 5,
+        "unitary": false,
+        "adjoint_atom_index": 46,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 5,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 48,
+        "source_minus_output_offset": [
+          -3,
+          -3
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 5,
+        "unitary": false,
+        "adjoint_atom_index": 45,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 5,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 49,
+        "source_minus_output_offset": [
+          0,
+          4
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 16,
+        "unitary": false,
+        "adjoint_atom_index": 50,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 16,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 50,
+        "source_minus_output_offset": [
+          0,
+          -4
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 16,
+        "unitary": false,
+        "adjoint_atom_index": 49,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 16,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 51,
+        "source_minus_output_offset": [
+          1,
+          4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 12,
+        "unitary": false,
+        "adjoint_atom_index": 54,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 12,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 52,
+        "source_minus_output_offset": [
+          1,
+          -4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 12,
+        "unitary": false,
+        "adjoint_atom_index": 53,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 12,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 53,
+        "source_minus_output_offset": [
+          -1,
+          4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 12,
+        "unitary": false,
+        "adjoint_atom_index": 52,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 12,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 54,
+        "source_minus_output_offset": [
+          -1,
+          -4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 12,
+        "unitary": false,
+        "adjoint_atom_index": 51,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 12,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 55,
+        "source_minus_output_offset": [
+          2,
+          4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 8,
+        "unitary": false,
+        "adjoint_atom_index": 58,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 8,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 56,
+        "source_minus_output_offset": [
+          2,
+          -4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 8,
+        "unitary": false,
+        "adjoint_atom_index": 57,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 8,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 57,
+        "source_minus_output_offset": [
+          -2,
+          4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 8,
+        "unitary": false,
+        "adjoint_atom_index": 56,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 8,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 58,
+        "source_minus_output_offset": [
+          -2,
+          -4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 8,
+        "unitary": false,
+        "adjoint_atom_index": 55,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 8,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 59,
+        "source_minus_output_offset": [
+          3,
+          4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 4,
+        "unitary": false,
+        "adjoint_atom_index": 62,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 4,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 60,
+        "source_minus_output_offset": [
+          3,
+          -4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 4,
+        "unitary": false,
+        "adjoint_atom_index": 61,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 4,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 61,
+        "source_minus_output_offset": [
+          -3,
+          4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 4,
+        "unitary": false,
+        "adjoint_atom_index": 60,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 4,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 62,
+        "source_minus_output_offset": [
+          -3,
+          -4
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 4,
+        "unitary": false,
+        "adjoint_atom_index": 59,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 4,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 63,
+        "source_minus_output_offset": [
+          0,
+          5
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 12,
+        "unitary": false,
+        "adjoint_atom_index": 64,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 12,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 64,
+        "source_minus_output_offset": [
+          0,
+          -5
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 12,
+        "unitary": false,
+        "adjoint_atom_index": 63,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 12,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 65,
+        "source_minus_output_offset": [
+          1,
+          5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 9,
+        "unitary": false,
+        "adjoint_atom_index": 68,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 9,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 66,
+        "source_minus_output_offset": [
+          1,
+          -5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 9,
+        "unitary": false,
+        "adjoint_atom_index": 67,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 9,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 67,
+        "source_minus_output_offset": [
+          -1,
+          5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 9,
+        "unitary": false,
+        "adjoint_atom_index": 66,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 9,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 68,
+        "source_minus_output_offset": [
+          -1,
+          -5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 9,
+        "unitary": false,
+        "adjoint_atom_index": 65,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 9,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 69,
+        "source_minus_output_offset": [
+          2,
+          5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 72,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 70,
+        "source_minus_output_offset": [
+          2,
+          -5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 71,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 71,
+        "source_minus_output_offset": [
+          -2,
+          5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 70,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 72,
+        "source_minus_output_offset": [
+          -2,
+          -5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 69,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 73,
+        "source_minus_output_offset": [
+          3,
+          5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 3,
+        "unitary": false,
+        "adjoint_atom_index": 76,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 3,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 74,
+        "source_minus_output_offset": [
+          3,
+          -5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 3,
+        "unitary": false,
+        "adjoint_atom_index": 75,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 3,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 75,
+        "source_minus_output_offset": [
+          -3,
+          5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 3,
+        "unitary": false,
+        "adjoint_atom_index": 74,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 3,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 76,
+        "source_minus_output_offset": [
+          -3,
+          -5
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 3,
+        "unitary": false,
+        "adjoint_atom_index": 73,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 3,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 77,
+        "source_minus_output_offset": [
+          0,
+          6
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 8,
+        "unitary": false,
+        "adjoint_atom_index": 78,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 8,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 78,
+        "source_minus_output_offset": [
+          0,
+          -6
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 8,
+        "unitary": false,
+        "adjoint_atom_index": 77,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 8,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 79,
+        "source_minus_output_offset": [
+          1,
+          6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 82,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 80,
+        "source_minus_output_offset": [
+          1,
+          -6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 81,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 81,
+        "source_minus_output_offset": [
+          -1,
+          6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 80,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 82,
+        "source_minus_output_offset": [
+          -1,
+          -6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 6,
+        "unitary": false,
+        "adjoint_atom_index": 79,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 6,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 83,
+        "source_minus_output_offset": [
+          2,
+          6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 4,
+        "unitary": false,
+        "adjoint_atom_index": 86,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 4,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 84,
+        "source_minus_output_offset": [
+          2,
+          -6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 4,
+        "unitary": false,
+        "adjoint_atom_index": 85,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 4,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 85,
+        "source_minus_output_offset": [
+          -2,
+          6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 4,
+        "unitary": false,
+        "adjoint_atom_index": 84,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 4,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 86,
+        "source_minus_output_offset": [
+          -2,
+          -6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 4,
+        "unitary": false,
+        "adjoint_atom_index": 83,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 4,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 87,
+        "source_minus_output_offset": [
+          3,
+          6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 2,
+        "unitary": false,
+        "adjoint_atom_index": 90,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 2,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 88,
+        "source_minus_output_offset": [
+          3,
+          -6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 2,
+        "unitary": false,
+        "adjoint_atom_index": 89,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 2,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 89,
+        "source_minus_output_offset": [
+          -3,
+          6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 2,
+        "unitary": false,
+        "adjoint_atom_index": 88,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 2,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 90,
+        "source_minus_output_offset": [
+          -3,
+          -6
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 2,
+        "unitary": false,
+        "adjoint_atom_index": 87,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 2,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 91,
+        "source_minus_output_offset": [
+          0,
+          7
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 4,
+        "unitary": false,
+        "adjoint_atom_index": 92,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 4,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 92,
+        "source_minus_output_offset": [
+          0,
+          -7
+        ],
+        "physical_meaning": "read a within-block active-bin neighbor for ICI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 4,
+        "unitary": false,
+        "adjoint_atom_index": 91,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 4,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 93,
+        "source_minus_output_offset": [
+          1,
+          7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 3,
+        "unitary": false,
+        "adjoint_atom_index": 96,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 3,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 94,
+        "source_minus_output_offset": [
+          1,
+          -7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 3,
+        "unitary": false,
+        "adjoint_atom_index": 95,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 3,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 95,
+        "source_minus_output_offset": [
+          -1,
+          7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 3,
+        "unitary": false,
+        "adjoint_atom_index": 94,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 3,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 96,
+        "source_minus_output_offset": [
+          -1,
+          -7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 3,
+        "unitary": false,
+        "adjoint_atom_index": 93,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 3,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 97,
+        "source_minus_output_offset": [
+          2,
+          7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 2,
+        "unitary": false,
+        "adjoint_atom_index": 100,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 2,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 98,
+        "source_minus_output_offset": [
+          2,
+          -7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 2,
+        "unitary": false,
+        "adjoint_atom_index": 99,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 2,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 99,
+        "source_minus_output_offset": [
+          -2,
+          7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 2,
+        "unitary": false,
+        "adjoint_atom_index": 98,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 2,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 100,
+        "source_minus_output_offset": [
+          -2,
+          -7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 2,
+        "unitary": false,
+        "adjoint_atom_index": 97,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 2,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 101,
+        "source_minus_output_offset": [
+          3,
+          7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 1,
+        "unitary": false,
+        "adjoint_atom_index": 104,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 1,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 102,
+        "source_minus_output_offset": [
+          3,
+          -7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 1,
+        "unitary": false,
+        "adjoint_atom_index": 103,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 1,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 103,
+        "source_minus_output_offset": [
+          -3,
+          7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 1,
+        "unitary": false,
+        "adjoint_atom_index": 102,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 1,
+          "work_with_dense_output": "O(d)"
+        }
+      },
+      {
+        "index": 104,
+        "source_minus_output_offset": [
+          -3,
+          -7
+        ],
+        "physical_meaning": "read a different active bin from a different block for frequency-selective ISI correction",
+        "structure": "partial isometry with coordinate projections",
+        "rank": 1,
+        "unitary": false,
+        "adjoint_atom_index": 101,
+        "adjoint_residual_max_abs": 0.0,
+        "inner_product_adjoint_abs_error": 0.0,
+        "gram_minus_identity_max_abs": 1.0,
+        "native_execution": {
+          "class": "sparse",
+          "supported_readouts": 1,
+          "work_with_dense_output": "O(d)"
+        }
+      }
+    ]
+  },
+  "global_phase_control": {
+    "physical_meaning": "rotate all complex samples or symbols by the same phase",
+    "structure": "scalar unit-modulus diagonal",
+    "phase_radians": 0.73,
+    "unitary": true,
+    "gram_minus_identity_max_abs": 0.0,
+    "native_execution": {
+      "class": "diagonal",
+      "work": "O(vector length)"
+    }
+  },
+  "alternate_grids_and_input_validation_passed": true,
+  "passed": true
+}

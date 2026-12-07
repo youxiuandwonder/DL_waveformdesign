@@ -1,0 +1,4908 @@
+{
+  "protocol": "docs/ntn-p0-scan.md",
+  "provenance": {
+    "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45",
+    "numpy_version": "2.5.5",
+    "resource_scan_sha256": "a073b4c5003e4ce77c4ffad87dc18aaae4368a4a1926f99802752e4ac13b3480",
+    "link_sha256": "522e91ddc183e008b11b0b13441bc53bae13bf9a70ea6e937f86da4321c2941b"
+  },
+  "configuration": {
+    "fft_size": 16,
+    "cp_samples": 4,
+    "active_subcarriers": [
+      -4,
+      -3,
+      -2,
+      -1,
+      1,
+      2,
+      3,
+      4
+    ],
+    "blocks": 4,
+    "frame_samples": 80,
+    "frame_symbols": 32,
+    "sample_rate_hz": 480000,
+    "occupied_edge_hz": 135000.0,
+    "time_noise_variance": 0.04,
+    "resource_seed": 320100,
+    "resource_frames": 64,
+    "resource_limits_db": {
+      "oob_increase": 0.25,
+      "papr_increase": 0.75,
+      "oversampling_convergence": 0.15
+    },
+    "numerical_tolerance": 1e-10,
+    "oversampled_energy_relative_tolerance": 1e-09,
+    "development_channels_per_scenario": 4,
+    "test_channels_per_scenario": 8,
+    "frames_per_channel": 96,
+    "bootstrap_draws": 10000,
+    "scenarios": {
+      "zero_doppler_short_delay": {
+        "satellite_doppler_hz": 0,
+        "delay_spread_s": 1e-07
+      },
+      "stress_doppler_short_delay": {
+        "satellite_doppler_hz": 12000,
+        "delay_spread_s": 1e-07
+      },
+      "zero_doppler_long_delay": {
+        "satellite_doppler_hz": 0,
+        "delay_spread_s": 1e-05
+      },
+      "stress_doppler_long_delay": {
+        "satellite_doppler_hz": 12000,
+        "delay_spread_s": 1e-05
+      }
+    }
+  },
+  "resource_screen": {
+    "cp": {
+      "coefficients": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_expected_frame_energy": 31.999999999999954,
+      "oversampling": [
+        {
+          "factor": 8,
+          "oob_db": -14.134555390072821,
+          "worst_block_papr_db": 9.08965779507471,
+          "expected_frame_energy": 31.99999999999997,
+          "max_parseval_relative_error": 3.4161800699512526e-16,
+          "max_decimation_absolute_error": 4.47545209131181e-16
+        },
+        {
+          "factor": 16,
+          "oob_db": -14.112707606251366,
+          "worst_block_papr_db": 9.089657645397173,
+          "expected_frame_energy": 31.999999999999986,
+          "max_parseval_relative_error": 4.0581749675500954e-16,
+          "max_decimation_absolute_error": 2.482534153247273e-16
+        }
+      ],
+      "oob_convergence_db": 0.021847783821455025,
+      "max_block_papr_convergence_db": 0.04094765919685006,
+      "oob_increase_vs_cp_db": 0.0,
+      "papr_increase_vs_cp_db": 0.0,
+      "checks": {
+        "sampled_energy": true,
+        "oversampled_energy": true,
+        "parseval": true,
+        "decimation": true,
+        "oob_convergence": true,
+        "papr_convergence": true,
+        "oob_limit": true,
+        "papr_limit": true
+      },
+      "eligible": true
+    },
+    "cos1_neg_005": {
+      "coefficients": [
+        -0.05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_expected_frame_energy": 32.00000000000001,
+      "oversampling": [
+        {
+          "factor": 8,
+          "oob_db": -14.46515742684926,
+          "worst_block_papr_db": 9.22889068931768,
+          "expected_frame_energy": 31.99999999999999,
+          "max_parseval_relative_error": 4.540479606002783e-16,
+          "max_decimation_absolute_error": 6.753223014464258e-16
+        },
+        {
+          "factor": 16,
+          "oob_db": -14.44324259398928,
+          "worst_block_papr_db": 9.22889056439479,
+          "expected_frame_energy": 32.000000000000014,
+          "max_parseval_relative_error": 4.246552754123812e-16,
+          "max_decimation_absolute_error": 4.577566798522237e-16
+        }
+      ],
+      "oob_convergence_db": 0.021914832859978972,
+      "max_block_papr_convergence_db": 0.04588067199825474,
+      "oob_increase_vs_cp_db": -0.3305349877379147,
+      "papr_increase_vs_cp_db": 0.13923291899761736,
+      "checks": {
+        "sampled_energy": true,
+        "oversampled_energy": true,
+        "parseval": true,
+        "decimation": true,
+        "oob_convergence": true,
+        "papr_convergence": true,
+        "oob_limit": true,
+        "papr_limit": true
+      },
+      "eligible": true
+    },
+    "cos1_neg_010": {
+      "coefficients": [
+        -0.1,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_expected_frame_energy": 32.000000000000014,
+      "oversampling": [
+        {
+          "factor": 8,
+          "oob_db": -14.774158367674692,
+          "worst_block_papr_db": 9.356467132440361,
+          "expected_frame_energy": 32.0,
+          "max_parseval_relative_error": 4.261986515395699e-16,
+          "max_decimation_absolute_error": 5.551115123125783e-16
+        },
+        {
+          "factor": 16,
+          "oob_db": -14.752395205488192,
+          "worst_block_papr_db": 9.356467028491029,
+          "expected_frame_energy": 32.0,
+          "max_parseval_relative_error": 4.697420396573501e-16,
+          "max_decimation_absolute_error": 4.531937299135076e-16
+        }
+      ],
+      "oob_convergence_db": 0.02176316218650065,
+      "max_block_papr_convergence_db": 0.04011926125339471,
+      "oob_increase_vs_cp_db": -0.6396875992368258,
+      "papr_increase_vs_cp_db": 0.2668093830938556,
+      "checks": {
+        "sampled_energy": true,
+        "oversampled_energy": true,
+        "parseval": true,
+        "decimation": true,
+        "oob_convergence": true,
+        "papr_convergence": true,
+        "oob_limit": true,
+        "papr_limit": true
+      },
+      "eligible": true
+    },
+    "cos1_pos_005": {
+      "coefficients": [
+        0.05,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sampled_expected_frame_energy": 32.000000000000014,
+      "oversampling": [
+        {
+          "factor": 8,
+          "oob_db": -13.790165623595811,
+          "worst_block_papr_db": 8.937628893398013,
+          "expected_frame_energy": 31.999999999999986,
+          "max_parseval_relative_error": 3.889135592367822e-16,
+          "max_decimation_absolute_error": 4.577566798522237e-16
+        },
+        {
+          "factor": 16,
+          "oob_db": -13.768562453550608,
+          "worst_block_papr_db": 8.937628714643735,
+          "expected_frame_energy": 32.0,
+          "max_parseval_relative_error": 4.169030684193099e-16,
+          "max_decimation_absolute_error": 3.376611507232129e-16
+        }
+      ],
+      "oob_convergence_db": 0.021603170045203512,
+      "max_block_papr_convergence_db": 0.10660911703898535,
+      "oob_increase_vs_cp_db": 0.34414515270075796,
+      "papr_increase_vs_cp_db": -0.15202893075343837,
+      "checks": {
+        "sampled_energy": true,
+        "oversampled_energy": true,
+        "parseval": true,
+        "decimation": true,
+        "oob_convergence": true,
+        "papr_convergence": true,
+        "oob_limit": false,
+        "papr_limit": true
+      },
+      "eligible": false
+    },
+    "cos2_neg_005": {
+      "coefficients": [
+        0.0,
+        -0.05,
+        0.0,
+        0.0
+      ],
+      "sampled_expected_frame_energy": 32.00000000000001,
+      "oversampling": [
+        {
+          "factor": 8,
+          "oob_db": -14.416808411824293,
+          "worst_block_papr_db": 9.089778284118108,
+          "expected_frame_energy": 31.999999999999986,
+          "max_parseval_relative_error": 3.359262448816705e-16,
+          "max_decimation_absolute_error": 6.661338147750939e-16
+        },
+        {
+          "factor": 16,
+          "oob_db": -14.393627432207953,
+          "worst_block_papr_db": 9.089607926828725,
+          "expected_frame_energy": 32.0,
+          "max_parseval_relative_error": 3.6896468783858884e-16,
+          "max_decimation_absolute_error": 4.440892098500626e-16
+        }
+      ],
+      "oob_convergence_db": 0.023180979616340025,
+      "max_block_papr_convergence_db": 0.046633252985497364,
+      "oob_increase_vs_cp_db": -0.2809198259565875,
+      "papr_increase_vs_cp_db": -4.971856844804279e-05,
+      "checks": {
+        "sampled_energy": true,
+        "oversampled_energy": true,
+        "parseval": true,
+        "decimation": true,
+        "oob_convergence": true,
+        "papr_convergence": true,
+        "oob_limit": true,
+        "papr_limit": true
+      },
+      "eligible": true
+    },
+    "cos12_neg_005": {
+      "coefficients": [
+        -0.05,
+        -0.05,
+        0.0,
+        0.0
+      ],
+      "sampled_expected_frame_energy": 31.999999999999993,
+      "oversampling": [
+        {
+          "factor": 8,
+          "oob_db": -14.738494183219366,
+          "worst_block_papr_db": 9.07943291943157,
+          "expected_frame_energy": 31.999999999999993,
+          "max_parseval_relative_error": 3.9062841178782687e-16,
+          "max_decimation_absolute_error": 4.47545209131181e-16
+        },
+        {
+          "factor": 16,
+          "oob_db": -14.715304591064784,
+          "worst_block_papr_db": 9.079282503765095,
+          "expected_frame_energy": 32.000000000000014,
+          "max_parseval_relative_error": 2.327171127581343e-16,
+          "max_decimation_absolute_error": 3.356589068483857e-16
+        }
+      ],
+      "oob_convergence_db": 0.023189592154581717,
+      "max_block_papr_convergence_db": 0.04582844837998401,
+      "oob_increase_vs_cp_db": -0.6025969848134185,
+      "papr_increase_vs_cp_db": -0.01037514163207831,
+      "checks": {
+        "sampled_energy": true,
+        "oversampled_energy": true,
+        "parseval": true,
+        "decimation": true,
+        "oob_convergence": true,
+        "papr_convergence": true,
+        "oob_limit": true,
+        "papr_limit": true
+      },
+      "eligible": true
+    },
+    "cos12_mixed": {
+      "coefficients": [
+        -0.1,
+        0.05,
+        0.0,
+        0.0
+      ],
+      "sampled_expected_frame_energy": 31.999999999999975,
+      "oversampling": [
+        {
+          "factor": 8,
+          "oob_db": -14.46027634880625,
+          "worst_block_papr_db": 9.537404029641452,
+          "expected_frame_energy": 31.99999999999999,
+          "max_parseval_relative_error": 3.3407036688770195e-16,
+          "max_decimation_absolute_error": 6.684427777288334e-16
+        },
+        {
+          "factor": 16,
+          "oob_db": -14.440090400072386,
+          "worst_block_papr_db": 9.53740391227334,
+          "expected_frame_energy": 32.000000000000014,
+          "max_parseval_relative_error": 4.3834051561798904e-16,
+          "max_decimation_absolute_error": 4.585390261307844e-16
+        }
+      ],
+      "oob_convergence_db": 0.02018594873386448,
+      "max_block_papr_convergence_db": 0.041597636827607865,
+      "oob_increase_vs_cp_db": -0.32738279382101965,
+      "papr_increase_vs_cp_db": 0.4477462668761678,
+      "checks": {
+        "sampled_energy": true,
+        "oversampled_energy": true,
+        "parseval": true,
+        "decimation": true,
+        "oob_convergence": true,
+        "papr_convergence": true,
+        "oob_limit": true,
+        "papr_limit": true
+      },
+      "eligible": true
+    }
+  },
+  "classical_static_control": {
+    "taps_real_imag": [
+      [
+        1.0,
+        0.0
+      ],
+      [
+        0.29,
+        0.17
+      ],
+      [
+        -0.11,
+        0.19
+      ]
+    ],
+    "matrix_max_absolute_error": 3.3335590258932494e-16,
+    "lmmse_max_absolute_error": {
+      "diagonal": 4.965068306494546e-16,
+      "within_block": 4.965068306494546e-16,
+      "full": 4.965068306494546e-16
+    },
+    "direct_forward_max_absolute_error": 6.661338147750939e-16,
+    "symbol_count": 3072,
+    "symbol_errors": {
+      "diagonal": 0,
+      "within_block": 0,
+      "full": 0
+    },
+    "ser": {
+      "diagonal": 0.0,
+      "within_block": 0.0,
+      "full": 0.0
+    }
+  },
+  "development": {
+    "pooled_ser": {
+      "cp": {
+        "diagonal": 0.16709391276041666,
+        "within_block": 0.06424967447916667,
+        "full": 0.049479166666666664
+      },
+      "cos1_neg_005": {
+        "diagonal": 0.164794921875,
+        "within_block": 0.06319173177083333,
+        "full": 0.04833984375
+      },
+      "cos1_neg_010": {
+        "diagonal": 0.1622314453125,
+        "within_block": 0.062459309895833336,
+        "full": 0.0478515625
+      },
+      "cos2_neg_005": {
+        "diagonal": 0.16835530598958334,
+        "within_block": 0.06418863932291667,
+        "full": 0.049051920572916664
+      },
+      "cos12_neg_005": {
+        "diagonal": 0.16507975260416666,
+        "within_block": 0.06296793619791667,
+        "full": 0.048360188802083336
+      },
+      "cos12_mixed": {
+        "diagonal": 0.16243489583333334,
+        "within_block": 0.06258138020833333,
+        "full": 0.04840087890625
+      }
+    },
+    "channels": [
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330000,
+        "symbol_seed": 340000,
+        "noise_seed": 350000,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330000,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "0b252d543283d5f61af8dbef1546623f4263b26226a0d69f0586509c6e64f858",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_005": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos2_neg_005": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos12_neg_005": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos12_mixed": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 7.447602459741819e-16,
+          "cos1_neg_005": 6.753223014464258e-16,
+          "cos1_neg_010": 1.0778315928076987e-15,
+          "cos2_neg_005": 7.021666937153402e-16,
+          "cos12_neg_005": 8.899114524108741e-16,
+          "cos12_mixed": 7.021666937153402e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330001,
+        "symbol_seed": 340001,
+        "noise_seed": 350001,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330001,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "a53f0b9bd8b080b9bd75ee98ced4bb7f1225deb4b64adfbc91da84ede177651a",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_005": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos2_neg_005": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos12_neg_005": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos12_mixed": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 5.978733960281817e-16,
+          "cos1_neg_005": 6.107803453188449e-16,
+          "cos1_neg_010": 4.577566798522237e-16,
+          "cos2_neg_005": 5.721958498152797e-16,
+          "cos12_neg_005": 4.965068306494546e-16,
+          "cos12_mixed": 4.742874840267547e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330002,
+        "symbol_seed": 340002,
+        "noise_seed": 350002,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330002,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "70a98ee838346aafedc998d52256f6c34c6b7d040b8848df8e8986fec2071459",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 6,
+            "within_block": 6,
+            "full": 6
+          },
+          "cos1_neg_005": {
+            "diagonal": 6,
+            "within_block": 5,
+            "full": 6
+          },
+          "cos1_neg_010": {
+            "diagonal": 6,
+            "within_block": 5,
+            "full": 5
+          },
+          "cos2_neg_005": {
+            "diagonal": 7,
+            "within_block": 6,
+            "full": 6
+          },
+          "cos12_neg_005": {
+            "diagonal": 7,
+            "within_block": 6,
+            "full": 6
+          },
+          "cos12_mixed": {
+            "diagonal": 5,
+            "within_block": 6,
+            "full": 6
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 3.510833468576701e-16,
+          "cos1_neg_005": 3.510833468576701e-16,
+          "cos1_neg_010": 3.7238012298709097e-16,
+          "cos2_neg_005": 3.510833468576701e-16,
+          "cos12_neg_005": 4.335559509131367e-16,
+          "cos12_mixed": 3.510833468576701e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330003,
+        "symbol_seed": 340003,
+        "noise_seed": 350003,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330003,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "53bdfab1a46f180a6aabff4ad1068a2db125a103643e3eb132b0bcb2c2271300",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 961,
+            "within_block": 960,
+            "full": 955
+          },
+          "cos1_neg_005": {
+            "diagonal": 949,
+            "within_block": 944,
+            "full": 944
+          },
+          "cos1_neg_010": {
+            "diagonal": 930,
+            "within_block": 929,
+            "full": 934
+          },
+          "cos2_neg_005": {
+            "diagonal": 960,
+            "within_block": 961,
+            "full": 958
+          },
+          "cos12_neg_005": {
+            "diagonal": 941,
+            "within_block": 945,
+            "full": 945
+          },
+          "cos12_mixed": {
+            "diagonal": 931,
+            "within_block": 928,
+            "full": 924
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 2.237726045655905e-16,
+          "cos1_neg_005": 1.4304896245381993e-16,
+          "cos1_neg_010": 1.2412670766236366e-16,
+          "cos2_neg_005": 1.7554167342883506e-16,
+          "cos12_neg_005": 2.0206364052201328e-16,
+          "cos12_mixed": 1.5700924586837752e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331000,
+        "symbol_seed": 341000,
+        "noise_seed": 351000,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331000,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "d9f705d85d96c1af945b63d73459afbea94efe319159a502545e953ff0cd4634",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 557,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_005": {
+            "diagonal": 549,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 540,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos2_neg_005": {
+            "diagonal": 571,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos12_neg_005": {
+            "diagonal": 548,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos12_mixed": {
+            "diagonal": 544,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 7.890837414497863e-16,
+          "cos1_neg_005": 6.031651237387228e-16,
+          "cos1_neg_010": 7.776515945702112e-16,
+          "cos2_neg_005": 8.989550626504553e-16,
+          "cos12_neg_005": 8.005932084973443e-16,
+          "cos12_mixed": 8.881784197001252e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331001,
+        "symbol_seed": 341001,
+        "noise_seed": 351001,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331001,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "6adc3185760e4097123fa4e61e91740bdf3901e68d9d5a555568b08a0a30a35d",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 594,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_005": {
+            "diagonal": 597,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 595,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos2_neg_005": {
+            "diagonal": 609,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos12_neg_005": {
+            "diagonal": 604,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos12_mixed": {
+            "diagonal": 585,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 4.965068306494546e-16,
+          "cos1_neg_005": 5.978733960281817e-16,
+          "cos1_neg_010": 6.280369834735101e-16,
+          "cos2_neg_005": 9.155133597044475e-16,
+          "cos12_neg_005": 7.108895957933346e-16,
+          "cos12_mixed": 5.978733960281817e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331002,
+        "symbol_seed": 341002,
+        "noise_seed": 351002,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331002,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "7c579c74869ea1a2d43787874caf74a7766a3dfa5544acb2c4faf92923eef166",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 709,
+            "within_block": 27,
+            "full": 28
+          },
+          "cos1_neg_005": {
+            "diagonal": 691,
+            "within_block": 26,
+            "full": 26
+          },
+          "cos1_neg_010": {
+            "diagonal": 681,
+            "within_block": 25,
+            "full": 26
+          },
+          "cos2_neg_005": {
+            "diagonal": 711,
+            "within_block": 26,
+            "full": 26
+          },
+          "cos12_neg_005": {
+            "diagonal": 701,
+            "within_block": 25,
+            "full": 25
+          },
+          "cos12_mixed": {
+            "diagonal": 683,
+            "within_block": 27,
+            "full": 29
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 3.554447978966673e-16,
+          "cos1_neg_005": 3.554447978966673e-16,
+          "cos1_neg_010": 4.0029660424867215e-16,
+          "cos2_neg_005": 3.376611507232129e-16,
+          "cos12_neg_005": 3.510833468576701e-16,
+          "cos12_mixed": 4.440892098500626e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331003,
+        "symbol_seed": 341003,
+        "noise_seed": 351003,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331003,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "172f32b465df312faf0f4955751aac98ddee12dbfd51fb8aa65a1e41dab510fa",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 546,
+            "within_block": 1,
+            "full": 1
+          },
+          "cos1_neg_005": {
+            "diagonal": 544,
+            "within_block": 1,
+            "full": 1
+          },
+          "cos1_neg_010": {
+            "diagonal": 526,
+            "within_block": 1,
+            "full": 1
+          },
+          "cos2_neg_005": {
+            "diagonal": 564,
+            "within_block": 1,
+            "full": 1
+          },
+          "cos12_neg_005": {
+            "diagonal": 540,
+            "within_block": 1,
+            "full": 1
+          },
+          "cos12_mixed": {
+            "diagonal": 520,
+            "within_block": 1,
+            "full": 1
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 4.742874840267547e-16,
+          "cos1_neg_005": 4.742874840267547e-16,
+          "cos1_neg_010": 4.965068306494546e-16,
+          "cos2_neg_005": 4.47545209131181e-16,
+          "cos12_neg_005": 6.473657049138937e-16,
+          "cos12_mixed": 7.71185559270127e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332000,
+        "symbol_seed": 342000,
+        "noise_seed": 352000,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332000,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "a4f4a9915da3d50d2139b46ff786ff93c062c6e6bb6063f1317e3bcef38b8b46",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 33,
+            "within_block": 18,
+            "full": 0
+          },
+          "cos1_neg_005": {
+            "diagonal": 36,
+            "within_block": 18,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 39,
+            "within_block": 19,
+            "full": 0
+          },
+          "cos2_neg_005": {
+            "diagonal": 34,
+            "within_block": 19,
+            "full": 0
+          },
+          "cos12_neg_005": {
+            "diagonal": 34,
+            "within_block": 19,
+            "full": 0
+          },
+          "cos12_mixed": {
+            "diagonal": 40,
+            "within_block": 18,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 9.420554752102651e-16,
+          "cos1_neg_005": 7.021666937153402e-16,
+          "cos1_neg_010": 1.1157603309187458e-15,
+          "cos2_neg_005": 8.005932084973443e-16,
+          "cos12_neg_005": 8.005932084973443e-16,
+          "cos12_mixed": 9.155133597044475e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332001,
+        "symbol_seed": 342001,
+        "noise_seed": 352001,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332001,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "64d10ca870870026b242da0f1fd4881f6a2182d5120dba9daa887f5f53e5d441",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 637,
+            "within_block": 524,
+            "full": 306
+          },
+          "cos1_neg_005": {
+            "diagonal": 633,
+            "within_block": 522,
+            "full": 295
+          },
+          "cos1_neg_010": {
+            "diagonal": 637,
+            "within_block": 518,
+            "full": 299
+          },
+          "cos2_neg_005": {
+            "diagonal": 639,
+            "within_block": 529,
+            "full": 301
+          },
+          "cos12_neg_005": {
+            "diagonal": 630,
+            "within_block": 519,
+            "full": 297
+          },
+          "cos12_mixed": {
+            "diagonal": 637,
+            "within_block": 511,
+            "full": 298
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 3.433175098891678e-16,
+          "cos1_neg_005": 3.885780586188048e-16,
+          "cos1_neg_010": 4.577566798522237e-16,
+          "cos2_neg_005": 4.449557262054371e-16,
+          "cos12_neg_005": 3.3422138886441676e-16,
+          "cos12_mixed": 6.938893903907228e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332002,
+        "symbol_seed": 342002,
+        "noise_seed": 352002,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332002,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "fdb01392b8d76e9679ac70b2f0e825cf544c674b71444aaa60258756f27877e3",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 387,
+            "within_block": 293,
+            "full": 231
+          },
+          "cos1_neg_005": {
+            "diagonal": 381,
+            "within_block": 289,
+            "full": 227
+          },
+          "cos1_neg_010": {
+            "diagonal": 382,
+            "within_block": 285,
+            "full": 224
+          },
+          "cos2_neg_005": {
+            "diagonal": 394,
+            "within_block": 290,
+            "full": 227
+          },
+          "cos12_neg_005": {
+            "diagonal": 387,
+            "within_block": 280,
+            "full": 226
+          },
+          "cos12_mixed": {
+            "diagonal": 381,
+            "within_block": 289,
+            "full": 225
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 7.270954337185017e-16,
+          "cos1_neg_005": 6.473657049138937e-16,
+          "cos1_neg_010": 6.804363002006077e-16,
+          "cos2_neg_005": 5.23691153334427e-16,
+          "cos12_neg_005": 8.082545620880531e-16,
+          "cos12_mixed": 5.23691153334427e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332003,
+        "symbol_seed": 342003,
+        "noise_seed": 352003,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332003,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "85052c951ac85ce964c473f11c5d8e5e2bbeb2de4e51d418b8d9241d5119dc67",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 152,
+            "within_block": 89,
+            "full": 12
+          },
+          "cos1_neg_005": {
+            "diagonal": 141,
+            "within_block": 83,
+            "full": 11
+          },
+          "cos1_neg_010": {
+            "diagonal": 134,
+            "within_block": 77,
+            "full": 10
+          },
+          "cos2_neg_005": {
+            "diagonal": 158,
+            "within_block": 96,
+            "full": 12
+          },
+          "cos12_neg_005": {
+            "diagonal": 145,
+            "within_block": 88,
+            "full": 11
+          },
+          "cos12_mixed": {
+            "diagonal": 136,
+            "within_block": 78,
+            "full": 9
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 6.206335383118183e-16,
+          "cos1_neg_005": 4.742874840267547e-16,
+          "cos1_neg_010": 4.965068306494546e-16,
+          "cos2_neg_005": 5.558049685633556e-16,
+          "cos12_neg_005": 5.661048867003677e-16,
+          "cos12_mixed": 4.965068306494546e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333000,
+        "symbol_seed": 343000,
+        "noise_seed": 353000,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333000,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "054210032aa03e705d860d89a738d48928cbb48ef6cd5cca0cd2a3a66114e73f",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 1035,
+            "within_block": 463,
+            "full": 368
+          },
+          "cos1_neg_005": {
+            "diagonal": 1020,
+            "within_block": 460,
+            "full": 362
+          },
+          "cos1_neg_010": {
+            "diagonal": 1004,
+            "within_block": 458,
+            "full": 357
+          },
+          "cos2_neg_005": {
+            "diagonal": 1033,
+            "within_block": 466,
+            "full": 360
+          },
+          "cos12_neg_005": {
+            "diagonal": 1030,
+            "within_block": 458,
+            "full": 353
+          },
+          "cos12_mixed": {
+            "diagonal": 1006,
+            "within_block": 465,
+            "full": 371
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 2.482534153247273e-16,
+          "cos1_neg_005": 3.925231146709438e-16,
+          "cos1_neg_010": 3.3887102699122705e-16,
+          "cos2_neg_005": 3.1401849173675503e-16,
+          "cos12_neg_005": 3.0531133177191805e-16,
+          "cos12_mixed": 3.447170978769293e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333001,
+        "symbol_seed": 343001,
+        "noise_seed": 353001,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333001,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "92f703141fcf0a8bab76847ee74322c7128e791ff811f391d0d09a5ecdadf07f",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 936,
+            "within_block": 227,
+            "full": 160
+          },
+          "cos1_neg_005": {
+            "diagonal": 912,
+            "within_block": 218,
+            "full": 152
+          },
+          "cos1_neg_010": {
+            "diagonal": 891,
+            "within_block": 209,
+            "full": 146
+          },
+          "cos2_neg_005": {
+            "diagonal": 936,
+            "within_block": 224,
+            "full": 159
+          },
+          "cos12_neg_005": {
+            "diagonal": 911,
+            "within_block": 212,
+            "full": 157
+          },
+          "cos12_mixed": {
+            "diagonal": 894,
+            "within_block": 204,
+            "full": 152
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 2.7336071744532853e-16,
+          "cos1_neg_005": 2.9893669801409083e-16,
+          "cos1_neg_010": 4.965068306494546e-16,
+          "cos2_neg_005": 4.965068306494546e-16,
+          "cos12_neg_005": 3.3306690738754696e-16,
+          "cos12_mixed": 3.885780586188048e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333002,
+        "symbol_seed": 343002,
+        "noise_seed": 353002,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333002,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "c9e0ad7e2267082a80ad8c71c4c6fe129b2cfbee7c9e886bf42d9559b83c966a",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 647,
+            "within_block": 19,
+            "full": 3
+          },
+          "cos1_neg_005": {
+            "diagonal": 638,
+            "within_block": 19,
+            "full": 3
+          },
+          "cos1_neg_010": {
+            "diagonal": 628,
+            "within_block": 20,
+            "full": 3
+          },
+          "cos2_neg_005": {
+            "diagonal": 653,
+            "within_block": 18,
+            "full": 3
+          },
+          "cos12_neg_005": {
+            "diagonal": 641,
+            "within_block": 19,
+            "full": 3
+          },
+          "cos12_mixed": {
+            "diagonal": 630,
+            "within_block": 20,
+            "full": 3
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 7.327682229021408e-16,
+          "cos1_neg_005": 6.661338147750939e-16,
+          "cos1_neg_010": 5.552849575635887e-16,
+          "cos2_neg_005": 6.280369834735101e-16,
+          "cos12_neg_005": 8.326672684688674e-16,
+          "cos12_mixed": 5.661048867003677e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333003,
+        "symbol_seed": 343003,
+        "noise_seed": 353003,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333003,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "ffc7b3ec2a74c40496762d60e4a88b4c44955d07c42673078ad9f3a79e7441ff",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 1013,
+            "within_block": 531,
+            "full": 362
+          },
+          "cos1_neg_005": {
+            "diagonal": 1003,
+            "within_block": 521,
+            "full": 349
+          },
+          "cos1_neg_010": {
+            "diagonal": 981,
+            "within_block": 524,
+            "full": 347
+          },
+          "cos2_neg_005": {
+            "diagonal": 1006,
+            "within_block": 519,
+            "full": 358
+          },
+          "cos12_neg_005": {
+            "diagonal": 995,
+            "within_block": 523,
+            "full": 353
+          },
+          "cos12_mixed": {
+            "diagonal": 992,
+            "within_block": 529,
+            "full": 361
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 4.577566798522237e-16,
+          "cos1_neg_005": 3.433175098891678e-16,
+          "cos1_neg_010": 3.510833468576701e-16,
+          "cos2_neg_005": 4.449557262054371e-16,
+          "cos12_neg_005": 3.356589068483857e-16,
+          "cos12_mixed": 4.0029660424867215e-16
+        }
+      }
+    ]
+  },
+  "frozen_choices": {
+    "cp_only": {
+      "diagonal": {
+        "staged": "cp",
+        "joint": "cp",
+        "cp": "cp"
+      },
+      "within_block": {
+        "staged": "cp",
+        "joint": "cp",
+        "cp": "cp"
+      },
+      "full": {
+        "staged": "cp",
+        "joint": "cp",
+        "cp": "cp"
+      }
+    },
+    "registered_windows": {
+      "diagonal": {
+        "staged": "cos1_neg_010",
+        "joint": "cos1_neg_010",
+        "cp": "cp"
+      },
+      "within_block": {
+        "staged": "cos1_neg_010",
+        "joint": "cos1_neg_010",
+        "cp": "cp"
+      },
+      "full": {
+        "staged": "cos1_neg_010",
+        "joint": "cos1_neg_010",
+        "cp": "cp"
+      }
+    }
+  },
+  "test": {
+    "summaries": {
+      "zero_doppler_short_delay": {
+        "cp_only": {
+          "diagonal": {
+            "symbol_errors": {
+              "staged": 490,
+              "joint": 490,
+              "cp": 490
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.019938151041666668,
+              "joint": 0.019938151041666668,
+              "cp": 0.019938151041666668
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "within_block": {
+            "symbol_errors": {
+              "staged": 493,
+              "joint": 493,
+              "cp": 493
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.020060221354166664,
+              "joint": 0.020060221354166664,
+              "cp": 0.020060221354166664
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "full": {
+            "symbol_errors": {
+              "staged": 487,
+              "joint": 487,
+              "cp": 487
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.019816080729166664,
+              "joint": 0.019816080729166664,
+              "cp": 0.019816080729166664
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          }
+        },
+        "registered_windows": {
+          "diagonal": {
+            "symbol_errors": {
+              "staged": 456,
+              "joint": 456,
+              "cp": 490
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.0185546875,
+              "joint": 0.0185546875,
+              "cp": 0.019938151041666668
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0013834635416666678,
+                "by_channel": [
+                  0.004231770833333343,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0016276041666666678,
+                  0.0,
+                  0.005208333333333332
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.00020345052083333348,
+                  0.0028889973958333365
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "within_block": {
+            "symbol_errors": {
+              "staged": 463,
+              "joint": 463,
+              "cp": 493
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.018839518229166668,
+              "joint": 0.018839518229166668,
+              "cp": 0.020060221354166664
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0012207031250000009,
+                "by_channel": [
+                  0.004557291666666671,
+                  0.0006510416666666678,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0013020833333333322,
+                  0.0,
+                  0.0032552083333333356
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.00016276041666666696,
+                  0.0024414062500000026
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "full": {
+            "symbol_errors": {
+              "staged": 461,
+              "joint": 461,
+              "cp": 487
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.018758138020833332,
+              "joint": 0.018758138020833332,
+              "cp": 0.019816080729166664
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0010579427083333328,
+                "by_channel": [
+                  0.00390625,
+                  0.0006510416666666661,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0006510416666666678,
+                  0.0,
+                  0.0032552083333333287
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.00016276041666666652,
+                  0.0021972656249999983
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          }
+        }
+      },
+      "stress_doppler_short_delay": {
+        "cp_only": {
+          "diagonal": {
+            "symbol_errors": {
+              "staged": 5961,
+              "joint": 5961,
+              "cp": 5961
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.2425537109375,
+              "joint": 0.2425537109375,
+              "cp": 0.2425537109375
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "within_block": {
+            "symbol_errors": {
+              "staged": 1367,
+              "joint": 1367,
+              "cp": 1367
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.05562337239583333,
+              "joint": 0.05562337239583333,
+              "cp": 0.05562337239583333
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "full": {
+            "symbol_errors": {
+              "staged": 1367,
+              "joint": 1367,
+              "cp": 1367
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.05562337239583333,
+              "joint": 0.05562337239583333,
+              "cp": 0.05562337239583333
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          }
+        },
+        "registered_windows": {
+          "diagonal": {
+            "symbol_errors": {
+              "staged": 5710,
+              "joint": 5710,
+              "cp": 5961
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.23234049479166669,
+              "joint": 0.23234049479166669,
+              "cp": 0.2425537109375
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.010213216145833332,
+                "by_channel": [
+                  0.012044270833333315,
+                  0.008463541666666657,
+                  0.0107421875,
+                  0.006510416666666657,
+                  0.0166015625,
+                  0.011393229166666685,
+                  0.0068359375,
+                  0.009114583333333343
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.008260091145833332,
+                  0.012452189127604152
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "within_block": {
+            "symbol_errors": {
+              "staged": 1314,
+              "joint": 1314,
+              "cp": 1367
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.05346679687500001,
+              "joint": 0.05346679687500001,
+              "cp": 0.05562337239583333
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0021565755208333313,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  -0.0003255208333333335,
+                  -0.0003255208333333322,
+                  0.010416666666666657,
+                  0.007486979166666657,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  -0.00016276041666666625,
+                  0.005126953124999995
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "full": {
+            "symbol_errors": {
+              "staged": 1311,
+              "joint": 1311,
+              "cp": 1367
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.05334472656249999,
+              "joint": 0.05334472656249999,
+              "cp": 0.05562337239583333
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.002278645833333332,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.009765625,
+                  0.008463541666666657,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.005452473958333329
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          }
+        }
+      },
+      "zero_doppler_long_delay": {
+        "cp_only": {
+          "diagonal": {
+            "symbol_errors": {
+              "staged": 3070,
+              "joint": 3070,
+              "cp": 3070
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.12491861979166667,
+              "joint": 0.12491861979166667,
+              "cp": 0.12491861979166667
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "within_block": {
+            "symbol_errors": {
+              "staged": 2587,
+              "joint": 2587,
+              "cp": 2587
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.10526529947916667,
+              "joint": 0.10526529947916667,
+              "cp": 0.10526529947916667
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "full": {
+            "symbol_errors": {
+              "staged": 1648,
+              "joint": 1648,
+              "cp": 1648
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.06705729166666666,
+              "joint": 0.06705729166666666,
+              "cp": 0.06705729166666666
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          }
+        },
+        "registered_windows": {
+          "diagonal": {
+            "symbol_errors": {
+              "staged": 2950,
+              "joint": 2950,
+              "cp": 3070
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.12003580729166666,
+              "joint": 0.12003580729166666,
+              "cp": 0.12491861979166667
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0048828125,
+                "by_channel": [
+                  0.0029296875,
+                  0.007161458333333315,
+                  0.002278645833333332,
+                  0.005533854166666671,
+                  0.005859375,
+                  0.0016276041666666852,
+                  0.0078125,
+                  0.005859375
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0033365885416666735,
+                  0.006388346354166663
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "within_block": {
+            "symbol_errors": {
+              "staged": 2495,
+              "joint": 2495,
+              "cp": 2587
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.10152180989583333,
+              "joint": 0.10152180989583333,
+              "cp": 0.10526529947916667
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0037434895833333343,
+                "by_channel": [
+                  0.006510416666666671,
+                  0.0013020833333333426,
+                  0.002278645833333332,
+                  0.0048828125,
+                  0.0029296875,
+                  0.00390625,
+                  0.0022786458333333287,
+                  0.005859375
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0025634765625000035,
+                  0.004964192708333334
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "full": {
+            "symbol_errors": {
+              "staged": 1582,
+              "joint": 1582,
+              "cp": 1648
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.06437174479166666,
+              "joint": 0.06437174479166666,
+              "cp": 0.06705729166666666
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0026855468749999965,
+                "by_channel": [
+                  0.001953125,
+                  0.0078125,
+                  0.0006510416666666665,
+                  0.0026041666666666644,
+                  0.001953125,
+                  0.002278645833333315,
+                  0.0009765625,
+                  0.0032552083333333287
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0015055338541666654,
+                  0.004313151041666666
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          }
+        }
+      },
+      "stress_doppler_long_delay": {
+        "cp_only": {
+          "diagonal": {
+            "symbol_errors": {
+              "staged": 7629,
+              "joint": 7629,
+              "cp": 7629
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.3104248046875,
+              "joint": 0.3104248046875,
+              "cp": 0.3104248046875
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "within_block": {
+            "symbol_errors": {
+              "staged": 3087,
+              "joint": 3087,
+              "cp": 3087
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.1256103515625,
+              "joint": 0.1256103515625,
+              "cp": 0.1256103515625
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "full": {
+            "symbol_errors": {
+              "staged": 2072,
+              "joint": 2072,
+              "cp": 2072
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.08430989583333334,
+              "joint": 0.08430989583333334,
+              "cp": 0.08430989583333334
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          }
+        },
+        "registered_windows": {
+          "diagonal": {
+            "symbol_errors": {
+              "staged": 7417,
+              "joint": 7417,
+              "cp": 7629
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.3017985026041667,
+              "joint": 0.3017985026041667,
+              "cp": 0.3104248046875
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.008626302083333329,
+                "by_channel": [
+                  0.013020833333333315,
+                  0.017903645833333343,
+                  0.0078125,
+                  0.00944010416666663,
+                  0.007161458333333343,
+                  0.001953125,
+                  0.001953125,
+                  0.009765625
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.005330403645833329,
+                  0.012166341145833329
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "within_block": {
+            "symbol_errors": {
+              "staged": 3039,
+              "joint": 3039,
+              "cp": 3087
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.1236572265625,
+              "joint": 0.1236572265625,
+              "cp": 0.1256103515625
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.001953125000000002,
+                "by_channel": [
+                  0.0003255208333333426,
+                  -0.00032552083333333337,
+                  0.0029296875,
+                  0.0006510416666666713,
+                  -0.0003255208333333335,
+                  0.002604166666666685,
+                  0.004557291666666671,
+                  0.005208333333333315
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0005696614583333397,
+                  0.0033772786458333317
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          },
+          "full": {
+            "symbol_errors": {
+              "staged": 2021,
+              "joint": 2021,
+              "cp": 2072
+            },
+            "symbols_per_method": 24576,
+            "ser": {
+              "staged": 0.08223470052083334,
+              "joint": 0.08223470052083334,
+              "cp": 0.08430989583333334
+            },
+            "paired_ser_difference": {
+              "staged_minus_joint": {
+                "mean": 0.0,
+                "by_channel": [
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0,
+                  0.0
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0,
+                  0.0
+                ]
+              },
+              "cp_minus_joint": {
+                "mean": 0.002075195312499999,
+                "by_channel": [
+                  0.0032552083333333426,
+                  0.0,
+                  0.0026041666666666644,
+                  -0.0009765625,
+                  0.0,
+                  0.0029296875,
+                  0.0022786458333333287,
+                  0.006510416666666657
+                ],
+                "bootstrap_95_percent_interval": [
+                  0.0006103515624999991,
+                  0.0037027994791666626
+                ]
+              }
+            },
+            "positive_primary_gain": false
+          }
+        }
+      }
+    },
+    "channels": [
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330100,
+        "symbol_seed": 340100,
+        "noise_seed": 350100,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330100,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "9be3289967f1932dbb586ad8f42598f8534d078b8cda92c29b92dcdb8f77a390",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 302,
+            "within_block": 302,
+            "full": 301
+          },
+          "cos1_neg_010": {
+            "diagonal": 289,
+            "within_block": 288,
+            "full": 289
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 2.482534153247273e-16,
+          "cos1_neg_010": 2.482534153247273e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330101,
+        "symbol_seed": 340101,
+        "noise_seed": 350101,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330101,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "d63ad11d076de262c869fc87b3356685ba5d2446344331875efbe65cfb132f77",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 26,
+            "within_block": 28,
+            "full": 26
+          },
+          "cos1_neg_010": {
+            "diagonal": 26,
+            "within_block": 26,
+            "full": 24
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 3.510833468576701e-16,
+          "cos1_neg_010": 3.376611507232129e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330102,
+        "symbol_seed": 340102,
+        "noise_seed": 350102,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330102,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "902d68a63999f60a07e07889012a8f0a95aff6140f0bf7e54ae0db28bf9f8635",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 5.661048867003677e-16,
+          "cos1_neg_010": 4.965068306494546e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330103,
+        "symbol_seed": 340103,
+        "noise_seed": 350103,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330103,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "73160fb08fb33ced850e2fe196ed40941508ef23a8022701871de834da547fa3",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 6.77599954797753e-16,
+          "cos1_neg_010": 5.551115123125783e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330104,
+        "symbol_seed": 340104,
+        "noise_seed": 350104,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330104,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "d594bd5fbb2f1859db56aeafa6ab528f2a03e09d3113e1416adc2401c74305ba",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 1.1102230246251565e-15,
+          "cos1_neg_010": 9.930136612989092e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330105,
+        "symbol_seed": 340105,
+        "noise_seed": 350105,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330105,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "60b9c65be4eee3e16118c8efc990ea33665673e84d07494abdb6e373e16b7f93",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 54,
+            "within_block": 55,
+            "full": 53
+          },
+          "cos1_neg_010": {
+            "diagonal": 49,
+            "within_block": 51,
+            "full": 51
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 3.3306690738754696e-16,
+          "cos1_neg_010": 2.7755575615628914e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330106,
+        "symbol_seed": 340106,
+        "noise_seed": 350106,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330106,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "3c5d5d9a1f5b50abf13903d80e461119d0ae7364090446db2d96275affa0e1e9",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 0,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 4.440892098500626e-16,
+          "cos1_neg_010": 4.577566798522237e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_short_delay",
+        "channel_seed": 330107,
+        "symbol_seed": 340107,
+        "noise_seed": 350107,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 330107,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "5218e83cf8cc88f22872fa809257031cbe5b490639e5fc5108a5212c0221ee2d",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 108,
+            "within_block": 108,
+            "full": 107
+          },
+          "cos1_neg_010": {
+            "diagonal": 92,
+            "within_block": 98,
+            "full": 97
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 4.449557262054371e-16,
+          "cos1_neg_010": 3.189627710442956e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331100,
+        "symbol_seed": 341100,
+        "noise_seed": 351100,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331100,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "4c843f716cfe94824fd19d7f7654d0bcf92653bcbaf03aedcb6671fcb2625d85",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 584,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 547,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 6.866350197783356e-16,
+          "cos1_neg_010": 5.978733960281817e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331101,
+        "symbol_seed": 341101,
+        "noise_seed": 351101,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331101,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "8b2ed79c7268e70db092773dc6d6a0adb2b61580321933bd6a4feacce5ecd1bc",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 528,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 502,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 9.930136612989092e-16,
+          "cos1_neg_010": 8.005932084973443e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331102,
+        "symbol_seed": 341102,
+        "noise_seed": 351102,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331102,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "9d664d54bb56678bb0b1a185b871c8b46689d85e19d6b9add187e23185dc34d3",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 694,
+            "within_block": 11,
+            "full": 12
+          },
+          "cos1_neg_010": {
+            "diagonal": 661,
+            "within_block": 12,
+            "full": 12
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 4.47545209131181e-16,
+          "cos1_neg_010": 4.965068306494546e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331103,
+        "symbol_seed": 341103,
+        "noise_seed": 351103,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331103,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "14488ff34f4091e5060d0f7d02356b3d612823feda4b9a884bec3474f0121a10",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 716,
+            "within_block": 31,
+            "full": 31
+          },
+          "cos1_neg_010": {
+            "diagonal": 696,
+            "within_block": 32,
+            "full": 31
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 3.510833468576701e-16,
+          "cos1_neg_010": 3.376611507232129e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331104,
+        "symbol_seed": 341104,
+        "noise_seed": 351104,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331104,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "62892052fb8268fdcf5c6ac41738c9b88cc8f6a2674804c110494518418b339b",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 1097,
+            "within_block": 621,
+            "full": 623
+          },
+          "cos1_neg_010": {
+            "diagonal": 1046,
+            "within_block": 589,
+            "full": 593
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 2.3714374201337736e-16,
+          "cos1_neg_010": 2.618455766672135e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331105,
+        "symbol_seed": 341105,
+        "noise_seed": 351105,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331105,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "ff689af6ae21b3f46d203f42f0577d443d28e1f0c62f1a8e22d9382af5d95b7b",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 1179,
+            "within_block": 704,
+            "full": 701
+          },
+          "cos1_neg_010": {
+            "diagonal": 1144,
+            "within_block": 681,
+            "full": 675
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 2.237726045655905e-16,
+          "cos1_neg_010": 2.2887833992611187e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331106,
+        "symbol_seed": 341106,
+        "noise_seed": 351106,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331106,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "5625113e66162be7eeeac2962abe673fe3229134712d5ec3feef2031b24de0c8",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 607,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 586,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 6.206335383118183e-16,
+          "cos1_neg_010": 6.753223014464258e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_short_delay",
+        "channel_seed": 331107,
+        "symbol_seed": 341107,
+        "noise_seed": 351107,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-07,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 331107,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 7,
+        "tap_shape": [
+          93,
+          14
+        ],
+        "tap_sha256_complex128_le_c_order": "95bd43f830471864fa666cb293bf0784124e7ab9722bd5e818fcd4b661f8f499",
+        "path_delays_s": [
+          0.0,
+          1.0810999999999999e-07,
+          2.8416e-07
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 556,
+            "within_block": 0,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 528,
+            "within_block": 0,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 5.578801654593729e-16,
+          "cos1_neg_010": 7.021666937153402e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332100,
+        "symbol_seed": 342100,
+        "noise_seed": 352100,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332100,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "29e44c9bed69e08d67aef7ac5875152d5437cd9b5c3916c49524f58c8440a7b3",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 223,
+            "within_block": 187,
+            "full": 95
+          },
+          "cos1_neg_010": {
+            "diagonal": 214,
+            "within_block": 167,
+            "full": 89
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 2.482534153247273e-16,
+          "cos1_neg_010": 4.081579843510303e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332101,
+        "symbol_seed": 342101,
+        "noise_seed": 352101,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332101,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "a785584d0b98ee038480f14d4798ab826a7e787e6e5876f56007e6c5a10e71ac",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 819,
+            "within_block": 730,
+            "full": 584
+          },
+          "cos1_neg_010": {
+            "diagonal": 797,
+            "within_block": 726,
+            "full": 560
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 2.7755575615628914e-16,
+          "cos1_neg_010": 3.554447978966673e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332102,
+        "symbol_seed": 342102,
+        "noise_seed": 352102,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332102,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "a8c4a86f82be6374c022ff200a2fb9375d13c8d579e79682670eb3f7bed2e897",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 94,
+            "within_block": 79,
+            "full": 8
+          },
+          "cos1_neg_010": {
+            "diagonal": 87,
+            "within_block": 72,
+            "full": 6
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 8.005932084973443e-16,
+          "cos1_neg_010": 1.0269562977782698e-15
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332103,
+        "symbol_seed": 342103,
+        "noise_seed": 352103,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332103,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "1fd8da661fbcb64d16e5e93ea6d073168d5e1d4f7db6f3221801a05523767888",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 327,
+            "within_block": 262,
+            "full": 132
+          },
+          "cos1_neg_010": {
+            "diagonal": 310,
+            "within_block": 247,
+            "full": 124
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 4.577566798522237e-16,
+          "cos1_neg_010": 4.484050470211362e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332104,
+        "symbol_seed": 342104,
+        "noise_seed": 352104,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332104,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "126e393d771b3f9c939f03fa14125dbfd8a936c3cf80ba838385f6cc283aeb99",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 340,
+            "within_block": 245,
+            "full": 48
+          },
+          "cos1_neg_010": {
+            "diagonal": 322,
+            "within_block": 236,
+            "full": 42
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 6.684427777288335e-16,
+          "cos1_neg_010": 7.11431226040132e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332105,
+        "symbol_seed": 342105,
+        "noise_seed": 352105,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332105,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "2fe160bc4855aff29c80bd15c59f560b2c46cc0d3d314812779734d9554241bf",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 517,
+            "within_block": 473,
+            "full": 398
+          },
+          "cos1_neg_010": {
+            "diagonal": 512,
+            "within_block": 461,
+            "full": 391
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 5.551115123125783e-16,
+          "cos1_neg_010": 8.326672684688674e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332106,
+        "symbol_seed": 342106,
+        "noise_seed": 352106,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332106,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "a0d6ef16f67fb12eaf1ac13ca8b0aa1b0c9851e4cfb284d2ea4a8b0c76f78558",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 405,
+            "within_block": 294,
+            "full": 122
+          },
+          "cos1_neg_010": {
+            "diagonal": 381,
+            "within_block": 287,
+            "full": 119
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 5.551115123125783e-16,
+          "cos1_neg_010": 4.965068306494546e-16
+        }
+      },
+      {
+        "scenario": "zero_doppler_long_delay",
+        "channel_seed": 332107,
+        "symbol_seed": 342107,
+        "noise_seed": 352107,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 332107,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 0.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "f4b237416b64c56d6fe28e97af26aed3e58c4dc5eaf7bbdb4c522ec701c2540a",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 345,
+            "within_block": 317,
+            "full": 261
+          },
+          "cos1_neg_010": {
+            "diagonal": 327,
+            "within_block": 299,
+            "full": 251
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 7.108895957933346e-16,
+          "cos1_neg_010": 4.841339424497383e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333100,
+        "symbol_seed": 343100,
+        "noise_seed": 353100,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333100,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "fa4765f9e3021b392d194aaf25dde89c81d01f2512dcf46c6e59545b82b6dd7c",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 1162,
+            "within_block": 538,
+            "full": 365
+          },
+          "cos1_neg_010": {
+            "diagonal": 1122,
+            "within_block": 537,
+            "full": 355
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 6.231497613231321e-16,
+          "cos1_neg_010": 4.47545209131181e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333101,
+        "symbol_seed": 343101,
+        "noise_seed": 353101,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333101,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "c9328b85a0d3d5de560aa7f100a64cdc49049146cdd995b7eb5ddb6a128a7c35",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 667,
+            "within_block": 2,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 612,
+            "within_block": 3,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 9.420554752102651e-16,
+          "cos1_neg_010": 9.155133597044475e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333102,
+        "symbol_seed": 343102,
+        "noise_seed": 353102,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333102,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "96fb3d2b7a6e102d504e44c11b5ff7a19807eec80096ea2461fd64d5ce39e526",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 882,
+            "within_block": 298,
+            "full": 131
+          },
+          "cos1_neg_010": {
+            "diagonal": 858,
+            "within_block": 289,
+            "full": 123
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 6.237289866329941e-16,
+          "cos1_neg_010": 7.216449660063518e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333103,
+        "symbol_seed": 343103,
+        "noise_seed": 353103,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333103,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "b7bd9e95932fe0fc2d9a601a3cbb8c44251f3b2f1ebf170b1e4975eafdd197e7",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 820,
+            "within_block": 246,
+            "full": 162
+          },
+          "cos1_neg_010": {
+            "diagonal": 791,
+            "within_block": 244,
+            "full": 165
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 4.577566798522237e-16,
+          "cos1_neg_010": 4.518280359883027e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333104,
+        "symbol_seed": 343104,
+        "noise_seed": 353104,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333104,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "170a07d80efc8bb0c558755eb5be203350775b88e41b9408c8f20c5479dc61cd",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 696,
+            "within_block": 4,
+            "full": 0
+          },
+          "cos1_neg_010": {
+            "diagonal": 674,
+            "within_block": 5,
+            "full": 0
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 6.661338147750939e-16,
+          "cos1_neg_010": 8.671119018262734e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333105,
+        "symbol_seed": 343105,
+        "noise_seed": 353105,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333105,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "5c381bdfd826696b2aa8f2c528d6edd875b9b6d6145705e46d9951ab70382ed6",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 1387,
+            "within_block": 947,
+            "full": 523
+          },
+          "cos1_neg_010": {
+            "diagonal": 1381,
+            "within_block": 939,
+            "full": 514
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 3.376611507232129e-16,
+          "cos1_neg_010": 4.0029660424867215e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333106,
+        "symbol_seed": 343106,
+        "noise_seed": 353106,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333106,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "f1e48b62868db2e5ab12e97438cfd98eac4c55ec85aab575d1cefb8132003f2c",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 894,
+            "within_block": 336,
+            "full": 243
+          },
+          "cos1_neg_010": {
+            "diagonal": 888,
+            "within_block": 322,
+            "full": 236
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 2.9893669801409083e-16,
+          "cos1_neg_010": 4.449557262054371e-16
+        }
+      },
+      {
+        "scenario": "stress_doppler_long_delay",
+        "channel_seed": 333107,
+        "symbol_seed": 343107,
+        "noise_seed": 353107,
+        "channel_parameters": {
+          "sample_rate_hz": 480000.0,
+          "carrier_hz": 2000000000.0,
+          "delay_spread_s": 1e-05,
+          "height_m": 600000.0,
+          "elevation_deg": 50.0,
+          "terminal_speed_mps": 0.0,
+          "num_samples": 80,
+          "seed": 333107,
+          "model": "A",
+          "backend": "openntn21",
+          "satellite_doppler_hz": 12000.0
+        },
+        "channel_source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128"
+        },
+        "first_lag": -6,
+        "last_lag": 20,
+        "tap_shape": [
+          106,
+          27
+        ],
+        "tap_sha256_complex128_le_c_order": "5c2646bfbdcfdb67e72167afe2f80130ede71f267742c2b73f794bba20b0009b",
+        "path_delays_s": [
+          0.0,
+          1.0811e-05,
+          2.8416000000000004e-05
+        ],
+        "symbols_per_method": 3072,
+        "symbol_errors": {
+          "cp": {
+            "diagonal": 1121,
+            "within_block": 716,
+            "full": 648
+          },
+          "cos1_neg_010": {
+            "diagonal": 1091,
+            "within_block": 700,
+            "full": 628
+          }
+        },
+        "direct_forward_max_absolute_error": {
+          "cp": 2.237726045655905e-16,
+          "cos1_neg_010": 2.0816681711721685e-16
+        }
+      }
+    ]
+  }
+}
