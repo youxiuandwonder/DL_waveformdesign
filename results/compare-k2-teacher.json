@@ -1,0 +1,870 @@
+{
+  "checkpoint_sha256": "4f99f56f41b1ce529ea84e38de3c8f2d44388e024bd9601217786c5a9b52a9ce",
+  "companion_only": true,
+  "baseline": "Exact estimated-CSI projected matched beam and antenna choice, quantized like the learned beam",
+  "feedback_symbols_per_method": 10,
+  "pilot_symbols_per_method": 16,
+  "ensemble": "Stage F structured held-out cases; separate single-instance timing run",
+  "timings": {
+    "stage_e_quantized": {
+      "single_channel_samples": 2304,
+      "min_us": 85.754,
+      "median_us": 98.64,
+      "p95_us": 171.5484,
+      "p99_us": 282.39701999999954,
+      "max_us": 829.681,
+      "charged_symbols": 4
+    },
+    "analytical_k2_quantized": {
+      "single_channel_samples": 2304,
+      "min_us": 21.231,
+      "median_us": 27.089,
+      "p95_us": 43.22954999999999,
+      "p99_us": 66.39635,
+      "max_us": 403.372,
+      "charged_symbols": 1
+    }
+  },
+  "cases": [
+    {
+      "family": "two_mode",
+      "seed": 8201,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.6340894571387117,
+            "analytical_k2_quantized": 1.640242547157894
+          },
+          "learned_minus_teacher": {
+            "mean": -0.006153090019182396,
+            "sample_sd": 0.019519844777772733,
+            "ci95": [
+              -0.007348658542565109,
+              -0.004957521495799683
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.8943105278505625,
+            "analytical_k2_quantized": 0.9739454241900434
+          },
+          "learned_minus_teacher": {
+            "mean": -0.0796348963394809,
+            "sample_sd": 0.014020649588369403,
+            "ci95": [
+              -0.08049364534676404,
+              -0.07877614733219776
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "two_mode",
+      "seed": 8201,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.8515365356747682,
+            "analytical_k2_quantized": 1.8579078516947813
+          },
+          "learned_minus_teacher": {
+            "mean": -0.006371316020013337,
+            "sample_sd": 0.0163366620687953,
+            "ci95": [
+              -0.007371918185089599,
+              -0.005370713854937074
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.0133157700272375,
+            "analytical_k2_quantized": 1.1031910212671119
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08987525123987468,
+            "sample_sd": 0.010572943089407344,
+            "ci95": [
+              -0.09052283210443186,
+              -0.0892276703753175
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "two_mode",
+      "seed": 8202,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.6447287366852543,
+            "analytical_k2_quantized": 1.6497011254353993
+          },
+          "learned_minus_teacher": {
+            "mean": -0.004972388750145157,
+            "sample_sd": 0.013138088504409373,
+            "ci95": [
+              -0.005777081884343347,
+              -0.004167695615946968
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.9001332321496763,
+            "analytical_k2_quantized": 0.9795617515122934
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07942851936261697,
+            "sample_sd": 0.011543883468067402,
+            "ci95": [
+              -0.08013556923259008,
+              -0.07872146949264386
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "two_mode",
+      "seed": 8202,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.8569471683632968,
+            "analytical_k2_quantized": 1.8626648549477887
+          },
+          "learned_minus_teacher": {
+            "mean": -0.00571768658449176,
+            "sample_sd": 0.006821122533592625,
+            "ci95": [
+              -0.0061354726626160145,
+              -0.005299900506367506
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.0162769211163314,
+            "analytical_k2_quantized": 1.1060156410522475
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08973871993591612,
+            "sample_sd": 0.006484789756924787,
+            "ci95": [
+              -0.09013590601000633,
+              -0.0893415338618259
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "two_mode",
+      "seed": 8203,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.6305128709902679,
+            "analytical_k2_quantized": 1.6350888895128959
+          },
+          "learned_minus_teacher": {
+            "mean": -0.004576018522628101,
+            "sample_sd": 0.010692923510593817,
+            "ci95": [
+              -0.005230948052947022,
+              -0.00392108899230918
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.8923531205419575,
+            "analytical_k2_quantized": 0.9708852784269151
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07853215788495768,
+            "sample_sd": 0.010987292740926946,
+            "ci95": [
+              -0.07920511719932691,
+              -0.07785919857058846
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "two_mode",
+      "seed": 8203,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.8491802702119617,
+            "analytical_k2_quantized": 1.8544798212256852
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005299551013723751,
+            "sample_sd": 0.007551428941943931,
+            "ci95": [
+              -0.005762067537411986,
+              -0.004837034490035516
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.0120262243413554,
+            "analytical_k2_quantized": 1.1011555207277892
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08912929638643385,
+            "sample_sd": 0.0071673127603799685,
+            "ci95": [
+              -0.08956828622631757,
+              -0.08869030654655014
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "two_mode",
+      "seed": 8204,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.6413806328827523,
+            "analytical_k2_quantized": 1.6453585525706118
+          },
+          "learned_minus_teacher": {
+            "mean": -0.003977919687859714,
+            "sample_sd": 0.015348606790487739,
+            "ci95": [
+              -0.00491800457917918,
+              -0.0030378347965402492
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.8983008695052487,
+            "analytical_k2_quantized": 0.9769832127600826
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07868234325483381,
+            "sample_sd": 0.013011552766398716,
+            "ci95": [
+              -0.07947928621749269,
+              -0.07788540029217493
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "two_mode",
+      "seed": 8204,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.8542544344853484,
+            "analytical_k2_quantized": 1.8590915305591396
+          },
+          "learned_minus_teacher": {
+            "mean": -0.0048370960737910435,
+            "sample_sd": 0.012178011701794568,
+            "ci95": [
+              -0.005582985584379315,
+              -0.004091206563202772
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.0148032317505327,
+            "analytical_k2_quantized": 1.1038938676940928
+          },
+          "learned_minus_teacher": {
+            "mean": -0.0890906359435601,
+            "sample_sd": 0.009233446826614158,
+            "ci95": [
+              -0.08965617416960164,
+              -0.08852509771751857
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "shifted",
+      "seed": 8201,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.5578746509046573,
+            "analytical_k2_quantized": 1.5623175250845778
+          },
+          "learned_minus_teacher": {
+            "mean": -0.004442874179920503,
+            "sample_sd": 0.025713125591316673,
+            "ci95": [
+              -0.006017774182699749,
+              -0.002867974177141258
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.8525994065313216,
+            "analytical_k2_quantized": 0.927674999849619
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07507559331829743,
+            "sample_sd": 0.017539372132145032,
+            "ci95": [
+              -0.07614986012112399,
+              -0.07400132651547087
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "shifted",
+      "seed": 8201,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.8091801441142947,
+            "analytical_k2_quantized": 1.814193066964802
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005012922850507509,
+            "sample_sd": 0.019758833797130584,
+            "ci95": [
+              -0.006223129182347783,
+              -0.003802716518667236
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.9901348072416261,
+            "analytical_k2_quantized": 1.0772339976360712
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08709919039444505,
+            "sample_sd": 0.013188971025568416,
+            "ci95": [
+              -0.08790700002579682,
+              -0.08629138076309328
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "shifted",
+      "seed": 8202,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.5707700673489136,
+            "analytical_k2_quantized": 1.576965413369794
+          },
+          "learned_minus_teacher": {
+            "mean": -0.006195346020880234,
+            "sample_sd": 0.026835769406357506,
+            "ci95": [
+              -0.007839006693814064,
+              -0.004551685347946405
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.8596568577845161,
+            "analytical_k2_quantized": 0.9363726426428465
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07671578485833039,
+            "sample_sd": 0.017722329776127765,
+            "ci95": [
+              -0.07780125761093515,
+              -0.07563031210572563
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "shifted",
+      "seed": 8202,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.8161230883944979,
+            "analytical_k2_quantized": 1.82279234174496
+          },
+          "learned_minus_teacher": {
+            "mean": -0.006669253350462167,
+            "sample_sd": 0.025502549510523474,
+            "ci95": [
+              -0.008231255805292655,
+              -0.00510725089563168
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.9939345674915563,
+            "analytical_k2_quantized": 1.0823400865727346
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08840551908117836,
+            "sample_sd": 0.01561953172552805,
+            "ci95": [
+              -0.0893621978198476,
+              -0.08744884034250912
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "shifted",
+      "seed": 8203,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.5718612010260737,
+            "analytical_k2_quantized": 1.577329145521535
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005467944495461119,
+            "sample_sd": 0.0117203507550901,
+            "ci95": [
+              -0.006185802788153413,
+              -0.004750086202768825
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.860254017462962,
+            "analytical_k2_quantized": 0.9365886200087751
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07633460254581308,
+            "sample_sd": 0.011324459561163985,
+            "ci95": [
+              -0.07702821294844625,
+              -0.0756409921431799
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "shifted",
+      "seed": 8203,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.817567311901176,
+            "analytical_k2_quantized": 1.8236139775461984
+          },
+          "learned_minus_teacher": {
+            "mean": -0.0060466656450224535,
+            "sample_sd": 0.008970440489538543,
+            "ci95": [
+              -0.00659609502892731,
+              -0.005497236261117597
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.9947249674791143,
+            "analytical_k2_quantized": 1.0828279585830987
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08810299110398434,
+            "sample_sd": 0.008176288726569945,
+            "ci95": [
+              -0.08860377958621178,
+              -0.0876022026217569
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "shifted",
+      "seed": 8204,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.5706702421242644,
+            "analytical_k2_quantized": 1.5757728531116224
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005102610987358237,
+            "sample_sd": 0.015320135530586787,
+            "ci95": [
+              -0.006040952046052692,
+              -0.004164269928663783
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.8596022250659957,
+            "analytical_k2_quantized": 0.9356645226099103
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07606229754391453,
+            "sample_sd": 0.013177308554497317,
+            "ci95": [
+              -0.0768693928620391,
+              -0.07525520222578995
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "shifted",
+      "seed": 8204,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.81400719648754,
+            "analytical_k2_quantized": 1.8197401994125568
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005733002925016834,
+            "sample_sd": 0.00939933525639618,
+            "ci95": [
+              -0.006308701630677899,
+              -0.005157304219355769
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.992776574335233,
+            "analytical_k2_quantized": 1.0805277813964227
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08775120706118975,
+            "sample_sd": 0.008870566543544555,
+            "ci95": [
+              -0.0882945192783089,
+              -0.08720789484407059
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "variable",
+      "seed": 8201,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.5975751909308953,
+            "analytical_k2_quantized": 1.6028752211601387
+          },
+          "learned_minus_teacher": {
+            "mean": -0.0053000302292433975,
+            "sample_sd": 0.014649536517736771,
+            "ci95": [
+              -0.006197297853148659,
+              -0.004402762605338136
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.8743268650567475,
+            "analytical_k2_quantized": 0.9517574031362108
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07743053807946321,
+            "sample_sd": 0.012310053988720182,
+            "ci95": [
+              -0.0781845150315143,
+              -0.07667656112741211
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "variable",
+      "seed": 8201,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.833079520972835,
+            "analytical_k2_quantized": 1.8390328316438322
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005953310670997241,
+            "sample_sd": 0.009701812978901913,
+            "ci95": [
+              -0.00654753579672821,
+              -0.005359085545266273
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.0032145466893583,
+            "analytical_k2_quantized": 1.0919833864926265
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08876883980326819,
+            "sample_sd": 0.008030739108246539,
+            "ci95": [
+              -0.08926071353518696,
+              -0.08827696607134942
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "variable",
+      "seed": 8202,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.5944470191482845,
+            "analytical_k2_quantized": 1.5999507310165169
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005503711868232087,
+            "sample_sd": 0.01918989343109305,
+            "ci95": [
+              -0.006679071242985341,
+              -0.004328352493478832
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.8726148676224013,
+            "analytical_k2_quantized": 0.9500208954481224
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07740602782572102,
+            "sample_sd": 0.014389020634387066,
+            "ci95": [
+              -0.07828733914497735,
+              -0.0765247165064647
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "variable",
+      "seed": 8202,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.8280017936339363,
+            "analytical_k2_quantized": 1.8340592995579237
+          },
+          "learned_minus_teacher": {
+            "mean": -0.006057505923987171,
+            "sample_sd": 0.015354142963958999,
+            "ci95": [
+              -0.006997929899700881,
+              -0.005117081948273461
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.0004355892724965,
+            "analytical_k2_quantized": 1.0890301959260689
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08859460665357258,
+            "sample_sd": 0.010887901020225809,
+            "ci95": [
+              -0.08926147833691256,
+              -0.0879277349702326
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "variable",
+      "seed": 8203,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.588830371108659,
+            "analytical_k2_quantized": 1.5940305645309794
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005200193422320424,
+            "sample_sd": 0.016517596115680794,
+            "ci95": [
+              -0.006211877594130206,
+              -0.004188509250510642
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.8695409676892459,
+            "analytical_k2_quantized": 0.9465056110354462
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07696464334620018,
+            "sample_sd": 0.013059934197056918,
+            "ci95": [
+              -0.07776454961703438,
+              -0.07616473707536597
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "variable",
+      "seed": 8203,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.8261971615279868,
+            "analytical_k2_quantized": 1.832047304400175
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005850142872188121,
+            "sample_sd": 0.016168557955527754,
+            "ci95": [
+              -0.006840448849525089,
+              -0.0048598368948511534
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.9994479435324194,
+            "analytical_k2_quantized": 1.087835510737115
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08838756720469557,
+            "sample_sd": 0.011009387710874856,
+            "ci95": [
+              -0.08906187981110658,
+              -0.08771325459828455
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "variable",
+      "seed": 8204,
+      "snr_db": -4,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.5954010605889057,
+            "analytical_k2_quantized": 1.6009851232010783
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005584062612172362,
+            "sample_sd": 0.022713756540269178,
+            "ci95": [
+              -0.006975254636314196,
+              -0.004192870588030528
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 0.8731369989540892,
+            "analytical_k2_quantized": 0.9506350982297274
+          },
+          "learned_minus_teacher": {
+            "mean": -0.07749809927563817,
+            "sample_sd": 0.01606217544876974,
+            "ci95": [
+              -0.07848188944416792,
+              -0.07651430910710841
+            ]
+          }
+        }
+      }
+    },
+    {
+      "family": "variable",
+      "seed": 8204,
+      "snr_db": 0,
+      "blocks": {
+        "1024": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.827873668464635,
+            "analytical_k2_quantized": 1.8337746510911246
+          },
+          "learned_minus_teacher": {
+            "mean": -0.005900982626489481,
+            "sample_sd": 0.015584772156732478,
+            "ci95": [
+              -0.006855532380691302,
+              -0.004946432872287659
+            ]
+          }
+        },
+        "64": {
+          "mean_net_bits_per_use": {
+            "stage_e_quantized": 1.0003654684554943,
+            "analytical_k2_quantized": 1.0888611769768763
+          },
+          "learned_minus_teacher": {
+            "mean": -0.08849570852138192,
+            "sample_sd": 0.010918278223783226,
+            "ci95": [
+              -0.08916444077425076,
+              -0.08782697626851307
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "channel_shape": [
+    4,
+    6
+  ],
+  "lmmse_error_trace": {
+    "original": 3.3720732553808657,
+    "transformed": 3.3720732553808657
+  },
+  "noise_variance": 0.35,
+  "passed": true,
+  "residuals": {
+    "lmmse_covariance_formula": 2.6264706638518554e-16,
+    "lmmse_error_covariance": 5.838175135332429e-16,
+    "lmmse_error_trace": 0.0,
+    "lmmse_estimate_equivariance": 4.323586236543011e-16,
+    "negative_control_estimate": 1.602579862676034,
+    "rx_unitarity": 2.145999569392392e-16,
+    "transformed_observation_model": 4.1222298067817112e-16,
+    "tx_unitarity": 3.529355911597686e-16,
+    "white_noise_covariance": 2.6781099275649667e-16
+  },
+  "sample_count": 8,
+  "seed": 1729,
+  "tolerance": 1e-10
+}

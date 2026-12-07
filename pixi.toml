@@ -1,0 +1,25 @@
+[workspace]
+name = "waveform-ml"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.12.*"
+pytorch-cpu = ">=2.7,<3"
+numpy = ">=2,<3"
+scipy = ">=1.14,<2"
+matplotlib-base = ">=3.9,<4"
+
+[tasks]
+smoke = "python smoke_train.py"
+stage-a-invariance = "python experiments/stage_a_invariance.py"
+stage-a-classical = "python experiments/stage_a_classical.py"
+stage-b = "python experiments/stage_b.py"
+check-stage-b = "python -B experiments/check_stage_b.py"
+stage-e4 = "python -B experiments/stage_e4.py"
+stage-c = "python -B experiments/stage_c.py"
+check-iid-subspace = "python experiments/check_iid_subspace.py"
+stage-bcd-structured = "python -B experiments/stage_bcd_structured.py"
+stage-e = "python -B -m experiments.stage_e"
+stage-f = "python -B -m experiments.stage_f"
+compare-k2-teacher = "python -B -m experiments.compare_k2_teacher"

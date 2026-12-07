@@ -1,0 +1,4258 @@
+{
+  "passed": true,
+  "configuration": {
+    "snr_db": [
+      -4,
+      0
+    ],
+    "evaluation_channels_per_seed_and_family": 1024,
+    "b_minimum_paired_ci95_lower_bound": 0.002,
+    "c_d_minimum_e4_ser_improvement": 0.002,
+    "minimum_retention": 0.5,
+    "gain_check_tolerance": 1e-10,
+    "leakage_epsilon": 0.1,
+    "leakage_definition": "Fraction of total channel row energy outside the fixed prefix",
+    "development_batches": [
+      {
+        "family": "two_mode",
+        "seed": 6001,
+        "channels": 2048
+      },
+      {
+        "family": "shifted",
+        "seed": 6002,
+        "channels": 2048
+      }
+    ],
+    "dft_convention": "Column k has antenna entry exp(-2*pi*i*n*k/4)/2, with n and k starting at zero",
+    "shifted_basis_convention": "A positive TX beam ramp multiplies antenna entry n by exp(+i*n*slope); the channel columns carry its conjugate",
+    "pca_fit": "Descending eigensystem of mean uncentered channel row outer products",
+    "pca_phase_convention": "The largest-magnitude entry of each column is real and positive",
+    "pca_development_eigenvalues": [
+      1.8179679370527821,
+      1.732794189470063,
+      0.28180643486952256,
+      0.20183188226132762
+    ],
+    "frozen_dictionaries": {
+      "physical_dft": {
+        "basis_real": [
+          [
+            0.5,
+            0.5,
+            0.5,
+            0.5
+          ],
+          [
+            0.5,
+            0.0,
+            -0.5,
+            0.0
+          ],
+          [
+            0.5,
+            -0.5,
+            0.5,
+            -0.5
+          ],
+          [
+            0.5,
+            0.0,
+            -0.5,
+            0.0
+          ]
+        ],
+        "basis_imag": [
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            -0.5,
+            0.0,
+            0.5
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.5,
+            0.0,
+            -0.5
+          ]
+        ]
+      },
+      "pca": {
+        "basis_real": [
+          [
+            0.40295847133805135,
+            0.5730296569774936,
+            0.5413659494409181,
+            -0.447810943774781
+          ],
+          [
+            0.4610207975749415,
+            0.13201269115226077,
+            -0.4723597907965032,
+            -0.08993337804821751
+          ],
+          [
+            0.57424969171051,
+            -0.40175382475919647,
+            0.4466430730520249,
+            0.5425934230251352
+          ],
+          [
+            0.5258878916737035,
+            -0.000726256188360617,
+            -0.5115623561719654,
+            -0.039098513979089096
+          ]
+        ],
+        "basis_imag": [
+          [
+            -0.09354176194131483,
+            0.0,
+            0.0,
+            0.083064365377364
+          ],
+          [
+            0.03252902146561394,
+            -0.5202100446714356,
+            0.00544986336927759,
+            -0.5168310752115353
+          ],
+          [
+            -1.0660460673202576e-17,
+            -0.09155519762306265,
+            0.08093913907654952,
+            -4.3604464002724724e-18
+          ],
+          [
+            -0.09463251596064283,
+            0.46238744971446294,
+            -0.12661837395042663,
+            0.4705602836438849
+          ]
+        ]
+      }
+    }
+  },
+  "B": {
+    "passed": true,
+    "cases": [
+      {
+        "family": "two_mode",
+        "seed": 6101,
+        "snr_db": -4,
+        "sequential": {
+          "baseline_ser": 0.1733886871714631,
+          "joint_ser": 0.16764475882930166,
+          "mean_gap": 0.005743928342161437,
+          "ci95": [
+            0.004641001919590895,
+            0.006846854764731979
+          ]
+        },
+        "alternating": {
+          "baseline_ser": 0.19720146291381527,
+          "joint_ser": 0.16764475882930166,
+          "mean_gap": 0.029556704084513587,
+          "ci95": [
+            0.025532872686692708,
+            0.033580535482334466
+          ]
+        },
+        "full_rx_max_gain_discrepancy": 1.4210854715202004e-14,
+        "passed": true
+      },
+      {
+        "family": "two_mode",
+        "seed": 6101,
+        "snr_db": 0,
+        "sequential": {
+          "baseline_ser": 0.04555288257910158,
+          "joint_ser": 0.042022409485943296,
+          "mean_gap": 0.003530473093158282,
+          "ci95": [
+            0.002805564078505962,
+            0.004255382107810602
+          ]
+        },
+        "alternating": {
+          "baseline_ser": 0.06116840807647933,
+          "joint_ser": 0.042022409485943296,
+          "mean_gap": 0.019145998590536034,
+          "ci95": [
+            0.01600544740138749,
+            0.022286549779684577
+          ]
+        },
+        "full_rx_max_gain_discrepancy": 1.4210854715202004e-14,
+        "passed": true
+      },
+      {
+        "family": "two_mode",
+        "seed": 6102,
+        "snr_db": -4,
+        "sequential": {
+          "baseline_ser": 0.17682552364086473,
+          "joint_ser": 0.17003235770760458,
+          "mean_gap": 0.006793165933260138,
+          "ci95": [
+            0.005473297560145333,
+            0.008113034306374943
+          ]
+        },
+        "alternating": {
+          "baseline_ser": 0.19993134296405937,
+          "joint_ser": 0.17003235770760458,
+          "mean_gap": 0.02989898525645479,
+          "ci95": [
+            0.02575796369392243,
+            0.034040006818987154
+          ]
+        },
+        "full_rx_max_gain_discrepancy": 1.7763568394002505e-14,
+        "passed": true
+      },
+      {
+        "family": "two_mode",
+        "seed": 6102,
+        "snr_db": 0,
+        "sequential": {
+          "baseline_ser": 0.046856335429032614,
+          "joint_ser": 0.042825612074776746,
+          "mean_gap": 0.0040307233542558754,
+          "ci95": [
+            0.0032322421239910537,
+            0.004829204584520698
+          ]
+        },
+        "alternating": {
+          "baseline_ser": 0.0619112205228769,
+          "joint_ser": 0.042825612074776746,
+          "mean_gap": 0.019085608448100144,
+          "ci95": [
+            0.015972458366195017,
+            0.02219875853000527
+          ]
+        },
+        "full_rx_max_gain_discrepancy": 1.7763568394002505e-14,
+        "passed": true
+      },
+      {
+        "family": "two_mode",
+        "seed": 6103,
+        "snr_db": -4,
+        "sequential": {
+          "baseline_ser": 0.17376017284418205,
+          "joint_ser": 0.1679650649861746,
+          "mean_gap": 0.005795107858007423,
+          "ci95": [
+            0.00463446231369104,
+            0.006955753402323806
+          ]
+        },
+        "alternating": {
+          "baseline_ser": 0.19823919597667833,
+          "joint_ser": 0.1679650649861746,
+          "mean_gap": 0.030274130990503696,
+          "ci95": [
+            0.025960490779269835,
+            0.03458777120173756
+          ]
+        },
+        "full_rx_max_gain_discrepancy": 1.4210854715202004e-14,
+        "passed": true
+      },
+      {
+        "family": "two_mode",
+        "seed": 6103,
+        "snr_db": 0,
+        "sequential": {
+          "baseline_ser": 0.04581465122020311,
+          "joint_ser": 0.04239074518804163,
+          "mean_gap": 0.003423906032161478,
+          "ci95": [
+            0.002651294599422825,
+            0.004196517464900131
+          ]
+        },
+        "alternating": {
+          "baseline_ser": 0.06194839954945612,
+          "joint_ser": 0.04239074518804163,
+          "mean_gap": 0.019557654361414496,
+          "ci95": [
+            0.016216415286789406,
+            0.022898893436039586
+          ]
+        },
+        "full_rx_max_gain_discrepancy": 1.4210854715202004e-14,
+        "passed": true
+      },
+      {
+        "family": "two_mode",
+        "seed": 6104,
+        "snr_db": -4,
+        "sequential": {
+          "baseline_ser": 0.1742774561773964,
+          "joint_ser": 0.1690463123010977,
+          "mean_gap": 0.005231143876298692,
+          "ci95": [
+            0.004163139809545817,
+            0.006299147943051567
+          ]
+        },
+        "alternating": {
+          "baseline_ser": 0.19882018223067197,
+          "joint_ser": 0.1690463123010977,
+          "mean_gap": 0.029773869929574266,
+          "ci95": [
+            0.02572518284785809,
+            0.033822557011290444
+          ]
+        },
+        "full_rx_max_gain_discrepancy": 1.0658141036401503e-14,
+        "passed": true
+      },
+      {
+        "family": "two_mode",
+        "seed": 6104,
+        "snr_db": 0,
+        "sequential": {
+          "baseline_ser": 0.04604840763788148,
+          "joint_ser": 0.04300468830473654,
+          "mean_gap": 0.0030437193331449364,
+          "ci95": [
+            0.0023838621386860813,
+            0.0037035765276037915
+          ]
+        },
+        "alternating": {
+          "baseline_ser": 0.062304115951393554,
+          "joint_ser": 0.04300468830473654,
+          "mean_gap": 0.019299427646657007,
+          "ci95": [
+            0.016152805228884175,
+            0.02244605006442984
+          ]
+        },
+        "full_rx_max_gain_discrepancy": 1.0658141036401503e-14,
+        "passed": true
+      }
+    ]
+  },
+  "C": {
+    "technical_checks_passed": true,
+    "gain_checks": [
+      {
+        "family": "two_mode",
+        "seed": 6201,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 1.4210854715202004e-14,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5142811173788452,
+          0.040025307031624546,
+          0.019912418422668887,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6201,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 2.1316282072803006e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5152411446082599,
+          0.04085684770916509,
+          0.020411870838966895,
+          5.551115123125783e-16
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6202,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5190060910097642,
+          0.0406238855156964,
+          0.020031758738414673,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6202,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.4210854715202004e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5183033348145291,
+          0.0415662575770569,
+          0.020412217491068585,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6203,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5141820623587032,
+          0.040480563675547865,
+          0.020246886955290422,
+          8.881784197001252e-16
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6203,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.7763568394002505e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5164553393448799,
+          0.0414502469739374,
+          0.020509629937576213,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6204,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5222265261504857,
+          0.04024959121206928,
+          0.020597027946457347,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6204,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.4210854715202004e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5204739054960218,
+          0.04128063997724274,
+          0.020904734378317302,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      }
+    ],
+    "cases": [
+      {
+        "family": "two_mode",
+        "seed": 6201,
+        "snr_db": -4,
+        "sequential_ser": 0.17706428967750268,
+        "e4_ser": 0.11688351816041635,
+        "e4_improvement_vs_sequential": 0.060180771517086326,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.2288229247257415,
+            "improvement_vs_sequential": -0.05175863504823884,
+            "retention": -0.8600527002805821,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.12180416620644317,
+            "improvement_vs_sequential": 0.055260123471059505,
+            "retention": 0.9182355439788643,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.1193315597965945,
+            "improvement_vs_sequential": 0.05773272988090819,
+            "retention": 0.9593218635377067,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.11688351816041635,
+            "improvement_vs_sequential": 0.060180771517086326,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.22934975442739114,
+            "improvement_vs_sequential": -0.05228546474988846,
+            "retention": -0.8688068203818846,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.12189067083858046,
+            "improvement_vs_sequential": 0.0551736188389222,
+            "retention": 0.9167981308324951,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.11942575178476802,
+            "improvement_vs_sequential": 0.05763853789273466,
+            "retention": 0.957756712646499,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.11688351816041628,
+            "improvement_vs_sequential": 0.060180771517086395,
+            "retention": 1.000000000000001,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6201,
+        "snr_db": 0,
+        "sequential_ser": 0.0475737267668565,
+        "e4_ser": 0.020415432360593136,
+        "e4_improvement_vs_sequential": 0.027158294406263363,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.08356824489863753,
+            "improvement_vs_sequential": -0.03599451813178101,
+            "retention": -1.3253600389382258,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.02243952756788946,
+            "improvement_vs_sequential": 0.025134199198967047,
+            "retention": 0.9254704593367428,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.02140925954301478,
+            "improvement_vs_sequential": 0.026164467223841727,
+            "retention": 0.9634061267782547,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.020415432360593136,
+            "improvement_vs_sequential": 0.027158294406263363,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.08443109856685256,
+            "improvement_vs_sequential": -0.036857371799996055,
+            "retention": -1.3571313149729995,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.022459516086835482,
+            "improvement_vs_sequential": 0.025114210680021024,
+            "retention": 0.924734458811562,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.021436911156236606,
+            "improvement_vs_sequential": 0.026136815610619892,
+            "retention": 0.9623879622054655,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.020415432360593115,
+            "improvement_vs_sequential": 0.027158294406263387,
+            "retention": 1.0000000000000009,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6202,
+        "snr_db": -4,
+        "sequential_ser": 0.1740087470937191,
+        "e4_ser": 0.11513767923582267,
+        "e4_improvement_vs_sequential": 0.05887106785789645,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.2293420085872834,
+            "improvement_vs_sequential": -0.05533326149356427,
+            "retention": -0.9399058571033267,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.11982606888245045,
+            "improvement_vs_sequential": 0.054182678211268674,
+            "retention": 0.9203617359558578,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.11742670509135988,
+            "improvement_vs_sequential": 0.05658204200235924,
+            "retention": 0.9611179830971899,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.11513767923582266,
+            "improvement_vs_sequential": 0.058871067857896454,
+            "retention": 1.0000000000000002,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.22918226709488362,
+            "improvement_vs_sequential": -0.055173520001164496,
+            "retention": -0.9371924445865815,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.12001798574691938,
+            "improvement_vs_sequential": 0.05399076134679975,
+            "retention": 0.9171017838019037,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.11753560163689689,
+            "improvement_vs_sequential": 0.056473145456822256,
+            "retention": 0.9592682367022403,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.11513767923582259,
+            "improvement_vs_sequential": 0.05887106785789653,
+            "retention": 1.0000000000000013,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6202,
+        "snr_db": 0,
+        "sequential_ser": 0.04500376805285564,
+        "e4_ser": 0.01933816816806238,
+        "e4_improvement_vs_sequential": 0.025665599884793267,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.0819050330470051,
+            "improvement_vs_sequential": -0.03690126499414945,
+            "retention": -1.4377713811401407,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.02122426895585553,
+            "improvement_vs_sequential": 0.02377949909700012,
+            "retention": 0.9265124993664904,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.020252539891649695,
+            "improvement_vs_sequential": 0.024751228161205948,
+            "retention": 0.964373646916818,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.01933816816806238,
+            "improvement_vs_sequential": 0.025665599884793267,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.08239178298860791,
+            "improvement_vs_sequential": -0.03738801493575227,
+            "retention": -1.456736452823161,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.0212932540912818,
+            "improvement_vs_sequential": 0.023710513961573844,
+            "retention": 0.9238246551027315,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.020298687833750495,
+            "improvement_vs_sequential": 0.02470508021910515,
+            "retention": 0.962575600414576,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.01933816816806236,
+            "improvement_vs_sequential": 0.025665599884793285,
+            "retention": 1.0000000000000007,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6203,
+        "snr_db": -4,
+        "sequential_ser": 0.17426456542584073,
+        "e4_ser": 0.11607553834843401,
+        "e4_improvement_vs_sequential": 0.05818902707740675,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.2279900495091028,
+            "improvement_vs_sequential": -0.053725484083262,
+            "retention": -0.9232923590867559,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.1209325893919396,
+            "improvement_vs_sequential": 0.05333197603390116,
+            "retention": 0.9165297773918022,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.1184443136609572,
+            "improvement_vs_sequential": 0.05582025176488356,
+            "retention": 0.9592917181898901,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.11607553834843401,
+            "improvement_vs_sequential": 0.05818902707740676,
+            "retention": 1.0000000000000002,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.22839278151752118,
+            "improvement_vs_sequential": -0.05412821609168042,
+            "retention": -0.9302134579372777,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.12109712651263406,
+            "improvement_vs_sequential": 0.0531674389132067,
+            "retention": 0.9137021459815781,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.11849478493067059,
+            "improvement_vs_sequential": 0.05576978049517019,
+            "retention": 0.9584243507110314,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.11607553834843393,
+            "improvement_vs_sequential": 0.05818902707740682,
+            "retention": 1.000000000000001,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6203,
+        "snr_db": 0,
+        "sequential_ser": 0.04617463278230092,
+        "e4_ser": 0.020617188460464467,
+        "e4_improvement_vs_sequential": 0.025557444321836452,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.08214666548559237,
+            "improvement_vs_sequential": -0.03597203270329144,
+            "retention": -1.4074972540410347,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.022652750928805622,
+            "improvement_vs_sequential": 0.0235218818534953,
+            "retention": 0.9203534421240251,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.02159334885684376,
+            "improvement_vs_sequential": 0.024581283925457158,
+            "retention": 0.9618052421796629,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.020617188460464467,
+            "improvement_vs_sequential": 0.025557444321836452,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.0823013205484021,
+            "improvement_vs_sequential": -0.03612668776610119,
+            "retention": -1.4135485266511685,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.022717153472263413,
+            "improvement_vs_sequential": 0.023457479310037506,
+            "retention": 0.9178335288397862,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.021615412542095497,
+            "improvement_vs_sequential": 0.02455922024020542,
+            "retention": 0.9609419443876811,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.020617188460464446,
+            "improvement_vs_sequential": 0.025557444321836473,
+            "retention": 1.0000000000000009,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6204,
+        "snr_db": -4,
+        "sequential_ser": 0.17459988115029118,
+        "e4_ser": 0.11379603431925384,
+        "e4_improvement_vs_sequential": 0.060803846831037366,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.22828267932973811,
+            "improvement_vs_sequential": -0.05368279817944692,
+            "retention": -0.882884899184446,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.11830199481628786,
+            "improvement_vs_sequential": 0.05629788633400333,
+            "retention": 0.9258934963513861,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.11608750794308297,
+            "improvement_vs_sequential": 0.058512373207208236,
+            "retention": 0.9623136735049559,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.11379603431925384,
+            "improvement_vs_sequential": 0.060803846831037366,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.22894071647700417,
+            "improvement_vs_sequential": -0.05434083532671299,
+            "retention": -0.8937071938510093,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.11847692478484574,
+            "improvement_vs_sequential": 0.05612295636544545,
+            "retention": 0.9230165407363248,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.11614836448771043,
+            "improvement_vs_sequential": 0.05845151666258076,
+            "retention": 0.9613128068197183,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.11379603431925377,
+            "improvement_vs_sequential": 0.060803846831037435,
+            "retention": 1.000000000000001,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6204,
+        "snr_db": 0,
+        "sequential_ser": 0.04536317132884139,
+        "e4_ser": 0.019297454590663246,
+        "e4_improvement_vs_sequential": 0.026065716738178143,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.08075422242842707,
+            "improvement_vs_sequential": -0.03539105109958569,
+            "retention": -1.357762437729128,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.021110122773802968,
+            "improvement_vs_sequential": 0.024253048555038417,
+            "retention": 0.930457765602711,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.020235580403134258,
+            "improvement_vs_sequential": 0.02512759092570713,
+            "retention": 0.9640092071169887,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.019297454590663246,
+            "improvement_vs_sequential": 0.026065716738178146,
+            "retention": 1.0000000000000002,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.08172215987494728,
+            "improvement_vs_sequential": -0.03635898854610589,
+            "retention": -1.394896941116962,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.021177965396318395,
+            "improvement_vs_sequential": 0.024185205932522998,
+            "retention": 0.9278550125997194,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.020253233751607536,
+            "improvement_vs_sequential": 0.025109937577233857,
+            "retention": 0.9633319440035053,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.019297454590663225,
+            "improvement_vs_sequential": 0.026065716738178167,
+            "retention": 1.0000000000000009,
+            "passed": true
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "method": "physical_dft",
+        "k": 1,
+        "passed": false,
+        "failures": [
+          {
+            "family": "two_mode",
+            "seed": 6201,
+            "snr_db": -4,
+            "retention": -0.8600527002805821,
+            "e4_improvement_vs_sequential": 0.060180771517086326
+          },
+          {
+            "family": "two_mode",
+            "seed": 6201,
+            "snr_db": 0,
+            "retention": -1.3253600389382258,
+            "e4_improvement_vs_sequential": 0.027158294406263363
+          },
+          {
+            "family": "two_mode",
+            "seed": 6202,
+            "snr_db": -4,
+            "retention": -0.9399058571033267,
+            "e4_improvement_vs_sequential": 0.05887106785789645
+          },
+          {
+            "family": "two_mode",
+            "seed": 6202,
+            "snr_db": 0,
+            "retention": -1.4377713811401407,
+            "e4_improvement_vs_sequential": 0.025665599884793267
+          },
+          {
+            "family": "two_mode",
+            "seed": 6203,
+            "snr_db": -4,
+            "retention": -0.9232923590867559,
+            "e4_improvement_vs_sequential": 0.05818902707740675
+          },
+          {
+            "family": "two_mode",
+            "seed": 6203,
+            "snr_db": 0,
+            "retention": -1.4074972540410347,
+            "e4_improvement_vs_sequential": 0.025557444321836452
+          },
+          {
+            "family": "two_mode",
+            "seed": 6204,
+            "snr_db": -4,
+            "retention": -0.882884899184446,
+            "e4_improvement_vs_sequential": 0.060803846831037366
+          },
+          {
+            "family": "two_mode",
+            "seed": 6204,
+            "snr_db": 0,
+            "retention": -1.357762437729128,
+            "e4_improvement_vs_sequential": 0.026065716738178143
+          }
+        ]
+      },
+      {
+        "method": "physical_dft",
+        "k": 2,
+        "passed": true,
+        "failures": []
+      },
+      {
+        "method": "pca",
+        "k": 1,
+        "passed": false,
+        "failures": [
+          {
+            "family": "two_mode",
+            "seed": 6201,
+            "snr_db": -4,
+            "retention": -0.8688068203818846,
+            "e4_improvement_vs_sequential": 0.060180771517086326
+          },
+          {
+            "family": "two_mode",
+            "seed": 6201,
+            "snr_db": 0,
+            "retention": -1.3571313149729995,
+            "e4_improvement_vs_sequential": 0.027158294406263363
+          },
+          {
+            "family": "two_mode",
+            "seed": 6202,
+            "snr_db": -4,
+            "retention": -0.9371924445865815,
+            "e4_improvement_vs_sequential": 0.05887106785789645
+          },
+          {
+            "family": "two_mode",
+            "seed": 6202,
+            "snr_db": 0,
+            "retention": -1.456736452823161,
+            "e4_improvement_vs_sequential": 0.025665599884793267
+          },
+          {
+            "family": "two_mode",
+            "seed": 6203,
+            "snr_db": -4,
+            "retention": -0.9302134579372777,
+            "e4_improvement_vs_sequential": 0.05818902707740675
+          },
+          {
+            "family": "two_mode",
+            "seed": 6203,
+            "snr_db": 0,
+            "retention": -1.4135485266511685,
+            "e4_improvement_vs_sequential": 0.025557444321836452
+          },
+          {
+            "family": "two_mode",
+            "seed": 6204,
+            "snr_db": -4,
+            "retention": -0.8937071938510093,
+            "e4_improvement_vs_sequential": 0.060803846831037366
+          },
+          {
+            "family": "two_mode",
+            "seed": 6204,
+            "snr_db": 0,
+            "retention": -1.394896941116962,
+            "e4_improvement_vs_sequential": 0.026065716738178143
+          }
+        ]
+      },
+      {
+        "method": "pca",
+        "k": 2,
+        "passed": true,
+        "failures": []
+      }
+    ],
+    "passed": true
+  },
+  "D": {
+    "technical_checks_passed": true,
+    "gain_checks": [
+      {
+        "family": "two_mode",
+        "seed": 6301,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 1.0658141036401503e-14,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5162479621445537,
+          0.040008542525760804,
+          0.019955555753778942,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6301,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.7763568394002505e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5137283142541731,
+          0.04095603682629323,
+          0.02027793124665378,
+          1.1102230246251565e-15
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6302,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5188758165922653,
+          0.0392872105488109,
+          0.019619236763846137,
+          2.220446049250313e-16
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6302,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.7763568394002505e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5215948350704751,
+          0.04004235016645674,
+          0.019855699446336583,
+          8.881784197001252e-16
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6303,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5218375255881471,
+          0.04030355242113737,
+          0.020599504620792075,
+          1.9984014443252818e-15
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6303,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.7763568394002505e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5221288120759322,
+          0.04121109435488368,
+          0.021020752974881263,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6304,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5166612071438423,
+          0.04020655286892083,
+          0.02044554286685929,
+          1.3322676295501878e-15
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "two_mode",
+        "seed": 6304,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 2.1316282072803006e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5173817807477873,
+          0.041190467173026546,
+          0.020845348117135454,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 2
+      },
+      {
+        "family": "shifted",
+        "seed": 6301,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 8.881784197001252e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5849880111038461,
+          0.20307419017647543,
+          0.08234076841337956,
+          8.881784197001252e-16
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "shifted",
+        "seed": 6301,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.2434497875801753e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5845213738775901,
+          0.20050736322139817,
+          0.08085927569995477,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "shifted",
+        "seed": 6302,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5898984665448299,
+          0.20812186982430847,
+          0.08458367992390892,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "shifted",
+        "seed": 6302,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.7763568394002505e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5895161380141263,
+          0.20566270682016818,
+          0.08304631929381867,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "shifted",
+        "seed": 6303,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 5.329070518200751e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5857905497750305,
+          0.20679333041028436,
+          0.08347827247737938,
+          6.661338147750939e-16
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "shifted",
+        "seed": 6303,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.7763568394002505e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5832992528917724,
+          0.2040914289707434,
+          0.08172725727526087,
+          4.440892098500626e-16
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "shifted",
+        "seed": 6304,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5775462340928083,
+          0.20424689340124158,
+          0.08024188518504705,
+          1.5543122344752192e-15
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "shifted",
+        "seed": 6304,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.2434497875801753e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5762949490422155,
+          0.20151161227736325,
+          0.07841255238976563,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "variable",
+        "seed": 6301,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5486447363664282,
+          0.15608214595990466,
+          0.06299035201160541,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "variable",
+        "seed": 6301,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.4210854715202004e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5501931975310397,
+          0.1567555854425523,
+          0.06338549198596599,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "variable",
+        "seed": 6302,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5615064178995832,
+          0.15332112118962338,
+          0.062215519090612736,
+          1.2212453270876722e-15
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "variable",
+        "seed": 6302,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.2434497875801753e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5649876852369022,
+          0.15427154213777494,
+          0.0626805668215582,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "variable",
+        "seed": 6303,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 7.105427357601002e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.552415538473338,
+          0.15275052289381263,
+          0.06259128981462414,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "variable",
+        "seed": 6303,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.4210854715202004e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5535178772512394,
+          0.1532786968758405,
+          0.0630650946121365,
+          0.0
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "variable",
+        "seed": 6304,
+        "method": "physical_dft",
+        "full_dimension_e4_max_gain_error": 5.329070518200751e-15,
+        "orthonormality_max_error": 0.0,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5491666339253263,
+          0.15734300506071042,
+          0.0636187797989678,
+          3.3306690738754696e-16
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      },
+      {
+        "family": "variable",
+        "seed": 6304,
+        "method": "pca",
+        "full_dimension_e4_max_gain_error": 1.2434497875801753e-14,
+        "orthonormality_max_error": 8.881784197001252e-16,
+        "passed": true,
+        "relative_energy_leakage_by_k": [
+          0.5519381731829002,
+          0.15804049451512447,
+          0.06429927287770854,
+          2.220446049250313e-16
+        ],
+        "minimum_k_at_leakage_epsilon": 3
+      }
+    ],
+    "cases": [
+      {
+        "family": "two_mode",
+        "seed": 6301,
+        "snr_db": -4,
+        "sequential_ser": 0.17706210054626215,
+        "e4_ser": 0.1179470140795971,
+        "e4_improvement_vs_sequential": 0.05911508646666506,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.23161782636777783,
+            "improvement_vs_sequential": -0.054555725821515674,
+            "retention": -0.9228731459655328,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.1227180397793469,
+            "improvement_vs_sequential": 0.05434406076691525,
+            "retention": 0.9192925869703298,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.1202167788471559,
+            "improvement_vs_sequential": 0.05684532169910626,
+            "retention": 0.9616043060541117,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.1179470140795971,
+            "improvement_vs_sequential": 0.059115086466665065,
+            "retention": 1.0000000000000002,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.23086884355305382,
+            "improvement_vs_sequential": -0.053806743006791655,
+            "retention": -0.9102032361423209,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.12285767288643709,
+            "improvement_vs_sequential": 0.05420442765982507,
+            "retention": 0.9169305316061899,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.12027975117747036,
+            "improvement_vs_sequential": 0.0567823493687918,
+            "retention": 0.9605390563170589,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.11794701407959701,
+            "improvement_vs_sequential": 0.059115086466665134,
+            "retention": 1.0000000000000013,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6301,
+        "snr_db": 0,
+        "sequential_ser": 0.04669746502709121,
+        "e4_ser": 0.020562393875039327,
+        "e4_improvement_vs_sequential": 0.026135071152051888,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.08390328395408106,
+            "improvement_vs_sequential": -0.03720581892698985,
+            "retention": -1.42359738416357,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.022534481752799554,
+            "improvement_vs_sequential": 0.02416298327429166,
+            "retention": 0.9245424714443375,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.021467592482101016,
+            "improvement_vs_sequential": 0.0252298725449902,
+            "retention": 0.9653646013896304,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.020562393875039324,
+            "improvement_vs_sequential": 0.026135071152051888,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.08424609798710578,
+            "improvement_vs_sequential": -0.03754863296001456,
+            "retention": -1.436714395823123,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.022580609586122354,
+            "improvement_vs_sequential": 0.024116855440968865,
+            "retention": 0.9227774931492937,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.021492062894047016,
+            "improvement_vs_sequential": 0.025205402133044195,
+            "retention": 0.9644282958481748,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.020562393875039303,
+            "improvement_vs_sequential": 0.026135071152051915,
+            "retention": 1.000000000000001,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6302,
+        "snr_db": -4,
+        "sequential_ser": 0.17087658374722728,
+        "e4_ser": 0.11261578209055592,
+        "e4_improvement_vs_sequential": 0.05826080165667137,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.22733653968860318,
+            "improvement_vs_sequential": -0.05645995594137591,
+            "retention": -0.9690899255745264,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.1173391270084919,
+            "improvement_vs_sequential": 0.053537456738735376,
+            "retention": 0.9189275673587453,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.1149608787228321,
+            "improvement_vs_sequential": 0.05591570502439518,
+            "retention": 0.9597482944691398,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.11261578209055592,
+            "improvement_vs_sequential": 0.05826080165667136,
+            "retention": 0.9999999999999998,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.22806295897859935,
+            "improvement_vs_sequential": -0.05718637523137207,
+            "retention": -0.9815583309060721,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.117488084603741,
+            "improvement_vs_sequential": 0.0533884991434863,
+            "retention": 0.9163708295347983,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.11502822159602383,
+            "improvement_vs_sequential": 0.05584836215120345,
+            "retention": 0.9585924079849719,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.11261578209055585,
+            "improvement_vs_sequential": 0.058260801656671427,
+            "retention": 1.0000000000000009,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6302,
+        "snr_db": 0,
+        "sequential_ser": 0.043433594224766184,
+        "e4_ser": 0.0185707957456206,
+        "e4_improvement_vs_sequential": 0.024862798479145583,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.08181456224007261,
+            "improvement_vs_sequential": -0.038380968015306424,
+            "retention": -1.5437106988378484,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.020433387401553982,
+            "improvement_vs_sequential": 0.023000206823212195,
+            "retention": 0.9250851967651311,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.019478417846207345,
+            "improvement_vs_sequential": 0.023955176378558835,
+            "retention": 0.9634947730703749,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.0185707957456206,
+            "improvement_vs_sequential": 0.02486279847914558,
+            "retention": 0.9999999999999999,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.08174434806656188,
+            "improvement_vs_sequential": -0.03831075384179569,
+            "retention": -1.5408866332536937,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.020486369594435627,
+            "improvement_vs_sequential": 0.022947224630330554,
+            "retention": 0.922954214087293,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.01950347957731637,
+            "improvement_vs_sequential": 0.02393011464744981,
+            "retention": 0.9624867718540177,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.01857079574562058,
+            "improvement_vs_sequential": 0.024862798479145604,
+            "retention": 1.0000000000000009,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6303,
+        "snr_db": -4,
+        "sequential_ser": 0.1752080693735642,
+        "e4_ser": 0.1172055596587051,
+        "e4_improvement_vs_sequential": 0.058002509714859096,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.23590781321190943,
+            "improvement_vs_sequential": -0.06069974383834523,
+            "retention": -1.0465020244252492,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.12210303053467825,
+            "improvement_vs_sequential": 0.05310503883888595,
+            "retention": 0.9155645005699036,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.11967994971743069,
+            "improvement_vs_sequential": 0.05552811965613351,
+            "retention": 0.9573399483765493,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.1172055596587051,
+            "improvement_vs_sequential": 0.058002509714859096,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.2363323234894563,
+            "improvement_vs_sequential": -0.061124254115892104,
+            "retention": -1.05382085044905,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.12226781263696249,
+            "improvement_vs_sequential": 0.05294025673660171,
+            "retention": 0.9127235527713633,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.11974361532729715,
+            "improvement_vs_sequential": 0.05546445404626704,
+            "retention": 0.9562423129435406,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.11720555965870502,
+            "improvement_vs_sequential": 0.058002509714859166,
+            "retention": 1.000000000000001,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6303,
+        "snr_db": 0,
+        "sequential_ser": 0.04601435164814389,
+        "e4_ser": 0.020469912297769153,
+        "e4_improvement_vs_sequential": 0.02554443935037473,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.0889108376947881,
+            "improvement_vs_sequential": -0.0428964860466442,
+            "retention": -1.6792886098717574,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.02250157272647217,
+            "improvement_vs_sequential": 0.023512778921671713,
+            "retention": 0.9204656480873903,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.021483581882771212,
+            "improvement_vs_sequential": 0.02453076976537267,
+            "retention": 0.9603174072016893,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.020469912297769153,
+            "improvement_vs_sequential": 0.02554443935037473,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.08932275146994302,
+            "improvement_vs_sequential": -0.04330839982179915,
+            "retention": -1.695413989235345,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.022563513911187667,
+            "improvement_vs_sequential": 0.023450837736956213,
+            "retention": 0.9180408078368021,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.021506299086312738,
+            "improvement_vs_sequential": 0.024508052561831146,
+            "retention": 0.9594280863115369,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.02046991229776913,
+            "improvement_vs_sequential": 0.025544439350374752,
+            "retention": 1.0000000000000009,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6304,
+        "snr_db": -4,
+        "sequential_ser": 0.17861043105967736,
+        "e4_ser": 0.11748938496466552,
+        "e4_improvement_vs_sequential": 0.061121046095011844,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.2325729605272128,
+            "improvement_vs_sequential": -0.05396252946753545,
+            "retention": -0.882879677544318,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.12263642294578674,
+            "improvement_vs_sequential": 0.055974008113890604,
+            "retention": 0.9157894324465546,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.12011754287908807,
+            "improvement_vs_sequential": 0.05849288818058926,
+            "retention": 0.9570007700729279,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.11748938496466552,
+            "improvement_vs_sequential": 0.061121046095011844,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.23423618427431436,
+            "improvement_vs_sequential": -0.05562575321463701,
+            "retention": -0.91009164221711,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.1227785360806541,
+            "improvement_vs_sequential": 0.055831894979023244,
+            "retention": 0.9134643227838953,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.12016114810360912,
+            "improvement_vs_sequential": 0.05844928295606823,
+            "retention": 0.9562873460184174,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.11748938496466543,
+            "improvement_vs_sequential": 0.061121046095011906,
+            "retention": 1.000000000000001,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "two_mode",
+        "seed": 6304,
+        "snr_db": 0,
+        "sequential_ser": 0.04852241767222369,
+        "e4_ser": 0.021130603517819854,
+        "e4_improvement_vs_sequential": 0.027391814154403834,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.08668587668772434,
+            "improvement_vs_sequential": -0.03816345901550066,
+            "retention": -1.3932432076378207,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.023395964783066645,
+            "improvement_vs_sequential": 0.02512645288915704,
+            "retention": 0.9172978740116566,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.022252210251632196,
+            "improvement_vs_sequential": 0.026270207420591492,
+            "retention": 0.9590532146761073,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.021130603517819854,
+            "improvement_vs_sequential": 0.02739181415440383,
+            "retention": 0.9999999999999999,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.08834567540329852,
+            "improvement_vs_sequential": -0.03982325773107482,
+            "retention": -1.4538379059742692,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.02344955243702384,
+            "improvement_vs_sequential": 0.025072865235199852,
+            "retention": 0.9153415357547189,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.022264174086191555,
+            "improvement_vs_sequential": 0.026258243586032133,
+            "retention": 0.95861644789272,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.021130603517819833,
+            "improvement_vs_sequential": 0.02739181415440385,
+            "retention": 1.0000000000000007,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "shifted",
+        "seed": 6301,
+        "snr_db": -4,
+        "sequential_ser": 0.20403617843150124,
+        "e4_ser": 0.11965494870530535,
+        "e4_improvement_vs_sequential": 0.08438122972619588,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.25508579804842235,
+            "improvement_vs_sequential": -0.0510496196169211,
+            "retention": -0.6049878602453326,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.14972424794766245,
+            "improvement_vs_sequential": 0.05431193048383876,
+            "retention": 0.64364943080437,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.1306242926177656,
+            "improvement_vs_sequential": 0.07341188581373564,
+            "retention": 0.8700025592415034,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.11965494870530535,
+            "improvement_vs_sequential": 0.0843812297261959,
+            "retention": 1.0000000000000002,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.25457058895002194,
+            "improvement_vs_sequential": -0.05053441051852071,
+            "retention": -0.5988821291476446,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.14904656234347363,
+            "improvement_vs_sequential": 0.05498961608802759,
+            "retention": 0.6516806672107107,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.13024456296424824,
+            "improvement_vs_sequential": 0.07379161546725298,
+            "retention": 0.8745027265743273,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.1196549487053053,
+            "improvement_vs_sequential": 0.08438122972619594,
+            "retention": 1.0000000000000007,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "shifted",
+        "seed": 6301,
+        "snr_db": 0,
+        "sequential_ser": 0.06176070139328199,
+        "e4_ser": 0.01998961407511881,
+        "e4_improvement_vs_sequential": 0.041771087318163175,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.10083191525608523,
+            "improvement_vs_sequential": -0.039071213862803246,
+            "retention": -0.9353650185163853,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.03326546271614586,
+            "improvement_vs_sequential": 0.02849523867713613,
+            "retention": 0.6821761296298755,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.02434899424550691,
+            "improvement_vs_sequential": 0.03741170714777508,
+            "retention": 0.8956364210205148,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.01998961407511881,
+            "improvement_vs_sequential": 0.04177108731816318,
+            "retention": 1.0000000000000002,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.10018224919670364,
+            "improvement_vs_sequential": -0.03842154780342165,
+            "retention": -0.9198120104169504,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.0329509979009818,
+            "improvement_vs_sequential": 0.028809703492300186,
+            "retention": 0.6897044185817247,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.02420546340972647,
+            "improvement_vs_sequential": 0.03755523798355551,
+            "retention": 0.8990725498118767,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.019989614075118796,
+            "improvement_vs_sequential": 0.04177108731816319,
+            "retention": 1.0000000000000002,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "shifted",
+        "seed": 6302,
+        "snr_db": -4,
+        "sequential_ser": 0.21343006159488137,
+        "e4_ser": 0.12359975378999119,
+        "e4_improvement_vs_sequential": 0.0898303078048902,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.26268907883584475,
+            "improvement_vs_sequential": -0.04925901724096338,
+            "retention": -0.5483563225448707,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.1565205490105168,
+            "improvement_vs_sequential": 0.05690951258436458,
+            "retention": 0.6335224043534506,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.1356762595176986,
+            "improvement_vs_sequential": 0.07775380207718277,
+            "retention": 0.8655631264902557,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.12359975378999119,
+            "improvement_vs_sequential": 0.0898303078048902,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.2623001775678668,
+            "improvement_vs_sequential": -0.04887011597298541,
+            "retention": -0.544027034607634,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.15599446007290227,
+            "improvement_vs_sequential": 0.05743560152197909,
+            "retention": 0.6393788791944048,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.1354029614284486,
+            "improvement_vs_sequential": 0.07802710016643277,
+            "retention": 0.8686055082423432,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.12359975378999113,
+            "improvement_vs_sequential": 0.08983030780489022,
+            "retention": 1.0000000000000002,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "shifted",
+        "seed": 6302,
+        "snr_db": 0,
+        "sequential_ser": 0.0670682427385383,
+        "e4_ser": 0.021308658881042643,
+        "e4_improvement_vs_sequential": 0.04575958385749566,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.10688857154371742,
+            "improvement_vs_sequential": -0.03982032880517913,
+            "retention": -0.870207406806571,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.03651771154663125,
+            "improvement_vs_sequential": 0.03055053119190705,
+            "retention": 0.667631316033105,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.026401723404039408,
+            "improvement_vs_sequential": 0.04066651933449889,
+            "retention": 0.8886995008770716,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.021308658881042643,
+            "improvement_vs_sequential": 0.04575958385749566,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.10673363888925082,
+            "improvement_vs_sequential": -0.03966539615071252,
+            "retention": -0.8668216099656492,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.036307525011436255,
+            "improvement_vs_sequential": 0.030760717727102045,
+            "retention": 0.6722245950246613,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.02632656058177924,
+            "improvement_vs_sequential": 0.040741682156759065,
+            "retention": 0.8903420600072911,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.02130865888104263,
+            "improvement_vs_sequential": 0.045759583857495664,
+            "retention": 1.0000000000000002,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "shifted",
+        "seed": 6303,
+        "snr_db": -4,
+        "sequential_ser": 0.2090007527036304,
+        "e4_ser": 0.12103113402629968,
+        "e4_improvement_vs_sequential": 0.08796961867733072,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.25815902645813527,
+            "improvement_vs_sequential": -0.04915827375450489,
+            "retention": -0.5588096719483985,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.1523594380206021,
+            "improvement_vs_sequential": 0.0566413146830283,
+            "retention": 0.6438735956192618,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.13205784444085342,
+            "improvement_vs_sequential": 0.07694290826277697,
+            "retention": 0.8746531975431278,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.1210311340262997,
+            "improvement_vs_sequential": 0.08796961867733072,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.25804550345824784,
+            "improvement_vs_sequential": -0.049044750754617436,
+            "retention": -0.5575191923306131,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.15176802045246007,
+            "improvement_vs_sequential": 0.05723273225117033,
+            "retention": 0.6505965708581488,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.13171419283395613,
+            "improvement_vs_sequential": 0.07728655986967428,
+            "retention": 0.87855967812204,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.12103113402629964,
+            "improvement_vs_sequential": 0.08796961867733076,
+            "retention": 1.0000000000000004,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "shifted",
+        "seed": 6303,
+        "snr_db": 0,
+        "sequential_ser": 0.06369008538624849,
+        "e4_ser": 0.02028863458965314,
+        "e4_improvement_vs_sequential": 0.043401450796595346,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.10224543402190259,
+            "improvement_vs_sequential": -0.0385553486356541,
+            "retention": -0.8883423924316972,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.03425298728452042,
+            "improvement_vs_sequential": 0.029437098101728065,
+            "retention": 0.6782514768846685,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.024651502088025093,
+            "improvement_vs_sequential": 0.03903858329822339,
+            "retention": 0.8994764594663227,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.02028863458965314,
+            "improvement_vs_sequential": 0.043401450796595346,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.10229683029044814,
+            "improvement_vs_sequential": -0.03860674490419966,
+            "retention": -0.8895265986644896,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.03400947576907963,
+            "improvement_vs_sequential": 0.02968060961716886,
+            "retention": 0.6838621537392748,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.02453101646457919,
+            "improvement_vs_sequential": 0.039159068921669295,
+            "retention": 0.9022525331052103,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.020288634589653128,
+            "improvement_vs_sequential": 0.04340145079659535,
+            "retention": 1.0000000000000002,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "shifted",
+        "seed": 6304,
+        "snr_db": -4,
+        "sequential_ser": 0.2046743647078803,
+        "e4_ser": 0.11952997973468853,
+        "e4_improvement_vs_sequential": 0.08514438497319178,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.247700454962005,
+            "improvement_vs_sequential": -0.0430260902541247,
+            "retention": -0.505330918388473,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.14927988224514843,
+            "improvement_vs_sequential": 0.055394482462731875,
+            "retention": 0.6505946631733045,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.12983805076723798,
+            "improvement_vs_sequential": 0.07483631394064233,
+            "retention": 0.8789342240736719,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.11952997973468851,
+            "improvement_vs_sequential": 0.08514438497319178,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.2476160330015107,
+            "improvement_vs_sequential": -0.04294166829363035,
+            "retention": -0.5043394030874825,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.1487943290403317,
+            "improvement_vs_sequential": 0.055880035667548594,
+            "retention": 0.6562973669390266,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.1297174889491163,
+            "improvement_vs_sequential": 0.07495687575876399,
+            "retention": 0.8803501931732153,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.11952997973468849,
+            "improvement_vs_sequential": 0.08514438497319184,
+            "retention": 1.0000000000000007,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "shifted",
+        "seed": 6304,
+        "snr_db": 0,
+        "sequential_ser": 0.061166532647187466,
+        "e4_ser": 0.019741031418624627,
+        "e4_improvement_vs_sequential": 0.041425501228562846,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.09406483600807952,
+            "improvement_vs_sequential": -0.03289830336089204,
+            "retention": -0.7941558311962847,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.03245915160558819,
+            "improvement_vs_sequential": 0.028707381041599287,
+            "retention": 0.6929881399191272,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.023698509092137457,
+            "improvement_vs_sequential": 0.03746802355505001,
+            "retention": 0.9044675971045545,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.019741031418624627,
+            "improvement_vs_sequential": 0.041425501228562846,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.09437824862674424,
+            "improvement_vs_sequential": -0.033211715979556765,
+            "retention": -0.8017215240514053,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.03223596022246318,
+            "improvement_vs_sequential": 0.0289305724247243,
+            "retention": 0.6983759174113914,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.023681794276831876,
+            "improvement_vs_sequential": 0.0374847383703556,
+            "retention": 0.9048710880656745,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.019741031418624617,
+            "improvement_vs_sequential": 0.04142550122856286,
+            "retention": 1.0000000000000004,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "variable",
+        "seed": 6301,
+        "snr_db": -4,
+        "sequential_ser": 0.19944879860350687,
+        "e4_ser": 0.12186884860269448,
+        "e4_improvement_vs_sequential": 0.0775799500008124,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.24459130070051907,
+            "improvement_vs_sequential": -0.045142502097012205,
+            "retention": -0.5818836193699465,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.1433431640125714,
+            "improvement_vs_sequential": 0.056105634590935455,
+            "retention": 0.7231976121452506,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.12994444808633268,
+            "improvement_vs_sequential": 0.06950435051717418,
+            "retention": 0.8959061009506496,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.12186884860269448,
+            "improvement_vs_sequential": 0.0775799500008124,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.24362298186222034,
+            "improvement_vs_sequential": -0.04417418325871347,
+            "retention": -0.5694020588857158,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.14343828918645124,
+            "improvement_vs_sequential": 0.05601050941705562,
+            "retention": 0.7219714554658657,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.13001273069782768,
+            "improvement_vs_sequential": 0.06943606790567919,
+            "retention": 0.8950259429782059,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.12186884860269442,
+            "improvement_vs_sequential": 0.07757995000081244,
+            "retention": 1.0000000000000004,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "variable",
+        "seed": 6301,
+        "snr_db": 0,
+        "sequential_ser": 0.05845254676137439,
+        "e4_ser": 0.020522922333561473,
+        "e4_improvement_vs_sequential": 0.03792962442781291,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.09383539592791645,
+            "improvement_vs_sequential": -0.035382849166542066,
+            "retention": -0.9328552470610978,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.029801557756791573,
+            "improvement_vs_sequential": 0.02865098900458281,
+            "retention": 0.7553723359194062,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.023835698344854873,
+            "improvement_vs_sequential": 0.03461684841651951,
+            "retention": 0.9126599310890033,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.020522922333561473,
+            "improvement_vs_sequential": 0.03792962442781291,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.09255260531759289,
+            "improvement_vs_sequential": -0.03410005855621851,
+            "retention": -0.8990349646387147,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.029839544067235057,
+            "improvement_vs_sequential": 0.028613002694139328,
+            "retention": 0.7543708414143452,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.02384917064531365,
+            "improvement_vs_sequential": 0.034603376116060736,
+            "retention": 0.9123047390547554,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.020522922333561455,
+            "improvement_vs_sequential": 0.03792962442781293,
+            "retention": 1.0000000000000004,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "variable",
+        "seed": 6302,
+        "snr_db": -4,
+        "sequential_ser": 0.20240017580549666,
+        "e4_ser": 0.12392395347375923,
+        "e4_improvement_vs_sequential": 0.07847622233173743,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.2515817305118988,
+            "improvement_vs_sequential": -0.04918155470640216,
+            "retention": -0.6267064499932244,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.14478729312022612,
+            "improvement_vs_sequential": 0.057612882685270525,
+            "retention": 0.7341444449469973,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.13212784056985383,
+            "improvement_vs_sequential": 0.07027233523564283,
+            "retention": 0.8954602190021986,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.12392395347375923,
+            "improvement_vs_sequential": 0.07847622233173743,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.25313690901997943,
+            "improvement_vs_sequential": -0.0507367332144828,
+            "retention": -0.6465236438115829,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.14493526076919266,
+            "improvement_vs_sequential": 0.057464915036303965,
+            "retention": 0.7322589356223885,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.13216827136972428,
+            "improvement_vs_sequential": 0.07023190443577235,
+            "retention": 0.8949450209120107,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.12392395347375917,
+            "improvement_vs_sequential": 0.07847622233173747,
+            "retention": 1.0000000000000004,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "variable",
+        "seed": 6302,
+        "snr_db": 0,
+        "sequential_ser": 0.06074289829054927,
+        "e4_ser": 0.02190338276201924,
+        "e4_improvement_vs_sequential": 0.03883951552853003,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.09723080973959167,
+            "improvement_vs_sequential": -0.0364879114490424,
+            "retention": -0.9394533106943563,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.03100600652137255,
+            "improvement_vs_sequential": 0.029736891769176717,
+            "retention": 0.7656349819125093,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.02530488498810505,
+            "improvement_vs_sequential": 0.03543801330244422,
+            "retention": 0.9124216103162461,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.02190338276201924,
+            "improvement_vs_sequential": 0.03883951552853003,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.09821471264957485,
+            "improvement_vs_sequential": -0.03747181435902559,
+            "retention": -0.964785833425245,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.0310478897263623,
+            "improvement_vs_sequential": 0.02969500856418697,
+            "retention": 0.764556616118812,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.02532857317886112,
+            "improvement_vs_sequential": 0.03541432511168814,
+            "retention": 0.911811711082599,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.02190338276201922,
+            "improvement_vs_sequential": 0.038839515528530044,
+            "retention": 1.0000000000000004,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "variable",
+        "seed": 6303,
+        "snr_db": -4,
+        "sequential_ser": 0.19588012859308895,
+        "e4_ser": 0.11876994010414169,
+        "e4_improvement_vs_sequential": 0.07711018848894727,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.24162627053545807,
+            "improvement_vs_sequential": -0.04574614194236913,
+            "retention": -0.5932567775907621,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.13924830219607398,
+            "improvement_vs_sequential": 0.056631826397014945,
+            "retention": 0.7344272852495021,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.12655648419253754,
+            "improvement_vs_sequential": 0.06932364440055142,
+            "retention": 0.8990205543394314,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.11876994010414167,
+            "improvement_vs_sequential": 0.07711018848894727,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.24102959678957325,
+            "improvement_vs_sequential": -0.04514946819648433,
+            "retention": -0.5855188410407778,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.1394209722988525,
+            "improvement_vs_sequential": 0.05645915629423644,
+            "retention": 0.732188020812958,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.12663569674284225,
+            "improvement_vs_sequential": 0.06924443185024669,
+            "retention": 0.8979932899550876,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.11876994010414163,
+            "improvement_vs_sequential": 0.07711018848894732,
+            "retention": 1.0000000000000007,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "variable",
+        "seed": 6303,
+        "snr_db": 0,
+        "sequential_ser": 0.056419190604046016,
+        "e4_ser": 0.019858018862634524,
+        "e4_improvement_vs_sequential": 0.036561171741411484,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.09129051516253625,
+            "improvement_vs_sequential": -0.03487132455849025,
+            "retention": -0.9537802782998006,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.028615902839248412,
+            "improvement_vs_sequential": 0.027803287764797596,
+            "retention": 0.7604594284188612,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.02298593126561581,
+            "improvement_vs_sequential": 0.0334332593384302,
+            "retention": 0.914447151062218,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.019858018862634524,
+            "improvement_vs_sequential": 0.036561171741411484,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.09036375788268508,
+            "improvement_vs_sequential": -0.03394456727863908,
+            "retention": -0.928432149787785,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.028716526275529293,
+            "improvement_vs_sequential": 0.027702664328516716,
+            "retention": 0.7577072344521971,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.023023898538786364,
+            "improvement_vs_sequential": 0.033395292065259645,
+            "retention": 0.9134086921900819,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.01985801886263451,
+            "improvement_vs_sequential": 0.0365611717414115,
+            "retention": 1.0000000000000004,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "variable",
+        "seed": 6304,
+        "snr_db": -4,
+        "sequential_ser": 0.20068181459756088,
+        "e4_ser": 0.12088952754136659,
+        "e4_improvement_vs_sequential": 0.07979228705619426,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.24279426829585485,
+            "improvement_vs_sequential": -0.04211245369829396,
+            "retention": -0.5277759950486941,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.14341393877645425,
+            "improvement_vs_sequential": 0.05726787582110665,
+            "retention": 0.7177119234691864,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.12952822873383774,
+            "improvement_vs_sequential": 0.07115358586372311,
+            "retention": 0.8917351349211574,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.1208895275413666,
+            "improvement_vs_sequential": 0.07979228705619426,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.24312623194389255,
+            "improvement_vs_sequential": -0.04244441734633167,
+            "retention": -0.5319363426246938,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.1435470103472566,
+            "improvement_vs_sequential": 0.0571348042503043,
+            "retention": 0.7160441987339795,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.12965001545307475,
+            "improvement_vs_sequential": 0.07103179914448612,
+            "retention": 0.8902088380354545,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.12088952754136655,
+            "improvement_vs_sequential": 0.07979228705619432,
+            "retention": 1.0000000000000007,
+            "passed": true
+          }
+        ]
+      },
+      {
+        "family": "variable",
+        "seed": 6304,
+        "snr_db": 0,
+        "sequential_ser": 0.05969515323190709,
+        "e4_ser": 0.020289093826208894,
+        "e4_improvement_vs_sequential": 0.03940605940569819,
+        "e4_improvement_passed": true,
+        "subspaces": [
+          {
+            "method": "physical_dft",
+            "k": 1,
+            "mean_ser": 0.09148648850643029,
+            "improvement_vs_sequential": -0.0317913352745232,
+            "retention": -0.8067626084410285,
+            "passed": false
+          },
+          {
+            "method": "physical_dft",
+            "k": 2,
+            "mean_ser": 0.0300834519676619,
+            "improvement_vs_sequential": 0.02961170126424519,
+            "retention": 0.7514504548496742,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 3,
+            "mean_ser": 0.02389055939402307,
+            "improvement_vs_sequential": 0.03580459383788402,
+            "retention": 0.908606300093701,
+            "passed": true
+          },
+          {
+            "method": "physical_dft",
+            "k": 4,
+            "mean_ser": 0.020289093826208894,
+            "improvement_vs_sequential": 0.03940605940569819,
+            "retention": 1.0,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 1,
+            "mean_ser": 0.09108433361840565,
+            "improvement_vs_sequential": -0.03138918038649856,
+            "retention": -0.79655720109785,
+            "passed": false
+          },
+          {
+            "method": "pca",
+            "k": 2,
+            "mean_ser": 0.030135257427923723,
+            "improvement_vs_sequential": 0.029559895803983362,
+            "retention": 0.7501357976359582,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 3,
+            "mean_ser": 0.02393764360263585,
+            "improvement_vs_sequential": 0.03575750962927124,
+            "retention": 0.9074114531761741,
+            "passed": true
+          },
+          {
+            "method": "pca",
+            "k": 4,
+            "mean_ser": 0.020289093826208877,
+            "improvement_vs_sequential": 0.039406059405698204,
+            "retention": 1.0000000000000004,
+            "passed": true
+          }
+        ]
+      }
+    ],
+    "candidates": [
+      {
+        "method": "physical_dft",
+        "k": 2,
+        "passed": true,
+        "failures": []
+      },
+      {
+        "method": "pca",
+        "k": 2,
+        "passed": true,
+        "failures": []
+      }
+    ],
+    "passed": true,
+    "iid_counterfactual": {
+      "technical_checks_passed": true,
+      "gain_checks": [
+        {
+          "family": "iid",
+          "seed": 6301,
+          "method": "physical_dft",
+          "full_dimension_e4_max_gain_error": 5.329070518200751e-15,
+          "orthonormality_max_error": 0.0,
+          "passed": true,
+          "relative_energy_leakage_by_k": [
+            0.7489169035166738,
+            0.503537172221647,
+            0.2511713899212791,
+            0.0
+          ],
+          "minimum_k_at_leakage_epsilon": 4
+        },
+        {
+          "family": "iid",
+          "seed": 6301,
+          "method": "pca",
+          "full_dimension_e4_max_gain_error": 1.2434497875801753e-14,
+          "orthonormality_max_error": 8.881784197001252e-16,
+          "passed": true,
+          "relative_energy_leakage_by_k": [
+            0.7473852740986204,
+            0.5039145436792274,
+            0.25082303113647475,
+            2.220446049250313e-16
+          ],
+          "minimum_k_at_leakage_epsilon": 4
+        },
+        {
+          "family": "iid",
+          "seed": 6302,
+          "method": "physical_dft",
+          "full_dimension_e4_max_gain_error": 5.329070518200751e-15,
+          "orthonormality_max_error": 0.0,
+          "passed": true,
+          "relative_energy_leakage_by_k": [
+            0.7494410249573873,
+            0.4991752346543181,
+            0.25202593911196425,
+            1.1102230246251565e-15
+          ],
+          "minimum_k_at_leakage_epsilon": 4
+        },
+        {
+          "family": "iid",
+          "seed": 6302,
+          "method": "pca",
+          "full_dimension_e4_max_gain_error": 1.4210854715202004e-14,
+          "orthonormality_max_error": 8.881784197001252e-16,
+          "passed": true,
+          "relative_energy_leakage_by_k": [
+            0.7507809502714669,
+            0.4994548537732111,
+            0.25236899910041277,
+            4.440892098500626e-16
+          ],
+          "minimum_k_at_leakage_epsilon": 4
+        },
+        {
+          "family": "iid",
+          "seed": 6303,
+          "method": "physical_dft",
+          "full_dimension_e4_max_gain_error": 5.329070518200751e-15,
+          "orthonormality_max_error": 0.0,
+          "passed": true,
+          "relative_energy_leakage_by_k": [
+            0.7444672193795974,
+            0.495529080217184,
+            0.24580586120704284,
+            0.0
+          ],
+          "minimum_k_at_leakage_epsilon": 4
+        },
+        {
+          "family": "iid",
+          "seed": 6303,
+          "method": "pca",
+          "full_dimension_e4_max_gain_error": 8.881784197001252e-15,
+          "orthonormality_max_error": 8.881784197001252e-16,
+          "passed": true,
+          "relative_energy_leakage_by_k": [
+            0.7458917955100994,
+            0.49559336525729913,
+            0.24609032093567274,
+            0.0
+          ],
+          "minimum_k_at_leakage_epsilon": 4
+        },
+        {
+          "family": "iid",
+          "seed": 6304,
+          "method": "physical_dft",
+          "full_dimension_e4_max_gain_error": 5.329070518200751e-15,
+          "orthonormality_max_error": 0.0,
+          "passed": true,
+          "relative_energy_leakage_by_k": [
+            0.7439479040620132,
+            0.49402408309515233,
+            0.24606424525956982,
+            4.440892098500626e-16
+          ],
+          "minimum_k_at_leakage_epsilon": 4
+        },
+        {
+          "family": "iid",
+          "seed": 6304,
+          "method": "pca",
+          "full_dimension_e4_max_gain_error": 8.881784197001252e-15,
+          "orthonormality_max_error": 8.881784197001252e-16,
+          "passed": true,
+          "relative_energy_leakage_by_k": [
+            0.7439447392591165,
+            0.4938500117643988,
+            0.24685685510794453,
+            8.881784197001252e-16
+          ],
+          "minimum_k_at_leakage_epsilon": 4
+        }
+      ],
+      "cases": [
+        {
+          "family": "iid",
+          "seed": 6301,
+          "snr_db": -4,
+          "sequential_ser": 0.25514450605340666,
+          "e4_ser": 0.12294592780797267,
+          "e4_improvement_vs_sequential": 0.132198578245434,
+          "e4_improvement_passed": true,
+          "subspaces": [
+            {
+              "method": "physical_dft",
+              "k": 1,
+              "mean_ser": 0.3505434975391286,
+              "improvement_vs_sequential": -0.09539899148572197,
+              "retention": -0.7216340202132011,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 2,
+              "mean_ser": 0.23918713911704467,
+              "improvement_vs_sequential": 0.01595736693636199,
+              "retention": 0.12070755335005383,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 3,
+              "mean_ser": 0.16930262041994798,
+              "improvement_vs_sequential": 0.08584188563345868,
+              "retention": 0.6493404601832288,
+              "passed": true
+            },
+            {
+              "method": "physical_dft",
+              "k": 4,
+              "mean_ser": 0.12294592780797267,
+              "improvement_vs_sequential": 0.132198578245434,
+              "retention": 1.0,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 1,
+              "mean_ser": 0.3485802303956573,
+              "improvement_vs_sequential": -0.09343572434225059,
+              "retention": -0.7067831256761474,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 2,
+              "mean_ser": 0.23928118120377556,
+              "improvement_vs_sequential": 0.01586332484963109,
+              "retention": 0.11999618347014253,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 3,
+              "mean_ser": 0.16946493190822795,
+              "improvement_vs_sequential": 0.08567957414517871,
+              "retention": 0.6481126747528996,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 4,
+              "mean_ser": 0.1229459278079727,
+              "improvement_vs_sequential": 0.13219857824543396,
+              "retention": 0.9999999999999998,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "family": "iid",
+          "seed": 6301,
+          "snr_db": 0,
+          "sequential_ser": 0.09034971240450887,
+          "e4_ser": 0.019378082208223,
+          "e4_improvement_vs_sequential": 0.07097163019628586,
+          "e4_improvement_passed": true,
+          "subspaces": [
+            {
+              "method": "physical_dft",
+              "k": 1,
+              "mean_ser": 0.179602250166143,
+              "improvement_vs_sequential": -0.08925253776163414,
+              "retention": -1.2575804939915973,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 2,
+              "mean_ser": 0.08110560825205508,
+              "improvement_vs_sequential": 0.009244104152453792,
+              "retention": 0.1302506949169326,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 3,
+              "mean_ser": 0.03885242223729829,
+              "improvement_vs_sequential": 0.051497290167210566,
+              "retention": 0.7256038789694528,
+              "passed": true
+            },
+            {
+              "method": "physical_dft",
+              "k": 4,
+              "mean_ser": 0.019378082208223,
+              "improvement_vs_sequential": 0.07097163019628586,
+              "retention": 1.0,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 1,
+              "mean_ser": 0.1778727047226724,
+              "improvement_vs_sequential": -0.08752299231816352,
+              "retention": -1.2332109615645244,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 2,
+              "mean_ser": 0.0811229081021026,
+              "improvement_vs_sequential": 0.009226804302406258,
+              "retention": 0.1300069376578745,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 3,
+              "mean_ser": 0.038870355388094927,
+              "improvement_vs_sequential": 0.05147935701641393,
+              "retention": 0.7253511984160114,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 4,
+              "mean_ser": 0.019378082208223006,
+              "improvement_vs_sequential": 0.07097163019628586,
+              "retention": 1.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "family": "iid",
+          "seed": 6302,
+          "snr_db": -4,
+          "sequential_ser": 0.2536312842045083,
+          "e4_ser": 0.12709122640754317,
+          "e4_improvement_vs_sequential": 0.12654005779696517,
+          "e4_improvement_passed": true,
+          "subspaces": [
+            {
+              "method": "physical_dft",
+              "k": 1,
+              "mean_ser": 0.351332495362141,
+              "improvement_vs_sequential": -0.09770121115763271,
+              "retention": -0.7720970960389105,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 2,
+              "mean_ser": 0.23943385285263408,
+              "improvement_vs_sequential": 0.014197431351874274,
+              "retention": 0.11219713029256079,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 3,
+              "mean_ser": 0.17331433910628177,
+              "improvement_vs_sequential": 0.08031694509822655,
+              "retention": 0.6347155714682533,
+              "passed": true
+            },
+            {
+              "method": "physical_dft",
+              "k": 4,
+              "mean_ser": 0.12709122640754317,
+              "improvement_vs_sequential": 0.12654005779696517,
+              "retention": 1.0,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 1,
+              "mean_ser": 0.3516357042337639,
+              "improvement_vs_sequential": -0.09800442002925558,
+              "retention": -0.774493245344527,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 2,
+              "mean_ser": 0.23949206804734496,
+              "improvement_vs_sequential": 0.014139216157163357,
+              "retention": 0.1117370768065388,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 3,
+              "mean_ser": 0.17347561000134598,
+              "improvement_vs_sequential": 0.08015567420316237,
+              "retention": 0.6334411063077984,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 4,
+              "mean_ser": 0.1270912264075432,
+              "improvement_vs_sequential": 0.12654005779696514,
+              "retention": 0.9999999999999998,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "family": "iid",
+          "seed": 6302,
+          "snr_db": 0,
+          "sequential_ser": 0.09005346370096895,
+          "e4_ser": 0.021236829908642924,
+          "e4_improvement_vs_sequential": 0.06881663379232603,
+          "e4_improvement_passed": true,
+          "subspaces": [
+            {
+              "method": "physical_dft",
+              "k": 1,
+              "mean_ser": 0.18244745834665,
+              "improvement_vs_sequential": -0.09239399464568103,
+              "retention": -1.3426113652188578,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 2,
+              "mean_ser": 0.08256338432987878,
+              "improvement_vs_sequential": 0.007490079371090177,
+              "retention": 0.10884111817636481,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 3,
+              "mean_ser": 0.04149450336087018,
+              "improvement_vs_sequential": 0.04855896034009877,
+              "retention": 0.7056282422450274,
+              "passed": true
+            },
+            {
+              "method": "physical_dft",
+              "k": 4,
+              "mean_ser": 0.021236829908642924,
+              "improvement_vs_sequential": 0.06881663379232603,
+              "retention": 1.0,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 1,
+              "mean_ser": 0.18269731628913705,
+              "improvement_vs_sequential": -0.0926438525881681,
+              "retention": -1.3462421435455205,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 2,
+              "mean_ser": 0.08251450747988476,
+              "improvement_vs_sequential": 0.007538956221084202,
+              "retention": 0.10955136579093899,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 3,
+              "mean_ser": 0.0415657200470206,
+              "improvement_vs_sequential": 0.048487743653948354,
+              "retention": 0.7045933661950693,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 4,
+              "mean_ser": 0.021236829908642934,
+              "improvement_vs_sequential": 0.06881663379232603,
+              "retention": 1.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "family": "iid",
+          "seed": 6303,
+          "snr_db": -4,
+          "sequential_ser": 0.253341529008727,
+          "e4_ser": 0.12419226313084389,
+          "e4_improvement_vs_sequential": 0.12914926587788303,
+          "e4_improvement_passed": true,
+          "subspaces": [
+            {
+              "method": "physical_dft",
+              "k": 1,
+              "mean_ser": 0.3465715820247076,
+              "improvement_vs_sequential": -0.09323005301598067,
+              "retention": -0.7218783040093644,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 2,
+              "mean_ser": 0.23484242243900844,
+              "improvement_vs_sequential": 0.018499106569718513,
+              "retention": 0.14323818601656108,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 3,
+              "mean_ser": 0.16864145401466502,
+              "improvement_vs_sequential": 0.08470007499406196,
+              "retention": 0.6558308668525459,
+              "passed": true
+            },
+            {
+              "method": "physical_dft",
+              "k": 4,
+              "mean_ser": 0.1241922631308439,
+              "improvement_vs_sequential": 0.12914926587788303,
+              "retention": 1.0,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 1,
+              "mean_ser": 0.34897811530735856,
+              "improvement_vs_sequential": -0.09563658629863162,
+              "retention": -0.7405120396817486,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 2,
+              "mean_ser": 0.23493724397161614,
+              "improvement_vs_sequential": 0.01840428503711083,
+              "retention": 0.14250398492015423,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 3,
+              "mean_ser": 0.16864595199573085,
+              "improvement_vs_sequential": 0.08469557701299611,
+              "retention": 0.655796039081476,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 4,
+              "mean_ser": 0.12419226313084393,
+              "improvement_vs_sequential": 0.12914926587788303,
+              "retention": 1.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "family": "iid",
+          "seed": 6303,
+          "snr_db": 0,
+          "sequential_ser": 0.0891938741462903,
+          "e4_ser": 0.019705626946619988,
+          "e4_improvement_vs_sequential": 0.06948824719967031,
+          "e4_improvement_passed": true,
+          "subspaces": [
+            {
+              "method": "physical_dft",
+              "k": 1,
+              "mean_ser": 0.17651770037279912,
+              "improvement_vs_sequential": -0.08732382622650883,
+              "retention": -1.2566704406227007,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 2,
+              "mean_ser": 0.07807032875939734,
+              "improvement_vs_sequential": 0.011123545386892952,
+              "retention": 0.16007808277175437,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 3,
+              "mean_ser": 0.03858580694970878,
+              "improvement_vs_sequential": 0.050608067196581535,
+              "retention": 0.7282967873856753,
+              "passed": true
+            },
+            {
+              "method": "physical_dft",
+              "k": 4,
+              "mean_ser": 0.019705626946619988,
+              "improvement_vs_sequential": 0.06948824719967031,
+              "retention": 1.0,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 1,
+              "mean_ser": 0.1794778024977387,
+              "improvement_vs_sequential": -0.09028392835144838,
+              "retention": -1.2992690417420218,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 2,
+              "mean_ser": 0.07819370248490173,
+              "improvement_vs_sequential": 0.011000171661388565,
+              "retention": 0.1583026210141728,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 3,
+              "mean_ser": 0.038539583878696285,
+              "improvement_vs_sequential": 0.05065429026759402,
+              "retention": 0.7289619800315578,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 4,
+              "mean_ser": 0.019705626946619995,
+              "improvement_vs_sequential": 0.06948824719967031,
+              "retention": 1.0,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "family": "iid",
+          "seed": 6304,
+          "snr_db": -4,
+          "sequential_ser": 0.25591305037174034,
+          "e4_ser": 0.12468259031891438,
+          "e4_improvement_vs_sequential": 0.13123046005282596,
+          "e4_improvement_passed": true,
+          "subspaces": [
+            {
+              "method": "physical_dft",
+              "k": 1,
+              "mean_ser": 0.347567728775908,
+              "improvement_vs_sequential": -0.09165467840416769,
+              "retention": -0.6984253378923818,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 2,
+              "mean_ser": 0.23645476435848678,
+              "improvement_vs_sequential": 0.019458286013253532,
+              "retention": 0.14827568237908126,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 3,
+              "mean_ser": 0.16930123267576908,
+              "improvement_vs_sequential": 0.08661181769597123,
+              "retention": 0.6599978210935649,
+              "passed": true
+            },
+            {
+              "method": "physical_dft",
+              "k": 4,
+              "mean_ser": 0.12468259031891436,
+              "improvement_vs_sequential": 0.13123046005282596,
+              "retention": 1.0,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 1,
+              "mean_ser": 0.3464573266379194,
+              "improvement_vs_sequential": -0.09054427626617909,
+              "retention": -0.6899638714192656,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 2,
+              "mean_ser": 0.23637422871284458,
+              "improvement_vs_sequential": 0.019538821658895724,
+              "retention": 0.14888937866277768,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 3,
+              "mean_ser": 0.16964143971514498,
+              "improvement_vs_sequential": 0.08627161065659533,
+              "retention": 0.6574053815087386,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 4,
+              "mean_ser": 0.1246825903189144,
+              "improvement_vs_sequential": 0.1312304600528259,
+              "retention": 0.9999999999999996,
+              "passed": true
+            }
+          ]
+        },
+        {
+          "family": "iid",
+          "seed": 6304,
+          "snr_db": 0,
+          "sequential_ser": 0.0921325009284617,
+          "e4_ser": 0.020133751223147135,
+          "e4_improvement_vs_sequential": 0.07199874970531457,
+          "e4_improvement_passed": true,
+          "subspaces": [
+            {
+              "method": "physical_dft",
+              "k": 1,
+              "mean_ser": 0.17778169176739816,
+              "improvement_vs_sequential": -0.08564919083893643,
+              "retention": -1.18959275250601,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 2,
+              "mean_ser": 0.0799223729092008,
+              "improvement_vs_sequential": 0.012210128019260896,
+              "retention": 0.16958805630981127,
+              "passed": false
+            },
+            {
+              "method": "physical_dft",
+              "k": 3,
+              "mean_ser": 0.039312048925068066,
+              "improvement_vs_sequential": 0.052820452003393636,
+              "retention": 0.7336301285728397,
+              "passed": true
+            },
+            {
+              "method": "physical_dft",
+              "k": 4,
+              "mean_ser": 0.02013375122314713,
+              "improvement_vs_sequential": 0.07199874970531457,
+              "retention": 1.0,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 1,
+              "mean_ser": 0.17610128472868303,
+              "improvement_vs_sequential": -0.08396878380022135,
+              "retention": -1.1662533605638878,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 2,
+              "mean_ser": 0.07984194593673805,
+              "improvement_vs_sequential": 0.01229055499172366,
+              "retention": 0.17070511699200291,
+              "passed": false
+            },
+            {
+              "method": "pca",
+              "k": 3,
+              "mean_ser": 0.03939792711499768,
+              "improvement_vs_sequential": 0.052734573813464025,
+              "retention": 0.7324373552221759,
+              "passed": true
+            },
+            {
+              "method": "pca",
+              "k": 4,
+              "mean_ser": 0.02013375122314714,
+              "improvement_vs_sequential": 0.07199874970531457,
+              "retention": 1.0,
+              "passed": true
+            }
+          ]
+        }
+      ],
+      "k2_diagnostics": [
+        {
+          "method": "physical_dft",
+          "k": 2,
+          "passed": false,
+          "failures": [
+            {
+              "family": "iid",
+              "seed": 6301,
+              "snr_db": -4,
+              "retention": 0.12070755335005383,
+              "e4_improvement_vs_sequential": 0.132198578245434
+            },
+            {
+              "family": "iid",
+              "seed": 6301,
+              "snr_db": 0,
+              "retention": 0.1302506949169326,
+              "e4_improvement_vs_sequential": 0.07097163019628586
+            },
+            {
+              "family": "iid",
+              "seed": 6302,
+              "snr_db": -4,
+              "retention": 0.11219713029256079,
+              "e4_improvement_vs_sequential": 0.12654005779696517
+            },
+            {
+              "family": "iid",
+              "seed": 6302,
+              "snr_db": 0,
+              "retention": 0.10884111817636481,
+              "e4_improvement_vs_sequential": 0.06881663379232603
+            },
+            {
+              "family": "iid",
+              "seed": 6303,
+              "snr_db": -4,
+              "retention": 0.14323818601656108,
+              "e4_improvement_vs_sequential": 0.12914926587788303
+            },
+            {
+              "family": "iid",
+              "seed": 6303,
+              "snr_db": 0,
+              "retention": 0.16007808277175437,
+              "e4_improvement_vs_sequential": 0.06948824719967031
+            },
+            {
+              "family": "iid",
+              "seed": 6304,
+              "snr_db": -4,
+              "retention": 0.14827568237908126,
+              "e4_improvement_vs_sequential": 0.13123046005282596
+            },
+            {
+              "family": "iid",
+              "seed": 6304,
+              "snr_db": 0,
+              "retention": 0.16958805630981127,
+              "e4_improvement_vs_sequential": 0.07199874970531457
+            }
+          ]
+        },
+        {
+          "method": "pca",
+          "k": 2,
+          "passed": false,
+          "failures": [
+            {
+              "family": "iid",
+              "seed": 6301,
+              "snr_db": -4,
+              "retention": 0.11999618347014253,
+              "e4_improvement_vs_sequential": 0.132198578245434
+            },
+            {
+              "family": "iid",
+              "seed": 6301,
+              "snr_db": 0,
+              "retention": 0.1300069376578745,
+              "e4_improvement_vs_sequential": 0.07097163019628586
+            },
+            {
+              "family": "iid",
+              "seed": 6302,
+              "snr_db": -4,
+              "retention": 0.1117370768065388,
+              "e4_improvement_vs_sequential": 0.12654005779696517
+            },
+            {
+              "family": "iid",
+              "seed": 6302,
+              "snr_db": 0,
+              "retention": 0.10955136579093899,
+              "e4_improvement_vs_sequential": 0.06881663379232603
+            },
+            {
+              "family": "iid",
+              "seed": 6303,
+              "snr_db": -4,
+              "retention": 0.14250398492015423,
+              "e4_improvement_vs_sequential": 0.12914926587788303
+            },
+            {
+              "family": "iid",
+              "seed": 6303,
+              "snr_db": 0,
+              "retention": 0.1583026210141728,
+              "e4_improvement_vs_sequential": 0.06948824719967031
+            },
+            {
+              "family": "iid",
+              "seed": 6304,
+              "snr_db": -4,
+              "retention": 0.14888937866277768,
+              "e4_improvement_vs_sequential": 0.13123046005282596
+            },
+            {
+              "family": "iid",
+              "seed": 6304,
+              "snr_db": 0,
+              "retention": 0.17070511699200291,
+              "e4_improvement_vs_sequential": 0.07199874970531457
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

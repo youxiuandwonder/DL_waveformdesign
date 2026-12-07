@@ -1,0 +1,153 @@
+{
+  "stage": "E4",
+  "passed": true,
+  "family": "iid",
+  "seeds": [
+    5201,
+    5202,
+    5203,
+    5204
+  ],
+  "channels_per_seed": 1024,
+  "n_tx": 4,
+  "n_rx": 4,
+  "rx_chains": 1,
+  "tx_beam_norm": 1.0,
+  "modulation": "QPSK",
+  "snr_db": [
+    -4,
+    0
+  ],
+  "ser_method": "stage_b.qpsk_ser averaged over the held-out channels",
+  "ser": [
+    {
+      "snr_db": -4,
+      "mean_qpsk_ser": 0.1258836729455613
+    },
+    {
+      "snr_db": 0,
+      "mean_qpsk_ser": 0.02064327879020715
+    }
+  ],
+  "tolerance": 1e-10,
+  "multistart_seed": 6401,
+  "multistart_count_per_branch": 8,
+  "power_steps": 2,
+  "gains_path": "results/stage-e4-gains.npy",
+  "gains_shape": [
+    4,
+    1024
+  ],
+  "special_cases": [
+    {
+      "case": "zero",
+      "expected_max_gain": 0,
+      "candidate_gain_max_abs_error": 0.0,
+      "candidate_unit_norm_max_abs_error": 0.0,
+      "multistart_gain_max_abs_error": 0.0,
+      "multistart_unit_norm_max_abs_error": 2.220446049250313e-16,
+      "known_row_gain_max_abs_error": 0.0
+    },
+    {
+      "case": "diagonal",
+      "expected_max_gain": 9,
+      "candidate_gain_max_abs_error": 0.0,
+      "candidate_unit_norm_max_abs_error": 0.0,
+      "multistart_gain_max_abs_error": 3.552713678800501e-15,
+      "multistart_unit_norm_max_abs_error": 2.220446049250313e-16,
+      "known_row_gain_max_abs_error": 0.0
+    },
+    {
+      "case": "tied_orthogonal_rows",
+      "expected_max_gain": 1,
+      "candidate_gain_max_abs_error": 0.0,
+      "candidate_unit_norm_max_abs_error": 0.0,
+      "multistart_gain_max_abs_error": 4.440892098500626e-16,
+      "multistart_unit_norm_max_abs_error": 2.220446049250313e-16,
+      "known_row_gain_max_abs_error": 0.0
+    },
+    {
+      "case": "complex_rank_one",
+      "expected_max_gain": 18,
+      "candidate_gain_max_abs_error": 3.552713678800501e-15,
+      "candidate_unit_norm_max_abs_error": 1.1102230246251565e-16,
+      "multistart_gain_max_abs_error": 3.552713678800501e-15,
+      "multistart_unit_norm_max_abs_error": 2.220446049250313e-16,
+      "known_row_gain_max_abs_error": 0.0
+    }
+  ],
+  "cases": [
+    {
+      "seed": 5201,
+      "mean_gain": 6.145851829681509,
+      "ser": [
+        {
+          "snr_db": -4,
+          "mean_qpsk_ser": 0.12694588438281043
+        },
+        {
+          "snr_db": 0,
+          "mean_qpsk_ser": 0.0208674573835847
+        }
+      ],
+      "candidate_gain_max_abs_error": 8.881784197001252e-15,
+      "candidate_unit_norm_max_abs_error": 3.3306690738754696e-16,
+      "multistart_gain_max_abs_error": 1.0658141036401503e-14,
+      "multistart_unit_norm_max_abs_error": 3.3306690738754696e-16
+    },
+    {
+      "seed": 5202,
+      "mean_gain": 6.312324737926531,
+      "ser": [
+        {
+          "snr_db": -4,
+          "mean_qpsk_ser": 0.122540718459333
+        },
+        {
+          "snr_db": 0,
+          "mean_qpsk_ser": 0.01948575088911038
+        }
+      ],
+      "candidate_gain_max_abs_error": 1.0658141036401503e-14,
+      "candidate_unit_norm_max_abs_error": 3.3306690738754696e-16,
+      "multistart_gain_max_abs_error": 1.2434497875801753e-14,
+      "multistart_unit_norm_max_abs_error": 3.3306690738754696e-16
+    },
+    {
+      "seed": 5203,
+      "mean_gain": 6.196844401558747,
+      "ser": [
+        {
+          "snr_db": -4,
+          "mean_qpsk_ser": 0.12560552905838596
+        },
+        {
+          "snr_db": 0,
+          "mean_qpsk_ser": 0.02050710054484839
+        }
+      ],
+      "candidate_gain_max_abs_error": 8.881784197001252e-15,
+      "candidate_unit_norm_max_abs_error": 4.440892098500626e-16,
+      "multistart_gain_max_abs_error": 1.2434497875801753e-14,
+      "multistart_unit_norm_max_abs_error": 3.3306690738754696e-16
+    },
+    {
+      "seed": 5204,
+      "mean_gain": 6.124746850140141,
+      "ser": [
+        {
+          "snr_db": -4,
+          "mean_qpsk_ser": 0.1284425598817158
+        },
+        {
+          "snr_db": 0,
+          "mean_qpsk_ser": 0.02171280634328513
+        }
+      ],
+      "candidate_gain_max_abs_error": 1.2434497875801753e-14,
+      "candidate_unit_norm_max_abs_error": 3.3306690738754696e-16,
+      "multistart_gain_max_abs_error": 8.881784197001252e-15,
+      "multistart_unit_norm_max_abs_error": 3.3306690738754696e-16
+    }
+  ]
+}

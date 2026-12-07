@@ -1,0 +1,253 @@
+{
+  "lmmse": {
+    "ill_conditioned": {
+      "mse": 2.909201907857622,
+      "noise_variance": 0.001,
+      "reference_mse": 2.9092019078576232,
+      "residuals": {
+        "error_covariance": 7.116529740665351e-16,
+        "error_trace": 4.579495242154878e-16,
+        "filter": 1.252764747848058e-13
+      },
+      "shape": [
+        5,
+        4
+      ]
+    },
+    "rank_deficient_tall": {
+      "mse": 2.1790123456790127,
+      "noise_variance": 0.05,
+      "reference_mse": 2.1790123456790123,
+      "residuals": {
+        "error_covariance": 4.814473604438459e-16,
+        "error_trace": 2.038029801578191e-16,
+        "filter": 4.8418016974776815e-15
+      },
+      "shape": [
+        7,
+        4
+      ]
+    },
+    "rank_deficient_wide": {
+      "mse": 5.179012345679013,
+      "noise_variance": 0.05,
+      "reference_mse": 5.179012345679013,
+      "residuals": {
+        "error_covariance": 4.7265455284645e-16,
+        "error_trace": 0.0,
+        "filter": 3.340017823806066e-15
+      },
+      "shape": [
+        3,
+        7
+      ]
+    },
+    "tall": {
+      "mse": 0.1967395732028424,
+      "noise_variance": 0.25,
+      "reference_mse": 0.19673957320284247,
+      "residuals": {
+        "error_covariance": 6.01740996493668e-17,
+        "error_trace": 5.551115123125783e-17,
+        "filter": 1.348523428219709e-15
+      },
+      "shape": [
+        6,
+        3
+      ]
+    },
+    "wide": {
+      "mse": 3.649649781194193,
+      "noise_variance": 0.8,
+      "reference_mse": 3.6496497811941926,
+      "residuals": {
+        "error_covariance": 4.358410804062523e-16,
+        "error_trace": 1.216799519061671e-16,
+        "filter": 5.648975911686302e-16
+      },
+      "shape": [
+        3,
+        6
+      ]
+    },
+    "zero_channel": {
+      "mse": 4.0,
+      "noise_variance": 1.0,
+      "reference_mse": 4.0,
+      "residuals": {
+        "error_covariance": 0.0,
+        "error_trace": 0.0,
+        "filter": 0.0
+      },
+      "shape": [
+        2,
+        4
+      ]
+    }
+  },
+  "max_residual": 1.252764747848058e-13,
+  "passed": true,
+  "seed": 1729,
+  "tolerance": 1e-10,
+  "water_filling": {
+    "activation_boundary": {
+      "capacity_nats_per_use": 1.3862943611198906,
+      "gains": [
+        4.0,
+        1.0,
+        0.0
+      ],
+      "noise_variance": 1.0,
+      "power": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "power_budget": 0.75,
+      "reference_power": [
+        0.75,
+        0.0,
+        0.0
+      ],
+      "residuals": {
+        "active_stationarity": 0.0,
+        "analytic_power": 0.0,
+        "budget_complementarity": 0.0,
+        "inactive_stationarity": 0.0,
+        "nonnegative_power": 0.0,
+        "power_budget": 0.0
+      }
+    },
+    "equal_modes": {
+      "capacity_nats_per_use": 3.8918202981106265,
+      "gains": [
+        2.0,
+        0.0,
+        2.0
+      ],
+      "noise_variance": 0.5,
+      "power": [
+        1.5,
+        0.0,
+        1.5
+      ],
+      "power_budget": 3.0,
+      "reference_power": [
+        1.5,
+        0.0,
+        1.5
+      ],
+      "residuals": {
+        "active_stationarity": 0.0,
+        "analytic_power": 0.0,
+        "budget_complementarity": 0.0,
+        "inactive_stationarity": 0.0,
+        "nonnegative_power": 0.0,
+        "power_budget": 0.0
+      }
+    },
+    "rectangular_complex_channel": {
+      "capacity_nats_per_use": 3.415823837639073,
+      "gains": [
+        7.693306790501986,
+        2.9273638153741834,
+        1.5472176733529177
+      ],
+      "noise_variance": 0.8,
+      "power": [
+        0.6607892030847183,
+        0.49149227534029327,
+        0.24771852157498842
+      ],
+      "power_budget": 1.4,
+      "residuals": {
+        "active_stationarity": 1.698143175035882e-16,
+        "budget_complementarity": 0.0,
+        "inactive_stationarity": 0.0,
+        "nonnegative_power": 0.0,
+        "power_budget": 0.0
+      }
+    },
+    "unequal_active_modes": {
+      "capacity_nats_per_use": 2.357309992683292,
+      "gains": [
+        1.0,
+        4.0
+      ],
+      "noise_variance": 1.0,
+      "power": [
+        0.625,
+        1.375
+      ],
+      "power_budget": 2.0,
+      "reference_power": [
+        0.625,
+        1.375
+      ],
+      "residuals": {
+        "active_stationarity": 0.0,
+        "analytic_power": 0.0,
+        "budget_complementarity": 0.0,
+        "inactive_stationarity": 0.0,
+        "nonnegative_power": 0.0,
+        "power_budget": 0.0
+      }
+    },
+    "zero_budget": {
+      "capacity_nats_per_use": 0.0,
+      "gains": [
+        4.0,
+        1.0,
+        0.0
+      ],
+      "noise_variance": 1.0,
+      "power": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "power_budget": 0.0,
+      "reference_power": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "residuals": {
+        "active_stationarity": 0.0,
+        "analytic_power": 0.0,
+        "budget_complementarity": 0.0,
+        "inactive_stationarity": 0.0,
+        "nonnegative_power": 0.0,
+        "power_budget": 0.0
+      }
+    },
+    "zero_channel": {
+      "capacity_nats_per_use": 0.0,
+      "gains": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "noise_variance": 1.0,
+      "power": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "power_budget": 2.0,
+      "reference_power": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "residuals": {
+        "active_stationarity": 0.0,
+        "analytic_power": 0.0,
+        "budget_complementarity": 0.0,
+        "inactive_stationarity": 0.0,
+        "nonnegative_power": 0.0,
+        "power_budget": 0.0
+      }
+    }
+  }
+}

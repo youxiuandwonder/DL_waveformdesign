@@ -1,0 +1,236 @@
+{
+  "passed": true,
+  "gain_absolute_tolerance": 1e-10,
+  "formula_relative_tolerance": 5e-13,
+  "simulation_familywise_miss_probability": 1e-08,
+  "simulation_seed": 71503,
+  "symbols_per_case": 500000,
+  "gain_checks": [
+    {
+      "case": "zero",
+      "channels": 1,
+      "max_gain_error": {
+        "sequential": 0.0,
+        "joint": 0.0,
+        "alternating": 0.0
+      },
+      "stage_full_receive_control_error": 0.0,
+      "scalar_fixture_error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "local_optimum",
+      "channels": 1,
+      "max_gain_error": {
+        "sequential": 0.0,
+        "joint": 0.0,
+        "alternating": 0.0
+      },
+      "stage_full_receive_control_error": 3.552713678800501e-15,
+      "scalar_fixture_error": 3.552713678800501e-15,
+      "passed": true
+    },
+    {
+      "case": "multi_step",
+      "channels": 1,
+      "max_gain_error": {
+        "sequential": 0.0,
+        "joint": 0.0,
+        "alternating": 0.0
+      },
+      "stage_full_receive_control_error": 0.0,
+      "scalar_fixture_error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "total_tie",
+      "channels": 1,
+      "max_gain_error": {
+        "sequential": 0.0,
+        "joint": 0.0,
+        "alternating": 0.0
+      },
+      "stage_full_receive_control_error": 0.0,
+      "scalar_fixture_error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "transmit_tie",
+      "channels": 1,
+      "max_gain_error": {
+        "sequential": 0.0,
+        "joint": 0.0,
+        "alternating": 0.0
+      },
+      "stage_full_receive_control_error": 3.552713678800501e-15,
+      "scalar_fixture_error": 7.105427357601002e-15,
+      "passed": true
+    },
+    {
+      "case": "receive_tie",
+      "channels": 1,
+      "max_gain_error": {
+        "sequential": 0.0,
+        "joint": 0.0,
+        "alternating": 0.0
+      },
+      "stage_full_receive_control_error": 0.0,
+      "scalar_fixture_error": 0.0,
+      "passed": true
+    },
+    {
+      "case": "iid/71501",
+      "channels": 128,
+      "max_gain_error": {
+        "sequential": 1.7763568394002505e-15,
+        "joint": 2.6645352591003757e-15,
+        "alternating": 2.6645352591003757e-15
+      },
+      "stage_full_receive_control_error": 4.440892098500626e-15,
+      "passed": true
+    },
+    {
+      "case": "iid/71502",
+      "channels": 128,
+      "max_gain_error": {
+        "sequential": 1.7763568394002505e-15,
+        "joint": 2.6645352591003757e-15,
+        "alternating": 1.7763568394002505e-15
+      },
+      "stage_full_receive_control_error": 7.105427357601002e-15,
+      "passed": true
+    },
+    {
+      "case": "tx_correlated/71501",
+      "channels": 128,
+      "max_gain_error": {
+        "sequential": 3.552713678800501e-15,
+        "joint": 3.552713678800501e-15,
+        "alternating": 3.552713678800501e-15
+      },
+      "stage_full_receive_control_error": 1.4210854715202004e-14,
+      "passed": true
+    },
+    {
+      "case": "tx_correlated/71502",
+      "channels": 128,
+      "max_gain_error": {
+        "sequential": 3.552713678800501e-15,
+        "joint": 3.552713678800501e-15,
+        "alternating": 3.552713678800501e-15
+      },
+      "stage_full_receive_control_error": 1.4210854715202004e-14,
+      "passed": true
+    }
+  ],
+  "ser_checks": [
+    {
+      "gain": 0.0,
+      "snr_db": 0,
+      "stage_ser": 0.75,
+      "theoretical_ser": 0.75,
+      "simulated_ser": 0.750648,
+      "symbol_errors": 375324,
+      "formula_relative_error": 0.0,
+      "simulation_absolute_error": 0.0006479999999999819,
+      "simulation_tolerance": 0.004026325363032156,
+      "passed": true
+    },
+    {
+      "gain": 0.25,
+      "snr_db": 0,
+      "stage_ser": 0.5218796646488839,
+      "theoretical_ser": 0.5218796646488839,
+      "simulated_ser": 0.521888,
+      "symbol_errors": 260944,
+      "formula_relative_error": 0.0,
+      "simulation_absolute_error": 8.335351116106615e-06,
+      "simulation_tolerance": 0.004640382257918968,
+      "passed": true
+    },
+    {
+      "gain": 1.0,
+      "snr_db": 0,
+      "stage_ser": 0.292139018262859,
+      "theoretical_ser": 0.292139018262859,
+      "simulated_ser": 0.291582,
+      "symbol_errors": 145791,
+      "formula_relative_error": 0.0,
+      "simulation_absolute_error": 0.000557018262858977,
+      "simulation_tolerance": 0.0042269829642298,
+      "passed": true
+    },
+    {
+      "gain": 4.0,
+      "snr_db": 0,
+      "stage_ser": 0.04498269539269883,
+      "theoretical_ser": 0.044982695392698835,
+      "simulated_ser": 0.044974,
+      "symbol_errors": 22487,
+      "formula_relative_error": 1.5425696133436867e-16,
+      "simulation_absolute_error": 8.695392698834792e-06,
+      "simulation_tolerance": 0.0019420572170046444,
+      "passed": true
+    },
+    {
+      "gain": 0.25,
+      "snr_db": 8,
+      "stage_ser": 0.19820203359811372,
+      "theoretical_ser": 0.19820203359811367,
+      "simulated_ser": 0.198422,
+      "symbol_errors": 99211,
+      "formula_relative_error": 2.8007357050541454e-16,
+      "simulation_absolute_error": 0.00021996640188631789,
+      "simulation_tolerance": 0.003709017716933343,
+      "passed": true
+    },
+    {
+      "gain": 1.0,
+      "snr_db": 8,
+      "stage_ser": 0.011972720144284655,
+      "theoretical_ser": 0.011972720144284653,
+      "simulated_ser": 0.011848,
+      "symbol_errors": 5924,
+      "formula_relative_error": 1.4488967044008808e-16,
+      "simulation_absolute_error": 0.0001247201442846537,
+      "simulation_tolerance": 0.0010325988091648816,
+      "passed": true
+    },
+    {
+      "gain": 0.04,
+      "snr_db": 16,
+      "stage_ser": 0.19626935892811853,
+      "theoretical_ser": 0.19626935892811864,
+      "simulated_ser": 0.196168,
+      "symbol_errors": 98084,
+      "formula_relative_error": 5.65662939283234e-16,
+      "simulation_absolute_error": 0.00010135892811863334,
+      "simulation_tolerance": 0.0036954404890617745,
+      "passed": true
+    },
+    {
+      "gain": 0.25,
+      "snr_db": 16,
+      "stage_ser": 0.0016055097806155904,
+      "theoretical_ser": 0.0016055097806155936,
+      "simulated_ser": 0.001514,
+      "symbol_errors": 757,
+      "formula_relative_error": 2.0259026489451722e-15,
+      "simulation_absolute_error": 9.150978061559368e-05,
+      "simulation_tolerance": 0.0003980641410731132,
+      "passed": true
+    },
+    {
+      "gain": 1.0,
+      "snr_db": 16,
+      "stage_ser": 2.798055618599627e-10,
+      "theoretical_ser": 2.798055618599651e-10,
+      "simulated_ser": 0.0,
+      "symbol_errors": 0,
+      "formula_relative_error": 8.499274443587185e-15,
+      "simulation_absolute_error": 2.798055618599651e-10,
+      "simulation_tolerance": 2.8569176962027216e-05,
+      "passed": true
+    }
+  ]
+}

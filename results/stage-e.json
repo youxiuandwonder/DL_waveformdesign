@@ -1,0 +1,587 @@
+{
+  "stage": "E",
+  "passed": true,
+  "checkpoint": "results/stage-e-model.pt",
+  "architecture": "Shared row MLP, 4 \u2192 64 \u2192 64 \u2192 5, GELU, learned branch score and four real beam coordinates with unit normalization",
+  "trainable_parameters": 4805,
+  "beam_subspace": {
+    "basis": "physical unitary DFT",
+    "zero_based_columns": [
+      0,
+      1
+    ]
+  },
+  "noise": {
+    "proper_complex_variance_per_entry": 0.25,
+    "seed_offset": 100000,
+    "seed_derivation": "SeedSequence([channel_seed + seed_offset, family_index])",
+    "family_order": [
+      "two_mode",
+      "shifted",
+      "variable"
+    ]
+  },
+  "teacher": "Projected matched filter with exhaustive receive branch selection on the same observed CSI",
+  "ser_method": "Exact coherent QPSK SER with true scalar receiver phase for the beam and branch chosen from each realized observation",
+  "observed_phase_diagnostic": "Exact QPSK SER using the noisy scalar estimate for receiver phase correction, outside the E gate",
+  "perfect_csi_references": "Analytical projected matched filtering in fixed DFT K2 and full-space matched filtering, each with exhaustive branch selection on true CSI",
+  "holdout_seeds": [
+    7201,
+    7202,
+    7203,
+    7204
+  ],
+  "holdout_channels_per_seed_and_family": 1024,
+  "snr_db": [
+    -4,
+    0
+  ],
+  "maximum_allowed_mean_ser_excess": 0.008,
+  "maximum_allowed_feasibility_residual": 1e-06,
+  "maximum_mean_ser_excess": 0.0005780700099373066,
+  "maximum_feasibility_residual": 3.3306690738754696e-16,
+  "training": {
+    "method": "AdamW with cosine annealing; equally weighted MSE on teacher row log1p-power and normalized complex matched-filter coefficients",
+    "cpu_threads": 1,
+    "model_seed": 7103,
+    "epochs": 32,
+    "batch_size": 256,
+    "learning_rate": 0.002,
+    "minimum_learning_rate": 0.0002,
+    "families": [
+      "two_mode",
+      "shifted"
+    ],
+    "train_seed": 7101,
+    "train_channels_per_family": 8192,
+    "validation_seed": 7102,
+    "validation_channels_per_family": 1024,
+    "selection_metric": "Mean QPSK SER excess over teacher on the observed validation channels, averaged over both SNRs",
+    "selected_epoch": 32,
+    "selected_validation_observed_ser_excess": 2.90357940174591e-05,
+    "history": [
+      {
+        "epoch": 1,
+        "train_loss": 0.5172166544070933,
+        "validation_observed_ser_excess": 0.0009733191780692275
+      },
+      {
+        "epoch": 2,
+        "train_loss": 0.021941164042800665,
+        "validation_observed_ser_excess": 0.00032849645507457737
+      },
+      {
+        "epoch": 3,
+        "train_loss": 0.0177963587193517,
+        "validation_observed_ser_excess": 0.0002308903179795744
+      },
+      {
+        "epoch": 4,
+        "train_loss": 0.013591744165751152,
+        "validation_observed_ser_excess": 0.00018803429349984572
+      },
+      {
+        "epoch": 5,
+        "train_loss": 0.00857586543133948,
+        "validation_observed_ser_excess": 0.00014747280247443017
+      },
+      {
+        "epoch": 6,
+        "train_loss": 0.004012146189779742,
+        "validation_observed_ser_excess": 0.00011721362434178684
+      },
+      {
+        "epoch": 7,
+        "train_loss": 0.0016469821994178346,
+        "validation_observed_ser_excess": 0.00010324454952898685
+      },
+      {
+        "epoch": 8,
+        "train_loss": 0.0010023945542343426,
+        "validation_observed_ser_excess": 9.326759359571096e-05
+      },
+      {
+        "epoch": 9,
+        "train_loss": 0.0008490381314913975,
+        "validation_observed_ser_excess": 9.386684817947155e-05
+      },
+      {
+        "epoch": 10,
+        "train_loss": 0.0007810560282450751,
+        "validation_observed_ser_excess": 7.460502412761658e-05
+      },
+      {
+        "epoch": 11,
+        "train_loss": 0.0007340907504840288,
+        "validation_observed_ser_excess": 6.910096091054226e-05
+      },
+      {
+        "epoch": 12,
+        "train_loss": 0.0007002328939051949,
+        "validation_observed_ser_excess": 6.026750973880248e-05
+      },
+      {
+        "epoch": 13,
+        "train_loss": 0.000670014766001259,
+        "validation_observed_ser_excess": 5.5428764294155266e-05
+      },
+      {
+        "epoch": 14,
+        "train_loss": 0.0006439312637667172,
+        "validation_observed_ser_excess": 5.3458801681996424e-05
+      },
+      {
+        "epoch": 15,
+        "train_loss": 0.0006212946964296862,
+        "validation_observed_ser_excess": 5.213019382186106e-05
+      },
+      {
+        "epoch": 16,
+        "train_loss": 0.0006012754197399772,
+        "validation_observed_ser_excess": 4.875040205590333e-05
+      },
+      {
+        "epoch": 17,
+        "train_loss": 0.0005828570815538114,
+        "validation_observed_ser_excess": 4.814015056845698e-05
+      },
+      {
+        "epoch": 18,
+        "train_loss": 0.0005668726971634896,
+        "validation_observed_ser_excess": 4.615028027766812e-05
+      },
+      {
+        "epoch": 19,
+        "train_loss": 0.0005521706621038902,
+        "validation_observed_ser_excess": 4.0965620568213866e-05
+      },
+      {
+        "epoch": 20,
+        "train_loss": 0.0005392834250415035,
+        "validation_observed_ser_excess": 3.941800329573995e-05
+      },
+      {
+        "epoch": 21,
+        "train_loss": 0.0005270771157483978,
+        "validation_observed_ser_excess": 4.1606267492337275e-05
+      },
+      {
+        "epoch": 22,
+        "train_loss": 0.0005173944714442769,
+        "validation_observed_ser_excess": 3.701409080247936e-05
+      },
+      {
+        "epoch": 23,
+        "train_loss": 0.0005073665765849,
+        "validation_observed_ser_excess": 3.7550358340845154e-05
+      },
+      {
+        "epoch": 24,
+        "train_loss": 0.0004990801567146264,
+        "validation_observed_ser_excess": 3.421845030959496e-05
+      },
+      {
+        "epoch": 25,
+        "train_loss": 0.0004915781096315186,
+        "validation_observed_ser_excess": 3.4589045183349714e-05
+      },
+      {
+        "epoch": 26,
+        "train_loss": 0.00048467884880665224,
+        "validation_observed_ser_excess": 3.3459131543580315e-05
+      },
+      {
+        "epoch": 27,
+        "train_loss": 0.00047927357900334755,
+        "validation_observed_ser_excess": 3.292519088733569e-05
+      },
+      {
+        "epoch": 28,
+        "train_loss": 0.00047364366491819965,
+        "validation_observed_ser_excess": 3.418126003120354e-05
+      },
+      {
+        "epoch": 29,
+        "train_loss": 0.0004690160103564267,
+        "validation_observed_ser_excess": 2.9463471217452616e-05
+      },
+      {
+        "epoch": 30,
+        "train_loss": 0.000464691170691367,
+        "validation_observed_ser_excess": 3.193302699180935e-05
+      },
+      {
+        "epoch": 31,
+        "train_loss": 0.0004607683372341853,
+        "validation_observed_ser_excess": 3.16570934353124e-05
+      },
+      {
+        "epoch": 32,
+        "train_loss": 0.0004572723692035652,
+        "validation_observed_ser_excess": 2.90357940174591e-05
+      }
+    ]
+  },
+  "cases": [
+    {
+      "family": "two_mode",
+      "seed": 7201,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.14283390082159259,
+      "same_observation_teacher_ser": 0.14306570934365942,
+      "perfect_csi_k2_ser": 0.12049638487523207,
+      "perfect_csi_full_ser": 0.11577753257164397,
+      "hypernetwork_observed_phase_ser": 0.15545161680288128,
+      "teacher_observed_phase_ser": 0.1555680876119579,
+      "mean_ser_excess": -0.00023180852206682788,
+      "teacher_receive_index_agreement": 0.9853515625,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "two_mode",
+      "seed": 7201,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.03411648400494722,
+      "same_observation_teacher_ser": 0.03439518732026438,
+      "perfect_csi_k2_ser": 0.022029484688949934,
+      "perfect_csi_full_ser": 0.020148651737505133,
+      "hypernetwork_observed_phase_ser": 0.0449074078516575,
+      "teacher_observed_phase_ser": 0.045059995912665164,
+      "mean_ser_excess": -0.0002787033153171587,
+      "teacher_receive_index_agreement": 0.9853515625,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "two_mode",
+      "seed": 7202,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.14628345045007918,
+      "same_observation_teacher_ser": 0.14624126320205932,
+      "perfect_csi_k2_ser": 0.12386515136233514,
+      "perfect_csi_full_ser": 0.11872231469666403,
+      "hypernetwork_observed_phase_ser": 0.15910388095501105,
+      "teacher_observed_phase_ser": 0.1593406291675104,
+      "mean_ser_excess": 4.218724801983417e-05,
+      "teacher_receive_index_agreement": 0.9853515625,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "two_mode",
+      "seed": 7202,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.035097503319392855,
+      "same_observation_teacher_ser": 0.035158577191039,
+      "perfect_csi_k2_ser": 0.022913220638585273,
+      "perfect_csi_full_ser": 0.020700169544320794,
+      "hypernetwork_observed_phase_ser": 0.04642969220752065,
+      "teacher_observed_phase_ser": 0.04685580584667749,
+      "mean_ser_excess": -6.107387164615092e-05,
+      "teacher_receive_index_agreement": 0.9853515625,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "two_mode",
+      "seed": 7203,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.14372342899769538,
+      "same_observation_teacher_ser": 0.1432173342545751,
+      "perfect_csi_k2_ser": 0.12007470044743013,
+      "perfect_csi_full_ser": 0.11532714408183044,
+      "hypernetwork_observed_phase_ser": 0.15670187508081218,
+      "teacher_observed_phase_ser": 0.15608332866449948,
+      "mean_ser_excess": 0.0005060947431202543,
+      "teacher_receive_index_agreement": 0.98828125,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "two_mode",
+      "seed": 7203,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.03491624267702506,
+      "same_observation_teacher_ser": 0.03452098629481259,
+      "perfect_csi_k2_ser": 0.022123357143124682,
+      "perfect_csi_full_ser": 0.020159725863243185,
+      "hypernetwork_observed_phase_ser": 0.04618052690762731,
+      "teacher_observed_phase_ser": 0.04564398629390447,
+      "mean_ser_excess": 0.00039525638221247117,
+      "teacher_receive_index_agreement": 0.98828125,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "two_mode",
+      "seed": 7204,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.13968835547905178,
+      "same_observation_teacher_ser": 0.1391102854691145,
+      "perfect_csi_k2_ser": 0.11772623557631143,
+      "perfect_csi_full_ser": 0.11283496511662151,
+      "hypernetwork_observed_phase_ser": 0.15219906836801514,
+      "teacher_observed_phase_ser": 0.15178720182279382,
+      "mean_ser_excess": 0.0005780700099373066,
+      "teacher_receive_index_agreement": 0.994140625,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "two_mode",
+      "seed": 7204,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.03182628340993588,
+      "same_observation_teacher_ser": 0.031430346613186014,
+      "perfect_csi_k2_ser": 0.020492574918531084,
+      "perfect_csi_full_ser": 0.018556086514504556,
+      "hypernetwork_observed_phase_ser": 0.042552173108326485,
+      "teacher_observed_phase_ser": 0.042276162758005345,
+      "mean_ser_excess": 0.0003959367967498676,
+      "teacher_receive_index_agreement": 0.994140625,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "shifted",
+      "seed": 7201,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.17783525384047874,
+      "same_observation_teacher_ser": 0.17776469968034989,
+      "perfect_csi_k2_ser": 0.15059293626790782,
+      "perfect_csi_full_ser": 0.11972728520008691,
+      "hypernetwork_observed_phase_ser": 0.19253068303359577,
+      "teacher_observed_phase_ser": 0.19239575580457846,
+      "mean_ser_excess": 7.055416012883827e-05,
+      "teacher_receive_index_agreement": 0.9921875,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "shifted",
+      "seed": 7201,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.052106896435891434,
+      "same_observation_teacher_ser": 0.05198841869865559,
+      "perfect_csi_k2_ser": 0.03380025928636368,
+      "perfect_csi_full_ser": 0.01998884269322771,
+      "hypernetwork_observed_phase_ser": 0.06732416993093565,
+      "teacher_observed_phase_ser": 0.06708009512075576,
+      "mean_ser_excess": 0.00011847773723584163,
+      "teacher_receive_index_agreement": 0.9921875,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "shifted",
+      "seed": 7202,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.17625014871636946,
+      "same_observation_teacher_ser": 0.17650369612614397,
+      "perfect_csi_k2_ser": 0.15114083754490454,
+      "perfect_csi_full_ser": 0.12139231354639621,
+      "hypernetwork_observed_phase_ser": 0.19119727196128794,
+      "teacher_observed_phase_ser": 0.19122229671432664,
+      "mean_ser_excess": -0.00025354740977450823,
+      "teacher_receive_index_agreement": 0.982421875,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "shifted",
+      "seed": 7202,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.04914750576914968,
+      "same_observation_teacher_ser": 0.04929177149565033,
+      "perfect_csi_k2_ser": 0.03343905590541459,
+      "perfect_csi_full_ser": 0.020511203320690268,
+      "hypernetwork_observed_phase_ser": 0.06436952525638988,
+      "teacher_observed_phase_ser": 0.0642445802961843,
+      "mean_ser_excess": -0.00014426572650063938,
+      "teacher_receive_index_agreement": 0.982421875,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "shifted",
+      "seed": 7203,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.1831360327178615,
+      "same_observation_teacher_ser": 0.18299621777340785,
+      "perfect_csi_k2_ser": 0.15370890913713622,
+      "perfect_csi_full_ser": 0.12285824966367487,
+      "hypernetwork_observed_phase_ser": 0.19628163651249195,
+      "teacher_observed_phase_ser": 0.1961022689077363,
+      "mean_ser_excess": 0.0001398149444535979,
+      "teacher_receive_index_agreement": 0.9921875,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "shifted",
+      "seed": 7203,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.055296441204885666,
+      "same_observation_teacher_ser": 0.0552230412989625,
+      "perfect_csi_k2_ser": 0.03545606452810946,
+      "perfect_csi_full_ser": 0.021504436742425918,
+      "hypernetwork_observed_phase_ser": 0.06888027859726573,
+      "teacher_observed_phase_ser": 0.06878854311335869,
+      "mean_ser_excess": 7.339990592316684e-05,
+      "teacher_receive_index_agreement": 0.9921875,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "shifted",
+      "seed": 7204,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.18088705698020077,
+      "same_observation_teacher_ser": 0.18139328227532694,
+      "perfect_csi_k2_ser": 0.15341060829174744,
+      "perfect_csi_full_ser": 0.12306966430222081,
+      "hypernetwork_observed_phase_ser": 0.19448422292781994,
+      "teacher_observed_phase_ser": 0.19499861344527528,
+      "mean_ser_excess": -0.0005062252951261798,
+      "teacher_receive_index_agreement": 0.9814453125,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "shifted",
+      "seed": 7204,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.054308671950336576,
+      "same_observation_teacher_ser": 0.05478140801426454,
+      "perfect_csi_k2_ser": 0.03544541945694371,
+      "perfect_csi_full_ser": 0.021616835598967814,
+      "hypernetwork_observed_phase_ser": 0.06792597012464661,
+      "teacher_observed_phase_ser": 0.06843961573706066,
+      "mean_ser_excess": -0.0004727360639279601,
+      "teacher_receive_index_agreement": 0.9814453125,
+      "feasibility_residual": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "family": "variable",
+      "seed": 7201,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.16894994966116111,
+      "same_observation_teacher_ser": 0.16914768354092727,
+      "perfect_csi_k2_ser": 0.14304923871466863,
+      "perfect_csi_full_ser": 0.12096646273059677,
+      "hypernetwork_observed_phase_ser": 0.18200792991775042,
+      "teacher_observed_phase_ser": 0.18210372998283675,
+      "mean_ser_excess": -0.00019773387976616675,
+      "teacher_receive_index_agreement": 0.9921875,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "variable",
+      "seed": 7201,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.04675723864813176,
+      "same_observation_teacher_ser": 0.04697599409476065,
+      "perfect_csi_k2_ser": 0.030488762969900766,
+      "perfect_csi_full_ser": 0.020815247953062818,
+      "hypernetwork_observed_phase_ser": 0.05912056305554276,
+      "teacher_observed_phase_ser": 0.05916916922961522,
+      "mean_ser_excess": -0.00021875544662888205,
+      "teacher_receive_index_agreement": 0.9921875,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "variable",
+      "seed": 7202,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.16509679976559655,
+      "same_observation_teacher_ser": 0.16552369944461864,
+      "perfect_csi_k2_ser": 0.14102307989295598,
+      "perfect_csi_full_ser": 0.11888410332463947,
+      "hypernetwork_observed_phase_ser": 0.17929938055486128,
+      "teacher_observed_phase_ser": 0.17974551101597946,
+      "mean_ser_excess": -0.0004268996790220922,
+      "teacher_receive_index_agreement": 0.9833984375,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "variable",
+      "seed": 7202,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.0436348144723437,
+      "same_observation_teacher_ser": 0.043937614038106185,
+      "perfect_csi_k2_ser": 0.02945938837515622,
+      "perfect_csi_full_ser": 0.019719659978392895,
+      "hypernetwork_observed_phase_ser": 0.057241278308278784,
+      "teacher_observed_phase_ser": 0.057599064891154156,
+      "mean_ser_excess": -0.00030279956576248463,
+      "teacher_receive_index_agreement": 0.9833984375,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "variable",
+      "seed": 7203,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.1721340260547977,
+      "same_observation_teacher_ser": 0.17210884249497777,
+      "perfect_csi_k2_ser": 0.14289050232435813,
+      "perfect_csi_full_ser": 0.12179049773739456,
+      "hypernetwork_observed_phase_ser": 0.18528423807083094,
+      "teacher_observed_phase_ser": 0.1852556995216686,
+      "mean_ser_excess": 2.518355981993224e-05,
+      "teacher_receive_index_agreement": 0.9873046875,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "variable",
+      "seed": 7203,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.04839108087410568,
+      "same_observation_teacher_ser": 0.04850469638796872,
+      "perfect_csi_k2_ser": 0.030030171202212595,
+      "perfect_csi_full_ser": 0.020940467073934512,
+      "hypernetwork_observed_phase_ser": 0.061814703300728725,
+      "teacher_observed_phase_ser": 0.06191355593700434,
+      "mean_ser_excess": -0.00011361551386303306,
+      "teacher_receive_index_agreement": 0.9873046875,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "variable",
+      "seed": 7204,
+      "snr_db": -4,
+      "hypernetwork_ser": 0.16097998086019472,
+      "same_observation_teacher_ser": 0.16123150340909298,
+      "perfect_csi_k2_ser": 0.13820623617173283,
+      "perfect_csi_full_ser": 0.11721687247114979,
+      "hypernetwork_observed_phase_ser": 0.1742469881953211,
+      "teacher_observed_phase_ser": 0.174471275192002,
+      "mean_ser_excess": -0.00025152254889825493,
+      "teacher_receive_index_agreement": 0.9931640625,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "family": "variable",
+      "seed": 7204,
+      "snr_db": 0,
+      "hypernetwork_ser": 0.04255536808524604,
+      "same_observation_teacher_ser": 0.04274832822950407,
+      "perfect_csi_k2_ser": 0.029039884650108202,
+      "perfect_csi_full_ser": 0.01993293673500015,
+      "hypernetwork_observed_phase_ser": 0.054759205851945374,
+      "teacher_observed_phase_ser": 0.05491632775093491,
+      "mean_ser_excess": -0.0001929601442580308,
+      "teacher_receive_index_agreement": 0.9931640625,
+      "feasibility_residual": 3.3306690738754696e-16,
+      "passed": true
+    }
+  ]
+}
