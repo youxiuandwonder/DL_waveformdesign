@@ -1,0 +1,836 @@
+{
+  "upstream_commit": "ab6adf60809e98d3a1127de1934c6933075bff45",
+  "passed": true,
+  "max_absolute_error": 9.155133597044475e-16,
+  "tolerance": 1e-10,
+  "cases": [
+    {
+      "scenario": "CH4",
+      "seed": 890701,
+      "family": "T0",
+      "candidate": "T0-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.2887833992611187e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 7.108895957933346e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 0.0,
+        "relative_covariance_change": 0.0,
+        "relative_outside_G0_subspace": 6.349190456340639e-16,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.53782860977368,
+      "physical_hg_gram_offdiagonal_energy": 2.979672821531938,
+      "analyzed_ahg_gram_offdiagonal_energy": 2.6341586760794784e-11,
+      "post_receiver_signal_ici_isi_energy": [
+        27.946406521806257,
+        0.10215318875105203,
+        0.30382860223418784
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12180.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": 21.16572940673177,
+        "lag_bounds": [
+          0,
+          2
+        ],
+        "source": {
+          "backend": "synthetic",
+          "implementation": "channels.py"
+        }
+      }
+    },
+    {
+      "scenario": "CH4",
+      "seed": 890701,
+      "family": "T1",
+      "candidate": "T1-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.7764247878179436e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 5.661048867003677e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 3.3306690738754696e-16,
+        "relative_covariance_change": 0.1336687717335756,
+        "relative_outside_G0_subspace": 0.03447115690017768,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.016514891161195214,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 0.9178569524934495,
+      "physical_hg_gram_offdiagonal_energy": 1.1535337924467908,
+      "analyzed_ahg_gram_offdiagonal_energy": 0.4929702006427375,
+      "post_receiver_signal_ici_isi_energy": [
+        28.013941126722116,
+        0.10634476119372585,
+        0.2893937330687824
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12180.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": 21.16572940673177,
+        "lag_bounds": [
+          0,
+          2
+        ],
+        "source": {
+          "backend": "synthetic",
+          "implementation": "channels.py"
+        }
+      }
+    },
+    {
+      "scenario": "CH4",
+      "seed": 890701,
+      "family": "T2",
+      "candidate": "T2-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.2887833992611187e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 5.23691153334427e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 1.3322676295501878e-15,
+        "relative_covariance_change": 0.059549567742886104,
+        "relative_outside_G0_subspace": 0.043040327193518045,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.02813619035857127,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.53782860977368,
+      "physical_hg_gram_offdiagonal_energy": 2.9947790232644738,
+      "analyzed_ahg_gram_offdiagonal_energy": 0.017571181855060215,
+      "post_receiver_signal_ici_isi_energy": [
+        27.92544791954147,
+        0.1043009361165998,
+        0.30375855824735687
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12180.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": 21.16572940673177,
+        "lag_bounds": [
+          0,
+          2
+        ],
+        "source": {
+          "backend": "synthetic",
+          "implementation": "channels.py"
+        }
+      }
+    },
+    {
+      "scenario": "CH4",
+      "seed": 890701,
+      "family": "T3",
+      "candidate": "T3-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.237726045655905e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 5.978733960281817e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 1.9984014443252818e-15,
+        "relative_covariance_change": 1.8164086301902795e-16,
+        "relative_outside_G0_subspace": 6.292613380379875e-16,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.53782860977368,
+      "physical_hg_gram_offdiagonal_energy": 2.979672821531936,
+      "analyzed_ahg_gram_offdiagonal_energy": 2.634158676073581e-11,
+      "post_receiver_signal_ici_isi_energy": [
+        27.946406521806264,
+        0.10215318875105198,
+        0.3038286022341879
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12180.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": 21.16572940673177,
+        "lag_bounds": [
+          0,
+          2
+        ],
+        "source": {
+          "backend": "synthetic",
+          "implementation": "channels.py"
+        }
+      }
+    },
+    {
+      "scenario": "CH4",
+      "seed": 890701,
+      "family": "T4",
+      "candidate": "T4-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.5066604164831255e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 7.108895957933346e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 1.7763568394002505e-15,
+        "relative_covariance_change": 1.8284353438127165e-16,
+        "relative_outside_G0_subspace": 6.511671191797449e-16,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.5284246391762273,
+      "physical_hg_gram_offdiagonal_energy": 3.0371816430780005,
+      "analyzed_ahg_gram_offdiagonal_energy": 0.013789432595305032,
+      "post_receiver_signal_ici_isi_energy": [
+        27.942650753335975,
+        0.10590895722133466,
+        0.30382860223418773
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12180.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": 21.16572940673177,
+        "lag_bounds": [
+          0,
+          2
+        ],
+        "source": {
+          "backend": "synthetic",
+          "implementation": "channels.py"
+        }
+      }
+    },
+    {
+      "scenario": "CH4",
+      "seed": 890701,
+      "family": "T5",
+      "candidate": "T5-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 4.440892098500626e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 6.280369834735101e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 1.7763568394002505e-15,
+        "relative_covariance_change": 1.8942213345894337e-16,
+        "relative_outside_G0_subspace": 6.26748677215186e-16,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.529351523330168,
+      "physical_hg_gram_offdiagonal_energy": 2.8508644309044584,
+      "analyzed_ahg_gram_offdiagonal_energy": 0.029024784352851444,
+      "post_receiver_signal_ici_isi_energy": [
+        27.93188044506266,
+        0.1166792654946533,
+        0.30382860223418773
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12180.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": 21.16572940673177,
+        "lag_bounds": [
+          0,
+          2
+        ],
+        "source": {
+          "backend": "synthetic",
+          "implementation": "channels.py"
+        }
+      }
+    },
+    {
+      "scenario": "CH4",
+      "seed": 890701,
+      "family": "T6",
+      "candidate": "T6-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.482534153247273e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 4.965068306494546e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 1.7763568394002505e-15,
+        "relative_covariance_change": 0.08098620549833005,
+        "relative_outside_G0_subspace": 6.331332643413116e-16,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.6968025031773633,
+      "physical_hg_gram_offdiagonal_energy": 2.996851732614079,
+      "analyzed_ahg_gram_offdiagonal_energy": 0.019318186936451442,
+      "post_receiver_signal_ici_isi_energy": [
+        27.977689872711274,
+        0.10638226629285193,
+        0.3040095049953817
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12180.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": 21.16572940673177,
+        "lag_bounds": [
+          0,
+          2
+        ],
+        "source": {
+          "backend": "synthetic",
+          "implementation": "channels.py"
+        }
+      }
+    },
+    {
+      "scenario": "CH4",
+      "seed": 890701,
+      "family": "T7",
+      "candidate": "T7-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 4.47545209131181e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 8.005932084973443e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 3.9968028886505635e-15,
+        "relative_covariance_change": 0.044228614874761145,
+        "relative_outside_G0_subspace": 0.028228586039779048,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.033326395647740294,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.5472571227871166,
+      "physical_hg_gram_offdiagonal_energy": 3.0784716717084284,
+      "analyzed_ahg_gram_offdiagonal_energy": 0.004242800354646383,
+      "post_receiver_signal_ici_isi_energy": [
+        27.92250657357858,
+        0.10160622019390517,
+        0.30491337065101376
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12180.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": 21.16572940673177,
+        "lag_bounds": [
+          0,
+          2
+        ],
+        "source": {
+          "backend": "synthetic",
+          "implementation": "channels.py"
+        }
+      }
+    },
+    {
+      "scenario": "CH4",
+      "seed": 890701,
+      "family": "T8",
+      "candidate": "T8-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 4.449557262054371e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 8.005932084973443e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 6.661338147750939e-16,
+        "relative_covariance_change": 0.024117053522281315,
+        "relative_outside_G0_subspace": 0.012867731933516195,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.017674908041006746
+      },
+      "tx_gram_offdiagonal_energy": 2.5442382124301473,
+      "physical_hg_gram_offdiagonal_energy": 2.9911604720712877,
+      "analyzed_ahg_gram_offdiagonal_energy": 0.014923491462430504,
+      "post_receiver_signal_ici_isi_energy": [
+        27.945198929241663,
+        0.1021560839252256,
+        0.3044638583508298
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12180.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": 21.16572940673177,
+        "lag_bounds": [
+          0,
+          2
+        ],
+        "source": {
+          "backend": "synthetic",
+          "implementation": "channels.py"
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 890702,
+      "family": "T0",
+      "candidate": "T0-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 3.510833468576701e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 6.280369834735101e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 0.0,
+        "relative_covariance_change": 0.0,
+        "relative_outside_G0_subspace": 6.349190456340639e-16,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.53782860977368,
+      "physical_hg_gram_offdiagonal_energy": 11.529765132849596,
+      "analyzed_ahg_gram_offdiagonal_energy": 11.671542931144634,
+      "post_receiver_signal_ici_isi_energy": [
+        20.73751587704549,
+        1.421843091920033,
+        3.424339562948812
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12000.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": -103.03687278489997,
+        "lag_bounds": [
+          -6,
+          20
+        ],
+        "source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128",
+          "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 890702,
+      "family": "T1",
+      "candidate": "T1-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.2887833992611187e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 5.551115123125783e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 3.3306690738754696e-16,
+        "relative_covariance_change": 0.1336687717335756,
+        "relative_outside_G0_subspace": 0.03447115690017768,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.016514891161195214,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 0.9178569524934495,
+      "physical_hg_gram_offdiagonal_energy": 11.098186306658041,
+      "analyzed_ahg_gram_offdiagonal_energy": 12.60813616718675,
+      "post_receiver_signal_ici_isi_energy": [
+        20.800788046244563,
+        1.4596267007729784,
+        3.1721612571636566
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12000.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": -103.03687278489997,
+        "lag_bounds": [
+          -6,
+          20
+        ],
+        "source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128",
+          "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 890702,
+      "family": "T2",
+      "candidate": "T2-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 3.1401849173675503e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 6.661338147750939e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 1.3322676295501878e-15,
+        "relative_covariance_change": 0.059549567742886104,
+        "relative_outside_G0_subspace": 0.043040327193518045,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.02813619035857127,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.53782860977368,
+      "physical_hg_gram_offdiagonal_energy": 11.50246674091143,
+      "analyzed_ahg_gram_offdiagonal_energy": 11.627108910512549,
+      "post_receiver_signal_ici_isi_energy": [
+        20.716766460716578,
+        1.4252124125352825,
+        3.4255832587702333
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12000.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": -103.03687278489997,
+        "lag_bounds": [
+          -6,
+          20
+        ],
+        "source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128",
+          "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 890702,
+      "family": "T3",
+      "candidate": "T3-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 3.1401849173675503e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 9.155133597044475e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 1.9984014443252818e-15,
+        "relative_covariance_change": 1.8164086301902795e-16,
+        "relative_outside_G0_subspace": 6.292613380379875e-16,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.53782860977368,
+      "physical_hg_gram_offdiagonal_energy": 11.529765132849597,
+      "analyzed_ahg_gram_offdiagonal_energy": 11.671542931144634,
+      "post_receiver_signal_ici_isi_energy": [
+        20.73751587704549,
+        1.4218430919200329,
+        3.4243395629488127
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12000.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": -103.03687278489997,
+        "lag_bounds": [
+          -6,
+          20
+        ],
+        "source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128",
+          "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 890702,
+      "family": "T4",
+      "candidate": "T4-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.470869871868516e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 6.661338147750939e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 1.7763568394002505e-15,
+        "relative_covariance_change": 1.8284353438127165e-16,
+        "relative_outside_G0_subspace": 6.511671191797449e-16,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.5284246391762273,
+      "physical_hg_gram_offdiagonal_energy": 11.311408810068293,
+      "analyzed_ahg_gram_offdiagonal_energy": 11.531130994884766,
+      "post_receiver_signal_ici_isi_energy": [
+        20.707026839221978,
+        1.4523321297435443,
+        3.4243395629488123
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12000.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": -103.03687278489997,
+        "lag_bounds": [
+          -6,
+          20
+        ],
+        "source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128",
+          "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 890702,
+      "family": "T5",
+      "candidate": "T5-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.482534153247273e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 8.671119018262734e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 1.7763568394002505e-15,
+        "relative_covariance_change": 1.8942213345894337e-16,
+        "relative_outside_G0_subspace": 6.26748677215186e-16,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.529351523330168,
+      "physical_hg_gram_offdiagonal_energy": 11.551484647945662,
+      "analyzed_ahg_gram_offdiagonal_energy": 11.666646375267248,
+      "post_receiver_signal_ici_isi_energy": [
+        20.787188277245548,
+        1.3721706917199752,
+        3.4243395629488127
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12000.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": -103.03687278489997,
+        "lag_bounds": [
+          -6,
+          20
+        ],
+        "source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128",
+          "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 890702,
+      "family": "T6",
+      "candidate": "T6-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.2887833992611187e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 7.550332863779066e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 1.7763568394002505e-15,
+        "relative_covariance_change": 0.08098620549833005,
+        "relative_outside_G0_subspace": 6.331332643413116e-16,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.6968025031773633,
+      "physical_hg_gram_offdiagonal_energy": 11.88042104040366,
+      "analyzed_ahg_gram_offdiagonal_energy": 11.786269077771069,
+      "post_receiver_signal_ici_isi_energy": [
+        20.741352271805965,
+        1.4106841960448917,
+        3.430547433475964
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12000.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": -103.03687278489997,
+        "lag_bounds": [
+          -6,
+          20
+        ],
+        "source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128",
+          "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 890702,
+      "family": "T7",
+      "candidate": "T7-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.482534153247273e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 6.280369834735101e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 3.9968028886505635e-15,
+        "relative_covariance_change": 0.044228614874761145,
+        "relative_outside_G0_subspace": 0.028228586039779048,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.033326395647740294,
+        "relative_cross_block": 0.0
+      },
+      "tx_gram_offdiagonal_energy": 2.5472571227871166,
+      "physical_hg_gram_offdiagonal_energy": 11.527339845910175,
+      "analyzed_ahg_gram_offdiagonal_energy": 11.695201744053835,
+      "post_receiver_signal_ici_isi_energy": [
+        20.76256850148776,
+        1.4411012946081563,
+        3.4205991360033523
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12000.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": -103.03687278489997,
+        "lag_bounds": [
+          -6,
+          20
+        ],
+        "source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128",
+          "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 890702,
+      "family": "T8",
+      "candidate": "T8-00",
+      "residuals": {
+        "guarded_zero_payload": 0.0,
+        "probe_vs_explicit": 2.482534153247273e-16,
+        "production_vs_explicit": 0.0,
+        "noisy_direct_vs_components": 7.301351988545592e-16
+      },
+      "tx_structure": {
+        "relative_energy_error": 6.661338147750939e-16,
+        "relative_covariance_change": 0.024117053522281315,
+        "relative_outside_G0_subspace": 0.012867731933516195,
+        "rank": 32,
+        "g0_rank": 32,
+        "relative_cp_mismatch": 0.0,
+        "relative_cross_block": 0.017674908041006746
+      },
+      "tx_gram_offdiagonal_energy": 2.5442382124301473,
+      "physical_hg_gram_offdiagonal_energy": 11.580271349187282,
+      "analyzed_ahg_gram_offdiagonal_energy": 11.742665308162563,
+      "post_receiver_signal_ici_isi_energy": [
+        20.737389103136657,
+        1.421422493983365,
+        3.4348892595472775
+      ],
+      "physical_channel_metadata": {
+        "common_cfo_hz_at_frame_origin": 12000.0,
+        "common_cfo_rate_hz_per_s": 0.0,
+        "common_residual_hz_at_payload_start": -103.03687278489997,
+        "lag_bounds": [
+          -6,
+          20
+        ],
+        "source": {
+          "openntn": "2.1.0",
+          "sionna": "2.0.1",
+          "torch": "2.9.1+cpu",
+          "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+          "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+          "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+          "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+          "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+          "tap_dtype": "complex128",
+          "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+        }
+      }
+    }
+  ]
+}

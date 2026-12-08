@@ -1,0 +1,31 @@
+{
+  "grid": {"n": 16, "cp": 4, "active": [-4, -3, -2, -1, 1, 2, 3, 4], "blocks": 4, "sample_rate_hz": 480000},
+  "observation": {"pilot_period": 64, "pilot_repetitions": 4, "lag_bounds": [-6, 20], "guard_samples": 20, "residual_control_hz": 750.0},
+  "channels": ["CH1", "CH4", "CH5", "CH6", "CH7"],
+  "snr_db": [-5, 10, 25],
+  "training_seeds": [73101, 73102, 73103],
+  "evaluation_seeds": [74901, 74902, 74903, 74904, 74905, 74906],
+  "payload_trials_per_draw": 128,
+  "fixed_window": "w1",
+  "pulses": {
+    "cp": {"coefficients": [0.0, 0.0, 0.0, 0.0], "alpha": 0.0},
+    "w1": {"coefficients": [0.10, 0.0, 0.0, 0.0], "alpha": 0.25},
+    "w2": {"coefficients": [-0.10, 0.0, 0.0, 0.0], "alpha": 0.25},
+    "w3": {"coefficients": [0.0, 0.08, 0.0, 0.0], "alpha": 0.25},
+    "w4": {"coefficients": [0.0, -0.08, 0.0, 0.0], "alpha": 0.25},
+    "cp_merge": {"coefficients": [0.0, 0.0, 0.0, 0.0], "alpha": 0.25}
+  },
+  "baseline_families": [
+    {"name": "raw-cp", "phase": "raw", "pulse": "cp", "caps": ["R0"], "diagnostic": true},
+    {"name": "nominal-cp", "phase": "nominal", "pulse": "cp", "caps": ["R0"]},
+    {"name": "pilot-cp", "phase": "pilot", "pulse": "cp", "caps": ["R0"]},
+    {"name": "residual-control", "phase": "residual", "pulse": "cp", "caps": ["R0"], "diagnostic": true},
+    {"name": "ideal-common", "phase": "ideal", "pulse": "cp", "caps": ["R0"], "diagnostic": true},
+    {"name": "fixed-window", "phase": "pilot", "pulse": "fixed", "caps": ["R0"]},
+    {"name": "fixed-trained-window", "phase": "pilot", "pulse": "trained", "caps": ["R0"]},
+    {"name": "online-window", "phase": "pilot", "pulse": "online", "caps": ["R0"]},
+    {"name": "pilot-cp-expanded", "phase": "pilot", "pulse": "cp", "caps": ["R1", "R2", "R3", "R4", "R5"]},
+    {"name": "pilot-cp-causal", "phase": "pilot", "pulse": "cp", "caps": ["R3", "R4", "R5"], "causal": true},
+    {"name": "pilot-cp-robust", "phase": "pilot", "pulse": "cp", "caps": ["R0", "R1", "R2", "R3", "R4", "R5"], "robust": true, "also_causal_caps": ["R3", "R4", "R5"]}
+  ]
+}

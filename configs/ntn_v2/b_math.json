@@ -1,0 +1,44 @@
+{
+  "schema_version": 1,
+  "source": {
+    "waveform_design_commit": "ab6adf60809e98d3a1127de1934c6933075bff45",
+    "openntn": "2.1.0",
+    "sionna": "2.0.1",
+    "torch": "2.9.1"
+  },
+  "ofdm": {
+    "n": 16,
+    "cp": 4,
+    "active": [-4, -3, -2, -1, 1, 2, 3, 4],
+    "blocks": 2,
+    "sample_rate_hz": 480000
+  },
+  "channels": [
+    {"id": "tdl_a_short", "model": "A", "seed": 430000, "delay_spread_s": 1e-7, "terminal_speed_mps": 25.0, "satellite_doppler_hz": 12000.0},
+    {"id": "tdl_b_long", "model": "B", "seed": 431000, "delay_spread_s": 1e-5, "terminal_speed_mps": 25.0, "satellite_doppler_hz": 12000.0}
+  ],
+  "noise_variance": 0.09,
+  "colored_noise_rho": 0.68,
+  "colored_noise_phase_rad_per_sample": 0.38,
+  "retained_observation_indices": [0, 2, 3, 5, 7, 8, 10, 11, 13, 15],
+  "local_bin_distance": 1,
+  "unitaries": ["identity", "dft", "seeded_qr"],
+  "unitary_seed": 620101,
+  "arbitrary_square_seed": 620102,
+  "arbitrary_square_gain_bounds": [0.08, 1.35],
+  "nonwhite_input_power_bounds": [0.2, 2.0],
+  "classical_total_physical_energy": 16.0,
+  "uncertainty_relative_frobenius_per_direction": 0.25,
+  "qpsk_frames_per_channel": 8192,
+  "qpsk_seed": 620103,
+  "noise_seed": 620104,
+  "direct_path_validation_frames": 8,
+  "gates": {
+    "numeric_absolute_tolerance": 1e-10,
+    "effective_condition_number_ratio_min": 1.2,
+    "negative_control_mse_spread_min": 0.001,
+    "paired_ser_abs_delta_min": 0.003,
+    "paired_ser_standard_errors_min": 4.0,
+    "robust_expected_mse_gain_min": 0.0001
+  }
+}

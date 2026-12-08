@@ -1,0 +1,3661 @@
+{
+  "upstream_commit": "ab6adf60809e98d3a1127de1934c6933075bff45",
+  "configuration": {
+    "id": "NTN-V2-AGING-01",
+    "scenarios": [
+      "CH5",
+      "CH6",
+      "CH7"
+    ],
+    "independent_seeds": [
+      887101,
+      887102,
+      887103,
+      887104
+    ],
+    "grid": {
+      "fft": 16,
+      "cp": 4,
+      "active": [
+        -4,
+        -3,
+        -2,
+        -1,
+        1,
+        2,
+        3,
+        4
+      ],
+      "blocks": 4,
+      "sample_rate_hz": 480000
+    },
+    "snr_db": 10,
+    "payload_words": 256,
+    "design_words": 64,
+    "height_m": 600000,
+    "elevation_deg": 50,
+    "earth_radius_m": 6371000,
+    "feedback_rate_bps": 48000,
+    "feedback_bits": 1,
+    "processing_allowance_us": 200,
+    "minimum_guard_samples": 20,
+    "windows": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        -0.1,
+        0,
+        0,
+        0
+      ]
+    ],
+    "receiver": "R5"
+  },
+  "slant_distance_m": 760823.177871136,
+  "resource_audits": [
+    {
+      "calibration": {
+        "expected_frame_energy": 31.999999999999925,
+        "frame_energy_quantiles_01_50_99": [
+          28.99846296628379,
+          31.989036110430614,
+          35.98956573324885
+        ],
+        "papr_db_quantiles_50_95_99": [
+          5.305674655076979,
+          7.593656133370951,
+          8.713353641495383
+        ],
+        "oob_db": -14.831641877698864,
+        "constraint_residuals": {
+          "expected_energy": -9.99991118215803e-11,
+          "p99_papr_db": -0.7500000000000018,
+          "oob_db": -0.25
+        },
+        "passed": true
+      },
+      "validation": {
+        "expected_frame_energy": 31.999999999999925,
+        "frame_energy_quantiles_01_50_99": [
+          29.64037888746626,
+          32.01750445133449,
+          36.002882382441896
+        ],
+        "papr_db_quantiles_50_95_99": [
+          5.453710709422249,
+          7.459432626892282,
+          8.345943116111044
+        ],
+        "oob_db": -14.954342943339006,
+        "constraint_residuals": {
+          "expected_energy": -9.99991118215803e-11,
+          "p99_papr_db": -0.75,
+          "oob_db": -0.25
+        },
+        "passed": true
+      }
+    },
+    {
+      "calibration": {
+        "expected_frame_energy": 31.999999999999943,
+        "frame_energy_quantiles_01_50_99": [
+          30.065855539133647,
+          32.17006049718624,
+          34.46237863157624
+        ],
+        "papr_db_quantiles_50_95_99": [
+          5.585164513060279,
+          7.858769501502496,
+          8.849415971133185
+        ],
+        "oob_db": -15.476063981575312,
+        "constraint_residuals": {
+          "expected_energy": -9.999966693309262e-11,
+          "p99_papr_db": -0.6139376703621995,
+          "oob_db": -0.8944221038764475
+        },
+        "passed": true
+      },
+      "validation": {
+        "expected_frame_energy": 31.999999999999943,
+        "frame_energy_quantiles_01_50_99": [
+          30.3576809074992,
+          32.01340579292318,
+          34.27765835110058
+        ],
+        "papr_db_quantiles_50_95_99": [
+          5.596235265765035,
+          7.753549470950071,
+          8.54170274729583
+        ],
+        "oob_db": -15.621202824758596,
+        "constraint_residuals": {
+          "expected_energy": -9.999966693309262e-11,
+          "p99_papr_db": -0.5542403688152149,
+          "oob_db": -0.9168598814195903
+        },
+        "passed": true
+      }
+    }
+  ],
+  "eligible_window_indices": [
+    0,
+    1
+  ],
+  "waiting_samples_by_schedule": {
+    "adjacent_payload": 0,
+    "one_way_reference": 1219,
+    "serialized_round_trip_feedback": 2543
+  },
+  "cases": [
+    {
+      "scenario": "CH5",
+      "seed": 887101,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.659238182553068,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.04214401963784431,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.1702127659574468
+        },
+        "oracle_selected_window": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.04111575028607508,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.1702127659574468
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.2376708984375,
+          "ber": 0.11883544921875,
+          "mse": 1.2733273142295611,
+          "symbol_errors": 1947,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.1297581449468085
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.234130859375,
+          "ber": 0.1170654296875,
+          "mse": 1.2751932355970248,
+          "symbol_errors": 1918,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.13036070478723405
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887101,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04830863780527022,
+        "pilot_pair_coherence": 0.6900479795440465,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12667.696982826026,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -667.6969828260262,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887101,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 1.82657099709577,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0030517578125,
+          "ber": 0.00152587890625,
+          "mse": 0.10381688771677017,
+          "symbol_errors": 25,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.040002938871473354
+        },
+        "oracle_selected_window": {
+          "ser": 0.0023193359375,
+          "ber": 0.00115966796875,
+          "mse": 0.10158731831208592,
+          "symbol_errors": 19,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.040032327586206895
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 1.0,
+          "ber": 0.96490478515625,
+          "mse": 4.0970317314747975,
+          "symbol_errors": 8192,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.0
+        },
+        "aged_estimate_selected_window": {
+          "ser": 1.0,
+          "ber": 0.965576171875,
+          "mse": 4.109282657615362,
+          "symbol_errors": 8192,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.0
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887101,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04830863780527022,
+        "pilot_pair_coherence": 0.6900479795440465,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12667.696982826026,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -667.6969828260262,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887101,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 2.079058720004339,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0772705078125,
+          "ber": 0.03924560546875,
+          "mse": 0.24066873630789964,
+          "symbol_errors": 633,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.020231136519355944
+        },
+        "oracle_selected_window": {
+          "ser": 0.0728759765625,
+          "ber": 0.037109375,
+          "mse": 0.23562109760210848,
+          "symbol_errors": 597,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.020327488009592325
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.980224609375,
+          "ber": 0.67041015625,
+          "mse": 2.139930148048168,
+          "symbol_errors": 8030,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.00043358170606372045
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.98095703125,
+          "ber": 0.66998291015625,
+          "mse": 2.141233227260879,
+          "symbol_errors": 8036,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.0004175231243576567
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887101,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04830863780527022,
+        "pilot_pair_coherence": 0.6900479795440465,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12667.696982826026,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -667.6969828260262,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887102,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.9476819614031943,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.216796875,
+          "ber": 0.11578369140625,
+          "mse": 0.4112375100772605,
+          "symbol_errors": 1776,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.13331117021276595
+        },
+        "oracle_selected_window": {
+          "ser": 0.20947265625,
+          "ber": 0.111328125,
+          "mse": 0.40397472731304107,
+          "symbol_errors": 1716,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.13455784574468085
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.2303466796875,
+          "ber": 0.12298583984375,
+          "mse": 0.45897013441451184,
+          "symbol_errors": 1887,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.13100482047872342
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.223388671875,
+          "ber": 0.119140625,
+          "mse": 0.45361154809262244,
+          "symbol_errors": 1830,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.13218916223404256
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887102,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04316128746486465,
+        "pilot_pair_coherence": 0.7480635436637454,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11932.947413474498,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": 67.05258652550219,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887102,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 0.5412840725320138,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.04272448262529997,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.04012539184952978
+        },
+        "oracle_selected_window": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.041784126570687606,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.04012539184952978
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.0015869140625,
+          "ber": 0.00079345703125,
+          "mse": 0.8146608444649623,
+          "symbol_errors": 13,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.040061716300940436
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.001220703125,
+          "ber": 0.0006103515625,
+          "mse": 0.8193753120962621,
+          "symbol_errors": 10,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.04007641065830721
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887102,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04316128746486465,
+        "pilot_pair_coherence": 0.7480635436637454,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11932.947413474498,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": 67.05258652550219,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887102,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 0.8771413439102119,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.028650385873145494,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.021925316889345667
+        },
+        "oracle_selected_window": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.02797139041421472,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.021925316889345667
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.906982421875,
+          "ber": 0.4534912109375,
+          "mse": 3.7383262823747394,
+          "symbol_errors": 7430,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.0020394398766700925
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.9097900390625,
+          "ber": 0.45489501953125,
+          "mse": 3.7631244732273244,
+          "symbol_errors": 7453,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.0019778819801301814
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887102,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04316128746486465,
+        "pilot_pair_coherence": 0.7480635436637454,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11932.947413474498,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": 67.05258652550219,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887103,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.2713014151294606,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0006103515625,
+          "ber": 0.00030517578125,
+          "mse": 0.07401132622410561,
+          "symbol_errors": 5,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.17010887632978725
+        },
+        "oracle_selected_window": {
+          "ser": 0.0006103515625,
+          "ber": 0.00030517578125,
+          "mse": 0.07265392993471934,
+          "symbol_errors": 5,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.17010887632978725
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.0072021484375,
+          "ber": 0.00360107421875,
+          "mse": 0.1319967909284052,
+          "symbol_errors": 59,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.16898686835106383
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.006591796875,
+          "ber": 0.0032958984375,
+          "mse": 0.13046545422244835,
+          "symbol_errors": 54,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.16909075797872342
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887103,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.03765905810976786,
+        "pilot_pair_coherence": 0.8873951641366971,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12079.734711129515,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -79.73471112951484,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887103,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 1.6210071533467545,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.0422013592241859,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.04012539184952978
+        },
+        "oracle_selected_window": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.04139018083073317,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.04012539184952978
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 1.0,
+          "ber": 0.62957763671875,
+          "mse": 3.881331524910528,
+          "symbol_errors": 8192,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.0
+        },
+        "aged_estimate_selected_window": {
+          "ser": 1.0,
+          "ber": 0.63092041015625,
+          "mse": 3.888259201706284,
+          "symbol_errors": 8192,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.0
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887103,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.03765905810976786,
+        "pilot_pair_coherence": 0.8873951641366971,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12079.734711129515,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -79.73471112951484,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887103,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 1.6847298952017329,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.04610952553952671,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.021925316889345667
+        },
+        "oracle_selected_window": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.04511841842195559,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.021925316889345667
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 1.0,
+          "ber": 0.72869873046875,
+          "mse": 3.911122684253241,
+          "symbol_errors": 8192,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.0
+        },
+        "aged_estimate_selected_window": {
+          "ser": 1.0,
+          "ber": 0.72784423828125,
+          "mse": 3.91683510837201,
+          "symbol_errors": 8192,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.0
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887103,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.03765905810976786,
+        "pilot_pair_coherence": 0.8873951641366971,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12079.734711129515,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -79.73471112951484,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887104,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.531762571177521,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.04833735355157892,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.1702127659574468
+        },
+        "oracle_selected_window": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.047093358208290095,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.1702127659574468
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.010009765625,
+          "ber": 0.0050048828125,
+          "mse": 0.6972835589552919,
+          "symbol_errors": 82,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.16850897606382978
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.0084228515625,
+          "ber": 0.00421142578125,
+          "mse": 0.7041034282343646,
+          "symbol_errors": 69,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.16877908909574468
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887104,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.05534226898990904,
+        "pilot_pair_coherence": 0.7138681541146533,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11921.678626886416,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": 78.32137311358383,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887104,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 1.0199692533068498,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.017473649225489836,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.04012539184952978
+        },
+        "oracle_selected_window": {
+          "ser": 0.0,
+          "ber": 0.0,
+          "mse": 0.01704155403488814,
+          "symbol_errors": 0,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.04012539184952978
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.997314453125,
+          "ber": 0.498779296875,
+          "mse": 8.263279086114823,
+          "symbol_errors": 8170,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.00010775862068965517
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.9974365234375,
+          "ber": 0.49871826171875,
+          "mse": 8.345131044274241,
+          "symbol_errors": 8171,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.00010286050156739812
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887104,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.05534226898990904,
+        "pilot_pair_coherence": 0.7138681541146533,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11921.678626886416,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": 78.32137311358383,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH5",
+      "seed": 887104,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 1.2740123692632306,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.00341796875,
+          "ber": 0.001708984375,
+          "mse": 0.10119218656310519,
+          "symbol_errors": 28,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.021850376841384037
+        },
+        "oracle_selected_window": {
+          "ser": 0.003173828125,
+          "ber": 0.0015869140625,
+          "mse": 0.09871329270961898,
+          "symbol_errors": 26,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.021855729701952722
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.98291015625,
+          "ber": 0.49920654296875,
+          "mse": 2.3619726556726857,
+          "symbol_errors": 8052,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.0003747002398081535
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.9844970703125,
+          "ber": 0.4993896484375,
+          "mse": 2.3742351983929195,
+          "symbol_errors": 8065,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.00033990664611168207
+        }
+      },
+      "observation": {
+        "kind": "CH5",
+        "seed": 887104,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.05534226898990904,
+        "pilot_pair_coherence": 0.7138681541146533,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11921.678626886416,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": 78.32137311358383,
+          "lag_bounds": [
+            -6,
+            7
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888101,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.6534449495600207,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0146484375,
+          "ber": 0.00738525390625,
+          "mse": 0.12449887181970543,
+          "symbol_errors": 120,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.16771941489361702
+        },
+        "oracle_selected_window": {
+          "ser": 0.013671875,
+          "ber": 0.00689697265625,
+          "mse": 0.11941962391878772,
+          "symbol_errors": 112,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.16788563829787234
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.1195068359375,
+          "ber": 0.060302734375,
+          "mse": 0.31723126787300443,
+          "symbol_errors": 979,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.14987117686170212
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.1175537109375,
+          "ber": 0.05926513671875,
+          "mse": 0.3113771701362677,
+          "symbol_errors": 963,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.15020362367021275
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888101,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.046769960089723894,
+        "pilot_pair_coherence": 0.8937425987633214,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12132.826181736957,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -132.82618173695664,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888101,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 1.5603750759475927,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.01953125,
+          "ber": 0.01055908203125,
+          "mse": 0.08042166901499406,
+          "symbol_errors": 160,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.03934169278996865
+        },
+        "oracle_selected_window": {
+          "ser": 0.0186767578125,
+          "ber": 0.01007080078125,
+          "mse": 0.07887469998127687,
+          "symbol_errors": 153,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.03937597962382445
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.9891357421875,
+          "ber": 0.83135986328125,
+          "mse": 5.0678208336609645,
+          "symbol_errors": 8103,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.00043593260188087775
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.9901123046875,
+          "ber": 0.83172607421875,
+          "mse": 5.060406947707504,
+          "symbol_errors": 8111,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.0003967476489028213
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888101,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.046769960089723894,
+        "pilot_pair_coherence": 0.8937425987633214,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12132.826181736957,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -132.82618173695664,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888101,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 2.5315153716614724,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.2413330078125,
+          "ber": 0.13262939453125,
+          "mse": 0.4400551471357246,
+          "symbol_errors": 1977,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.016634014217197672
+        },
+        "oracle_selected_window": {
+          "ser": 0.2376708984375,
+          "ber": 0.1309814453125,
+          "mse": 0.4379074657518149,
+          "symbol_errors": 1947,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.016714307125727988
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.754638671875,
+          "ber": 0.49334716796875,
+          "mse": 1.2677396393254088,
+          "symbol_errors": 6182,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.005379624871531347
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.7529296875,
+          "ber": 0.49127197265625,
+          "mse": 1.2623054114695087,
+          "symbol_errors": 6168,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.005417094895512162
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888101,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.046769960089723894,
+        "pilot_pair_coherence": 0.8937425987633214,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12132.826181736957,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -132.82618173695664,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888102,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.42330986921183766,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.12646484375,
+          "ber": 0.0699462890625,
+          "mse": 0.2598481797240899,
+          "symbol_errors": 1036,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.14868683510638298
+        },
+        "oracle_selected_window": {
+          "ser": 0.1243896484375,
+          "ber": 0.06915283203125,
+          "mse": 0.25758734703925834,
+          "symbol_errors": 1019,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.14904005984042554
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.2139892578125,
+          "ber": 0.12408447265625,
+          "mse": 0.41580381587400433,
+          "symbol_errors": 1753,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.1337890625
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.210693359375,
+          "ber": 0.12255859375,
+          "mse": 0.41377641665918324,
+          "symbol_errors": 1726,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.1343500664893617
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888102,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04999968966359766,
+        "pilot_pair_coherence": 0.8796949815349013,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12206.185410488746,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -206.18541048874613,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888102,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 1.266717407329582,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0364990234375,
+          "ber": 0.018798828125,
+          "mse": 0.13772935631215788,
+          "symbol_errors": 299,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.03866085423197492
+        },
+        "oracle_selected_window": {
+          "ser": 0.033935546875,
+          "ber": 0.0174560546875,
+          "mse": 0.13440638957040726,
+          "symbol_errors": 278,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.03876371473354232
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.921630859375,
+          "ber": 0.540771484375,
+          "mse": 1.988822563496126,
+          "symbol_errors": 7550,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.0031445924764890282
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.92041015625,
+          "ber": 0.54095458984375,
+          "mse": 2.006376908744667,
+          "symbol_errors": 7540,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.0031935736677115986
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888102,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04999968966359766,
+        "pilot_pair_coherence": 0.8796949815349013,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12206.185410488746,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -206.18541048874613,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888102,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 1.720246960555934,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0447998046875,
+          "ber": 0.02288818359375,
+          "mse": 0.18798272821670797,
+          "symbol_errors": 367,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.020943066974991435
+        },
+        "oracle_selected_window": {
+          "ser": 0.04296875,
+          "ber": 0.02197265625,
+          "mse": 0.18439052418643787,
+          "symbol_errors": 352,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.020983213429256596
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.8765869140625,
+          "ber": 0.6087646484375,
+          "mse": 2.2951003325254486,
+          "symbol_errors": 7181,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.002705871017471737
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.87939453125,
+          "ber": 0.61004638671875,
+          "mse": 2.321713673177364,
+          "symbol_errors": 7204,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.002644313120931826
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888102,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04999968966359766,
+        "pilot_pair_coherence": 0.8796949815349013,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12206.185410488746,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -206.18541048874613,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888103,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.7266069201426647,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.059326171875,
+          "ber": 0.03216552734375,
+          "mse": 0.17484551125909734,
+          "symbol_errors": 486,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.16011469414893617
+        },
+        "oracle_selected_window": {
+          "ser": 0.056640625,
+          "ber": 0.0306396484375,
+          "mse": 0.17248814773840254,
+          "symbol_errors": 464,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.1605718085106383
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.3409423828125,
+          "ber": 0.18804931640625,
+          "mse": 1.4626155384257509,
+          "symbol_errors": 2793,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.11218001994680851
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.3446044921875,
+          "ber": 0.18939208984375,
+          "mse": 1.4771861406885356,
+          "symbol_errors": 2823,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.11155668218085106
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888103,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.07172651097335163,
+        "pilot_pair_coherence": 0.6481347226674723,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12087.717677266417,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -87.71767726641701,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888103,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 1.440425497563428,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0909423828125,
+          "ber": 0.048095703125,
+          "mse": 0.24399636994691148,
+          "symbol_errors": 745,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.03647629310344828
+        },
+        "oracle_selected_window": {
+          "ser": 0.087890625,
+          "ber": 0.04644775390625,
+          "mse": 0.2387722402328914,
+          "symbol_errors": 720,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.0365987460815047
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.9444580078125,
+          "ber": 0.74139404296875,
+          "mse": 4.090699740228146,
+          "symbol_errors": 7737,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.002228644200626959
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.94873046875,
+          "ber": 0.74700927734375,
+          "mse": 4.059431685389095,
+          "symbol_errors": 7772,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.0020572100313479623
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888103,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.07172651097335163,
+        "pilot_pair_coherence": 0.6481347226674723,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12087.717677266417,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -87.71767726641701,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888103,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 1.0953252800079212,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0003662109375,
+          "ber": 0.00018310546875,
+          "mse": 0.06920566026651759,
+          "symbol_errors": 3,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.021917287598492634
+        },
+        "oracle_selected_window": {
+          "ser": 0.000244140625,
+          "ber": 0.0001220703125,
+          "mse": 0.06779058320612619,
+          "symbol_errors": 2,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.021919964028776977
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.7552490234375,
+          "ber": 0.559326171875,
+          "mse": 3.3985356347376157,
+          "symbol_errors": 6187,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.005366242720109627
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.7542724609375,
+          "ber": 0.5599365234375,
+          "mse": 3.4531725528614423,
+          "symbol_errors": 6179,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.005387654162384378
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888103,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.07172651097335163,
+        "pilot_pair_coherence": 0.6481347226674723,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12087.717677266417,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -87.71767726641701,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888104,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.45574825162911214,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.015380859375,
+          "ber": 0.00775146484375,
+          "mse": 0.10010382039280967,
+          "symbol_errors": 126,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.16759474734042554
+        },
+        "oracle_selected_window": {
+          "ser": 0.01416015625,
+          "ber": 0.00714111328125,
+          "mse": 0.09702379940657874,
+          "symbol_errors": 116,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.16780252659574468
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.1380615234375,
+          "ber": 0.07098388671875,
+          "mse": 0.3404149004603103,
+          "symbol_errors": 1131,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.14671293218085107
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.133544921875,
+          "ber": 0.06829833984375,
+          "mse": 0.330491831439071,
+          "symbol_errors": 1094,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.14748171542553193
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888104,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.048724451262957935,
+        "pilot_pair_coherence": 0.8957968019185196,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12078.55567356502,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -78.5556735650207,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888104,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 1.3095245572161698,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0782470703125,
+          "ber": 0.04449462890625,
+          "mse": 0.1768558105787565,
+          "symbol_errors": 641,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.03698569749216301
+        },
+        "oracle_selected_window": {
+          "ser": 0.075439453125,
+          "ber": 0.04266357421875,
+          "mse": 0.17491418601832856,
+          "symbol_errors": 618,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.03709835423197492
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.646484375,
+          "ber": 0.376220703125,
+          "mse": 1.9755230465684133,
+          "symbol_errors": 5296,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.014184952978056426
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.644775390625,
+          "ber": 0.37603759765625,
+          "mse": 1.9865844185111219,
+          "symbol_errors": 5282,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.014253526645768025
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888104,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.048724451262957935,
+        "pilot_pair_coherence": 0.8957968019185196,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12078.55567356502,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -78.5556735650207,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH6",
+      "seed": 888104,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 2.3178452757972496,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.164794921875,
+          "ber": 0.09075927734375,
+          "mse": 0.34599465532771606,
+          "symbol_errors": 1350,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.01831213600548133
+        },
+        "oracle_selected_window": {
+          "ser": 0.162109375,
+          "ber": 0.08905029296875,
+          "mse": 0.34224265707200807,
+          "symbol_errors": 1328,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.018371017471736896
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.8907470703125,
+          "ber": 0.58624267578125,
+          "mse": 1.639713738088261,
+          "symbol_errors": 7297,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.0023954051044878383
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.8929443359375,
+          "ber": 0.586669921875,
+          "mse": 1.6313418786294238,
+          "symbol_errors": 7315,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.002347229359369647
+        }
+      },
+      "observation": {
+        "kind": "CH6",
+        "seed": 888104,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.048724451262957935,
+        "pilot_pair_coherence": 0.8957968019185196,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12078.55567356502,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": 0.0,
+          "common_residual_hz_at_payload_start": -78.5556735650207,
+          "lag_bounds": [
+            -6,
+            20
+          ],
+          "source": {
+            "openntn": "2.1.0",
+            "sionna": "2.0.1",
+            "torch": "2.9.1+cpu",
+            "tdl_sha256": "3b12da716efe22bc254ab07067bf4a234d803f9590477e3d6e44a6658621fe90",
+            "satellite_geometry_sha256": "68571e8b4e9308d8b99e1067ebf653c74b5bb7c7598edfcdeaa1b0f1200b1b1b",
+            "satellite_utils_sha256": "d2738ab050343d235c2f6eb2d97a8eff76dd8d2d1cba6d89d8a42df0df45cff9",
+            "profile_sha256": "72397e349593884f9b5479fad179a836aedf843f01ae7689cbaeee25a4dc2186",
+            "discrete_generator_sha256": "dbf9da0fd65a705068809d5c5711cf7b15bbe84c24d0fdfda4c61b1f3f49936f",
+            "tap_dtype": "complex128",
+            "waveform_design_revision": "ab6adf60809e98d3a1127de1934c6933075bff45"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889101,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.1449251424882996,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0438232421875,
+          "ber": 0.02362060546875,
+          "mse": 0.13221306674004676,
+          "symbol_errors": 359,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.16275349069148937
+        },
+        "oracle_selected_window": {
+          "ser": 0.0426025390625,
+          "ber": 0.02301025390625,
+          "mse": 0.13027803954774614,
+          "symbol_errors": 349,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.1629612699468085
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.0556640625,
+          "ber": 0.03009033203125,
+          "mse": 0.16320637929728854,
+          "symbol_errors": 456,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.1607380319148936
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.0535888671875,
+          "ber": 0.029052734375,
+          "mse": 0.16076710465210095,
+          "symbol_errors": 439,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.16109125664893617
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889101,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04008529112378711,
+        "pilot_pair_coherence": 0.9040072174278467,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11976.336043795553,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": 23.329852645106534,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889101,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 0.45250908173803117,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.043701171875,
+          "ber": 0.023681640625,
+          "mse": 0.13168141039901837,
+          "symbol_errors": 358,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.038371865203761756
+        },
+        "oracle_selected_window": {
+          "ser": 0.0426025390625,
+          "ber": 0.0233154296875,
+          "mse": 0.12971074994380158,
+          "symbol_errors": 349,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.03841594827586207
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.1123046875,
+          "ber": 0.05828857421875,
+          "mse": 0.3205498815268267,
+          "symbol_errors": 920,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.03561912225705329
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.10791015625,
+          "ber": 0.05615234375,
+          "mse": 0.3178288493020007,
+          "symbol_errors": 884,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.03579545454545455
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889101,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04008529112378711,
+        "pilot_pair_coherence": 0.9040072174278467,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11976.336043795553,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": 21.854228591350783,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889101,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 0.7900920969451788,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0430908203125,
+          "ber": 0.0238037109375,
+          "mse": 0.13219819997331533,
+          "symbol_errors": 353,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.02098053699897225
+        },
+        "oracle_selected_window": {
+          "ser": 0.0419921875,
+          "ber": 0.02313232421875,
+          "mse": 0.13021719146850413,
+          "symbol_errors": 344,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.021004624871531347
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.5389404296875,
+          "ber": 0.27313232421875,
+          "mse": 0.6879334974574995,
+          "symbol_errors": 4415,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.010108877183967113
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.541015625,
+          "ber": 0.2740478515625,
+          "mse": 0.6855216432347917,
+          "symbol_errors": 4432,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.010063377869133265
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889101,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04008529112378711,
+        "pilot_pair_coherence": 0.9040072174278467,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11976.336043795553,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": 20.251499922628373,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889102,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.15448874747151276,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0445556640625,
+          "ber": 0.0240478515625,
+          "mse": 0.12972078118083222,
+          "symbol_errors": 365,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.16262882313829788
+        },
+        "oracle_selected_window": {
+          "ser": 0.0426025390625,
+          "ber": 0.02294921875,
+          "mse": 0.12765147178778358,
+          "symbol_errors": 349,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.1629612699468085
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.05712890625,
+          "ber": 0.03094482421875,
+          "mse": 0.16678882925202637,
+          "symbol_errors": 468,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.16048869680851063
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.054443359375,
+          "ber": 0.0294189453125,
+          "mse": 0.16374058571183686,
+          "symbol_errors": 446,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.16094581117021275
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889102,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04029882017154389,
+        "pilot_pair_coherence": 0.8988880470040994,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11957.928976169535,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": 41.73692027112457,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889102,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 0.7308694152412696,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0406494140625,
+          "ber": 0.02203369140625,
+          "mse": 0.13064270991449906,
+          "symbol_errors": 333,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.038494318181818185
+        },
+        "oracle_selected_window": {
+          "ser": 0.04052734375,
+          "ber": 0.0218505859375,
+          "mse": 0.12824464189803586,
+          "symbol_errors": 332,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.03849921630094044
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.4564208984375,
+          "ber": 0.23199462890625,
+          "mse": 0.6504012925328144,
+          "symbol_errors": 3739,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.02181132445141066
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.4571533203125,
+          "ber": 0.2320556640625,
+          "mse": 0.6487661384437,
+          "symbol_errors": 3745,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.021781935736677117
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889102,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04029882017154389,
+        "pilot_pair_coherence": 0.8988880470040994,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11957.928976169535,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": 40.261296217368816,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889102,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 1.3076146946785983,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.04296875,
+          "ber": 0.02362060546875,
+          "mse": 0.13056321504692306,
+          "symbol_errors": 352,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.020983213429256596
+        },
+        "oracle_selected_window": {
+          "ser": 0.041259765625,
+          "ber": 0.022705078125,
+          "mse": 0.12822600424464425,
+          "symbol_errors": 338,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.02102068345323741
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.976318359375,
+          "ber": 0.49859619140625,
+          "mse": 1.7007094282833373,
+          "symbol_errors": 7998,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.0005192274751627269
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.9774169921875,
+          "ber": 0.49896240234375,
+          "mse": 1.7018270580296826,
+          "symbol_errors": 8007,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.0004951396026036314
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889102,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04029882017154389,
+        "pilot_pair_coherence": 0.8988880470040994,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 11957.928976169535,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": 38.65856754864641,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889103,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.10536962640687347,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.045654296875,
+          "ber": 0.02471923828125,
+          "mse": 0.1354639056144703,
+          "symbol_errors": 374,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.16244182180851063
+        },
+        "oracle_selected_window": {
+          "ser": 0.0450439453125,
+          "ber": 0.02459716796875,
+          "mse": 0.13308356425873327,
+          "symbol_errors": 369,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.16254571143617022
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.0604248046875,
+          "ber": 0.03338623046875,
+          "mse": 0.15677349169381102,
+          "symbol_errors": 495,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.15992769281914893
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.058837890625,
+          "ber": 0.032470703125,
+          "mse": 0.15414065485102407,
+          "symbol_errors": 482,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.16019780585106383
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889103,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.044262063850793024,
+        "pilot_pair_coherence": 0.889907279794631,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12003.16056513353,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": -3.4946686928712514,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889103,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 0.13527032580765694,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0455322265625,
+          "ber": 0.02447509765625,
+          "mse": 0.13413718497516336,
+          "symbol_errors": 373,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.0382983934169279
+        },
+        "oracle_selected_window": {
+          "ser": 0.044189453125,
+          "ber": 0.023681640625,
+          "mse": 0.13197885090920924,
+          "symbol_errors": 362,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.03835227272727273
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.0626220703125,
+          "ber": 0.0347900390625,
+          "mse": 0.1694784653738109,
+          "symbol_errors": 513,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.037612656739811914
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.0631103515625,
+          "ber": 0.03472900390625,
+          "mse": 0.16739046719920664,
+          "symbol_errors": 517,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.03759306426332289
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889103,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.044262063850793024,
+        "pilot_pair_coherence": 0.889907279794631,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12003.16056513353,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": -4.970292746627003,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889103,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 0.2155452760561588,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0435791015625,
+          "ber": 0.0240478515625,
+          "mse": 0.13575654424905564,
+          "symbol_errors": 357,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.020969831277834874
+        },
+        "oracle_selected_window": {
+          "ser": 0.0430908203125,
+          "ber": 0.0238037109375,
+          "mse": 0.1337181857031512,
+          "symbol_errors": 353,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.02098053699897225
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.070068359375,
+          "ber": 0.03863525390625,
+          "mse": 0.19719533409319842,
+          "symbol_errors": 574,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.020389045906132237
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.0697021484375,
+          "ber": 0.0386962890625,
+          "mse": 0.19537986461678114,
+          "symbol_errors": 571,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.02039707519698527
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889103,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.044262063850793024,
+        "pilot_pair_coherence": 0.889907279794631,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12003.16056513353,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": -6.5730214153494115,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889104,
+      "schedule": "adjacent_payload",
+      "waiting_samples": 0,
+      "chargeable_frame_samples": 376,
+      "pilot_to_payload_ms": 0.041666666666666664,
+      "estimated_left_relative_error": 0.16792803043873328,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0430908203125,
+          "ber": 0.0238037109375,
+          "mse": 0.13342117691995092,
+          "symbol_errors": 353,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.16287815824468085
+        },
+        "oracle_selected_window": {
+          "ser": 0.041748046875,
+          "ber": 0.0228271484375,
+          "mse": 0.1311695414045326,
+          "symbol_errors": 342,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.16310671542553193
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.0673828125,
+          "ber": 0.03643798828125,
+          "mse": 0.17428053818597639,
+          "symbol_errors": 552,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.15874335106382978
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.0657958984375,
+          "ber": 0.03546142578125,
+          "mse": 0.17209854032856992,
+          "symbol_errors": 539,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.15901346409574468
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889104,
+        "pilot_samples": 256,
+        "guard_samples": 40,
+        "pilot_to_payload_guard_samples": 20,
+        "trailing_guard_samples": 20,
+        "payload_samples": 80,
+        "payload_start_sample": 276,
+        "frame_samples": 376,
+        "payload_fraction": 0.2127659574468085,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04143992656118705,
+        "pilot_pair_coherence": 0.902226247818077,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12000.79472473432,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": -1.1288282936608955,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889104,
+      "schedule": "one_way_reference",
+      "waiting_samples": 1219,
+      "chargeable_frame_samples": 1595,
+      "pilot_to_payload_ms": 2.58125,
+      "estimated_left_relative_error": 0.16949168391762023,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.0421142578125,
+          "ber": 0.02313232421875,
+          "mse": 0.13108005185908908,
+          "symbol_errors": 345,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.038435540752351095
+        },
+        "oracle_selected_window": {
+          "ser": 0.0413818359375,
+          "ber": 0.0228271484375,
+          "mse": 0.12931443128671588,
+          "symbol_errors": 339,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.03846492946708464
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.0616455078125,
+          "ber": 0.0333251953125,
+          "mse": 0.16912499168677414,
+          "symbol_errors": 505,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.03765184169278997
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.0601806640625,
+          "ber": 0.03240966796875,
+          "mse": 0.16724023865704157,
+          "symbol_errors": 493,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.03771061912225705
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889104,
+        "pilot_samples": 256,
+        "guard_samples": 2478,
+        "pilot_to_payload_guard_samples": 1239,
+        "trailing_guard_samples": 1239,
+        "payload_samples": 80,
+        "payload_start_sample": 1495,
+        "frame_samples": 2814,
+        "payload_fraction": 0.028429282160625444,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04143992656118705,
+        "pilot_pair_coherence": 0.902226247818077,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12000.79472473432,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": -2.604452347416647,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    },
+    {
+      "scenario": "CH7",
+      "seed": 889104,
+      "schedule": "serialized_round_trip_feedback",
+      "waiting_samples": 2543,
+      "chargeable_frame_samples": 2919,
+      "pilot_to_payload_ms": 5.339583333333334,
+      "estimated_left_relative_error": 0.18699595424258944,
+      "results": {
+        "oracle_fixed_cp": {
+          "ser": 0.042724609375,
+          "ber": 0.023193359375,
+          "mse": 0.13089782519982984,
+          "symbol_errors": 350,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.020988566289825282
+        },
+        "oracle_selected_window": {
+          "ser": 0.0426025390625,
+          "ber": 0.02325439453125,
+          "mse": 0.12914670289010619,
+          "symbol_errors": 349,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.020991242720109625
+        },
+        "aged_estimate_fixed_cp": {
+          "ser": 0.0579833984375,
+          "ber": 0.03082275390625,
+          "mse": 0.17015795259481067,
+          "symbol_errors": 475,
+          "symbols": 8192,
+          "window_index": 0,
+          "correct_payload_bits_per_elapsed_sample": 0.02065401250428229
+        },
+        "aged_estimate_selected_window": {
+          "ser": 0.05810546875,
+          "ber": 0.031005859375,
+          "mse": 0.16816867181342615,
+          "symbol_errors": 476,
+          "symbols": 8192,
+          "window_index": 1,
+          "correct_payload_bits_per_elapsed_sample": 0.020651336073997946
+        }
+      },
+      "observation": {
+        "kind": "CH7",
+        "seed": 889104,
+        "pilot_samples": 256,
+        "guard_samples": 5126,
+        "pilot_to_payload_guard_samples": 2563,
+        "trailing_guard_samples": 2563,
+        "payload_samples": 80,
+        "payload_start_sample": 2819,
+        "frame_samples": 5462,
+        "payload_fraction": 0.014646649578908825,
+        "sample_rate_hz": 480000,
+        "tx_sample_power": 0.4,
+        "noise_sample_variance": 0.04000000000000001,
+        "pilot_fit_variance": 0.04143992656118705,
+        "pilot_pair_coherence": 0.902226247818077,
+        "pilot_reference_sample": 134.5,
+        "pilot_fit_samples": 230,
+        "pilot_lag_bounds": [
+          -6,
+          20
+        ],
+        "pilot_cfo_ambiguity_hz": 7500.0,
+        "pilot_cfo_capture_interval_hz": [
+          8250.0,
+          15750.0
+        ],
+        "applied_cfo_hz": 12000.79472473432,
+        "applied_cfo_rate_hz_per_s": 0.0,
+        "timing": "common first-path frame origin supplied to all modes",
+        "csi": "receiver pilot-only static signed-lag LS; common transmitter availability is an upper bound",
+        "true": {
+          "common_cfo_hz_at_frame_origin": 12000.0,
+          "common_cfo_rate_hz_per_s": -581.0496684189999,
+          "common_residual_hz_at_payload_start": -4.207181016139056,
+          "lag_bounds": [
+            -6,
+            15
+          ],
+          "source": {
+            "backend": "synthetic",
+            "implementation": "channels.py"
+          }
+        }
+      }
+    }
+  ],
+  "config_sha256": "d8f77acc157e13128d92785204eb34cd29cc11eabc80285efbcec5bfc5db643b"
+}

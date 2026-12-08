@@ -1,0 +1,111 @@
+{
+  "id": "NTN-V2-D-STRONGER-CH6",
+  "baseline_commit": "6aa81fb874ed214c1f49463df91087fdbfaffbee",
+  "upstream_commit": "ab6adf60809e98d3a1127de1934c6933075bff45",
+  "c": {
+    "fft": 16,
+    "cp": 4,
+    "active": [
+      -4,
+      -3,
+      -2,
+      -1,
+      1,
+      2,
+      3,
+      4
+    ],
+    "blocks": 4,
+    "sample_rate_hz": 480000,
+    "channels": [
+      "CH1",
+      "CH4",
+      "CH5",
+      "CH6",
+      "CH7"
+    ],
+    "development_seeds": [
+      780101,
+      780102
+    ],
+    "test_seeds": [
+      781101,
+      781102,
+      781103,
+      781104
+    ],
+    "channel_seed_offset": 1000,
+    "snr_db": [
+      0,
+      10,
+      20
+    ],
+    "pilot_reference_snr_db": 10,
+    "csi": [
+      "oracle",
+      "observed"
+    ],
+    "rx": [
+      "R0",
+      "R1",
+      "R2",
+      "R3",
+      "R4",
+      "R5"
+    ],
+    "candidates_per_family": 8,
+    "bank_seed": 782001,
+    "design_qpsk_frames": 32,
+    "test_qpsk_frames": 256,
+    "bootstrap_draws": 3000,
+    "minimum_absolute_ser_gain": 0.002
+  },
+  "resources": {
+    "calibration_seed": 783001,
+    "validation_seed": 783002,
+    "qpsk_frames": 64,
+    "oversampling": 4,
+    "p99_papr_increase_db": 0.75,
+    "oob_increase_db": 0.25,
+    "relative_expected_energy_error": 1e-10
+  },
+  "d": {
+    "fft": 8,
+    "cp": 2,
+    "active": [
+      -2,
+      -1,
+      1,
+      2
+    ],
+    "blocks": 3,
+    "sample_rate_hz": 480000,
+    "channels": [
+      "CH6"
+    ],
+    "seeds": [
+      786101,
+      786102,
+      786103,
+      786104
+    ],
+    "snr_db": 10,
+    "csi": [
+      "oracle",
+      "observed"
+    ],
+    "rx": [
+      "R4",
+      "R5"
+    ],
+    "iterations": 24,
+    "evaluations_per_problem": 100,
+    "design_qpsk_frames": 64,
+    "test_qpsk_frames": 256,
+    "search_seed": 785900,
+    "families": [
+      "T6",
+      "T8"
+    ]
+  }
+}

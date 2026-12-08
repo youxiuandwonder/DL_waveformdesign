@@ -1,0 +1,18 @@
+{
+  "id":"NTN-V2-AGING-01",
+  "scenarios":["CH5","CH6","CH7"],
+  "independent_seeds":[887101,887102,887103,887104],
+  "grid":{"fft":16,"cp":4,"active":[-4,-3,-2,-1,1,2,3,4],"blocks":4,"sample_rate_hz":480000},
+  "snr_db":10,
+  "payload_words":256,
+  "design_words":64,
+  "height_m":600000,
+  "elevation_deg":50,
+  "earth_radius_m":6371000,
+  "feedback_rate_bps":48000,
+  "feedback_bits":1,
+  "processing_allowance_us":200,
+  "minimum_guard_samples":20,
+  "windows":[[0,0,0,0],[-0.1,0,0,0]],
+  "receiver":"R5"
+}

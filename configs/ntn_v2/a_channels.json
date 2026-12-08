@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "pilot": {
+    "fft_samples": 16,
+    "cp_samples": 4,
+    "active_subcarriers": [-4, -3, -2, -1, 1, 2, 3, 4],
+    "blocks": 4,
+    "sample_rate_hz": 480000
+  },
+  "channels": {
+    "CH0": "synthetic identity",
+    "CH1": "synthetic stationary integer lags [0,2] with unit gain-vector norm",
+    "CH2": "synthetic stationary integer lags [0,2,8] with unit gain-vector norm",
+    "CH3": "CH1 times a +12000 Hz common phase ramp",
+    "CH4": "CH3 plus +180 Hz constant oscillator residual, 0.09 ppm at 2 GHz, phase only",
+    "CH5": "native OpenNTN 2.1.0 TDL-A, 0.1 us profile scale and 50 m/s terminal speed, signed +12000 Hz common phase ramp",
+    "CH6": "native OpenNTN 2.1.0 TDL-A, 10 us profile scale and 50 m/s terminal speed, signed +12000 Hz common phase ramp",
+    "CH7": "synthetic CH2 reference path gains with a +12000 Hz nominal offset and a physically linked local overhead-pass range acceleration term in both carrier phase and signed sinc delay; 600 km circular orbit over nonrotating spherical Earth"
+  },
+  "physics": {
+    "carrier_hz": 2000000000,
+    "satellite_height_m": 600000,
+    "native_elevation_deg": 50,
+    "nominal_satellite_doppler_hz": 12000,
+    "native_terminal_speed_mps": 50
+  },
+  "audit": {
+    "sample_count": 115200,
+    "primary_seeds_by_channel": [701000, 701001, 701002, 701003, 701004, 701005, 701006, 701007],
+    "native_speed_sweep_mps": [0, 3, 20, 50, 100],
+    "native_signed_shift_check_hz": [-12000, 0, 12000],
+    "replay_native_paths": ["CH5", "CH6"],
+    "full_rate_archive_channels": ["CH5"],
+    "extra_archive_stride_samples": 16,
+    "doppler_window": "periodic Hann, no zero padding or mean subtraction; full-rate aligned receive rows [0,N); power sum across columns; both raw and after exact nominal phase derotation; no subtraction of finite-window spectral floor",
+    "doppler_segments": 4,
+    "temporal_lag_samples": [1, 20, 80, 480, 2400, 4800, 12000, 24000, 48000],
+    "coherence_crossing": "first magnitude crossing below 0.5 within measured [0,N/2], with null representing no observed crossing",
+    "pdp_effective_power_fraction": 0.99,
+    "pdp_effective_interval": "equal-tail central interval at the configured fraction, discrete weighted quantiles; additionally give energy outside causal CP window [0,4]",
+    "pdp_window_samples": [20, 480],
+    "interpretation": "Single seed per nominal scenario, paired within each speed sweep and signed-shift check. FFT resolves 4.1667 Hz on full traces and 16.6667 Hz on each quarter. Native residual spectra are finite sum-of-sinusoids realization statistics and are not population Doppler laws. Native paths run independently with the same RNG seed and are validated by projecting them to pinned worker sinc taps. Archive stride is for evidence size only; all metrics use full-rate rows. Native short physical delays can have signed sinc tails beyond causal CP. CH7's common frequency derivative is a chirp, not diffuse UT spread."
+  },
+  "acceptance": {
+    "native_replay_max_relative_error": 2e-10,
+    "native_signed_shift_max_relative_error": 2e-10,
+    "known_static_or_tone_centroid_tolerance_hz": 0.01,
+    "zero_speed_compensated_rms_tolerance_from_window_floor_hz": 0.01,
+    "positive_speed_must_increase_residual_rms_over_floor_hz": 20,
+    "chirp_quarter_centroid_rate_tolerance_hz_per_s": 1
+  }
+}
