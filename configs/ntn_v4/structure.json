@@ -1,0 +1,24 @@
+{
+  "holdout": "parity fold by independently frozen CH6 seed, learn and score in opposite folds",
+  "tx_dims": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "rx_dims": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "resource_seed": 1621700,
+  "resource_words": 1024,
+  "oob_margin_db": 0.25,
+  "papr_margin_db": 0.75,
+  "max_separation_report": 5,
+  "min_t8_sources": 8
+}

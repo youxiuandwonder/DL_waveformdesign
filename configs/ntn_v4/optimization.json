@@ -1,0 +1,98 @@
+{
+  "id": "NTN-V4-OPT-01",
+  "grid": "configs/ntn_v4/grid.json",
+  "v3_reference": "configs/ntn_v2/cd_search.json",
+  "representative_cells": [
+    {
+      "id": "low-static",
+      "delay": 0.1,
+      "doppler": 0,
+      "snr_db": 10
+    },
+    {
+      "id": "delay-static",
+      "delay": 4,
+      "doppler": 0.002,
+      "snr_db": 10
+    },
+    {
+      "id": "short-mobile",
+      "delay": 0.1,
+      "doppler": 0.1,
+      "snr_db": 10
+    },
+    {
+      "id": "dual-stress",
+      "delay": 4,
+      "doppler": 0.1,
+      "snr_db": 10
+    },
+    {
+      "id": "cp-edge",
+      "delay": 1,
+      "doppler": 0.03,
+      "snr_db": 20
+    },
+    {
+      "id": "CH6",
+      "native": "CH6",
+      "snr_db": 10,
+      "development_seeds": {
+        "start": 1476100,
+        "count": 12
+      },
+      "evaluation_seeds": {
+        "start": 1576100,
+        "count": 16
+      }
+    }
+  ],
+  "capped_receivers": [
+    "R0",
+    "R1",
+    "R2",
+    "R3",
+    "R4",
+    "R5"
+  ],
+  "advanced_receivers": [
+    "R1",
+    "R5"
+  ],
+  "pool_weights": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "warm_budgets": [
+    10,
+    30
+  ],
+  "native_budgets": [
+    30,
+    96
+  ],
+  "h2_synthetic_draws": 8,
+  "score_words": 768,
+  "ser_design_words": 128,
+  "resource": {
+    "training_word_count": 64,
+    "audit_word_count": 1024,
+    "training_seed": 1473000,
+    "audit_seed": 1473100,
+    "audit_papr_margin_db": 0.75,
+    "audit_oob_margin_db": 0.25,
+    "optimization_population_slack_db": 0.05
+  },
+  "independent_bootstrap": {
+    "draws": 20000,
+    "seed": 1478000,
+    "alpha": 0.05,
+    "min_effect_absolute_ser": 0.002
+  },
+  "primary_native_contrast": "Paired native CH6 R5 current-H T8 vs best pooled receiver-matched classical/V3 finite-bank baseline trained on independent dev channels, and CP comparison as secondary",
+  "compute_gate": "Bounds: L-BFGS-B continuation and a CP restart with feasible incumbent kept. All metrics map to explored cells without clipped negative values."
+}

@@ -1,0 +1,29 @@
+{
+  "holdout": "independently frozen CH6 seeds; training parity opposite from holdout",
+  "primary": "gain vs rank-matched fixed; 32-mode full reference retention also reported; intervals pointwise not confirmatory after scanning",
+  "operating_point": "CH6 10 dB ideal receive and synchronized; projected teacher uses held T8, predictor uses archived instantaneous H (not H3)",
+  "tx_dims": [
+    0,
+    1,
+    2,
+    4,
+    8
+  ],
+  "rx_dims": [
+    1,
+    2,
+    4,
+    8,
+    16,
+    32
+  ],
+  "resource_seed": 1688100,
+  "resource_words": 1024,
+  "held_resource_seed": 1688200,
+  "held_resource_words": 2048,
+  "oob_margin_db": 0.25,
+  "papr_margin_db": 0.75,
+  "bootstrap_seed": 1688300,
+  "resource_fail_action": "CP fallback at the same Rx rank; no test-based clipping or refit",
+  "neural": "not run: actual H3 not established and current-H proxy performance is not sufficient"
+}

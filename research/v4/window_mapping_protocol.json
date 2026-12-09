@@ -1,0 +1,29 @@
+{
+  "receiver": "R1",
+  "snr_db": 10,
+  "fit_delay_indices": [0, 2, 4],
+  "fit_doppler_indices": [0, 2, 5],
+  "feature_scale_delay": 0.5,
+  "feature_scale_doppler": 0.002,
+  "ridge_coefficient": 0.01,
+  "min_window_coefficient": -0.35,
+  "max_window_coefficient": 0.35,
+  "window_grid_points": 33,
+  "scalar_tolerance": 0.00001,
+  "words_per_draw": 128,
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 1893300,
+  "tests": {
+    "ser_pp_effect_threshold": 0.002,
+    "summary_scope": "fixed held-out q grid, paired stratified physical-channel percentile intervals"
+  },
+  "resource_gate": {
+    "calibration_seed": 128510001,
+    "validation_seed": 128510002,
+    "qpsk_frames": 1024,
+    "oversampling": 4,
+    "relative_expected_energy_error": 1e-10,
+    "p99_papr_increase_db": 0.75,
+    "oob_increase_db": 0.25
+  }
+}

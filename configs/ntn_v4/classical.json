@@ -1,0 +1,58 @@
+{
+  "fft": 16,
+  "cp": 4,
+  "blocks": 4,
+  "active": [
+    -4,
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3,
+    4
+  ],
+  "sample_rate_hz": 480000,
+  "receiver_cap": [
+    "R0",
+    "R2",
+    "R5"
+  ],
+  "snr_db": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "profiles": [
+    "NTN-TDLA100-200",
+    "NTN-TDLC5-200"
+  ],
+  "development": {
+    "seeds": [
+      1450000,
+      1451000
+    ],
+    "count": 12
+  },
+  "evaluation": {
+    "seeds": [
+      1460000,
+      1461000
+    ],
+    "count": 24
+  },
+  "max_doppler_hz": 200,
+  "fit_iters": 20,
+  "fit_snr_db": 15,
+  "words": 128,
+  "resource_words": 2048,
+  "resource_seed": 1550201,
+  "haar_seed": 1550202,
+  "bootstrap_seed": 1550300,
+  "bootstrap_draws": 5000,
+  "resources": {
+    "oob_increment_db": 0.25,
+    "papr_increment_db": 0.75
+  }
+}

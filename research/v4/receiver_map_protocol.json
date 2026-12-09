@@ -1,0 +1,13 @@
+{
+  "words_per_draw": 128,
+  "bootstrap_level": 0.95,
+  "ser_reversal_threshold": 0.002,
+  "raw_pair_example_draw_index": 0,
+  "raw_anomaly_kind": "largest observed broad-receiver SER loss over a narrower support at matched observations",
+  "primary_objective": "unit-covariance MSE",
+  "ser_role": "secondary exploratory paired comparison",
+  "analysis_domain": "all selected OFDM bins over four CP blocks. R5 observes the complete active-bin frame",
+  "timing_scope": "single-thread CPU per-channel fit and dense educational application",
+  "power_reference": "transmitter mean raw-sample energy with unit-covariance QPSK",
+  "not_computed": "other waveform classes and native profiles are outside this Map A/B Grid"
+}

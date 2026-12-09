@@ -1,0 +1,33 @@
+{
+  "protocol_id": "V4-H3-AGE-01",
+  "seeds": {
+    "begin": 1755100,
+    "count": 12
+  },
+  "geometry": "configs/ntn_v2/aging.json",
+  "receiver_cap": "R5",
+  "snr_db": 10,
+  "tx_families": [
+    "T4",
+    "T5",
+    "T8-relaxed"
+  ],
+  "resource_words": 2048,
+  "resource_seed": 1768300,
+  "score_words": 512,
+  "shrink": [
+    0,
+    0.0625,
+    0.125,
+    0.1875,
+    0.25,
+    0.375,
+    0.5,
+    0.75,
+    1
+  ],
+  "spectrum_margin_db": 0.05,
+  "bootstrap_seed": 1768130,
+  "bootstrap_count": 5000,
+  "feedback_index_reserved_bits": 6
+}

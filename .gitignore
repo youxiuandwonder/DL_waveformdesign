@@ -6,3 +6,7 @@ __pycache__/
 # V3 generated evidence stays outside Git object storage.
 /results/ntn_v3/
 /audit_bundle/
+
+# V4 generated maps, optimizer checkpoints and raw datasets.
+/results/ntn_v4/
+/research/v4/__pycache__/
