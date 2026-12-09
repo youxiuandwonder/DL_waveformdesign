@@ -1,0 +1,35 @@
+{
+  "seed_begin": 741000,
+  "native_per_cell": 6,
+  "synthetic_per_cell": 6,
+  "synthetic_cells": [
+    [
+      0.4,
+      0.002
+    ],
+    [
+      1,
+      0.02
+    ],
+    [
+      2.5,
+      0.12
+    ]
+  ],
+  "snr_db": [
+    5,
+    15
+  ],
+  "residual_hz": [
+    0,
+    180,
+    1000
+  ],
+  "bootstrap_seed": 741999,
+  "bootstrap_draws": 5000,
+  "primary_delta_min_ser": 0.01,
+  "training_preamble_samples": 256,
+  "candidate_hz_step": 200,
+  "frequency_grid_radius_steps": 3,
+  "classified": "Exploratory independent realizations; family-wide effects are descriptive."
+}

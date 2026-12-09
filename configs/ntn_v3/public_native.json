@@ -1,0 +1,51 @@
+{
+  "sample_count": 512,
+  "sample_rate_hz": 480000,
+  "seeds": [
+    778100,
+    778101,
+    778102,
+    778103,
+    778104,
+    778105
+  ],
+  "models": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "confirm_models": [
+    "A",
+    "B"
+  ],
+  "carrier_hz": 2000000000,
+  "speed": 50,
+  "delay_s": 0.00001,
+  "height": 600000,
+  "elevation": 50,
+  "common_hz": 12000,
+  "legacy_equality_atol": 5e-13,
+  "scoring": {
+    "fft": 16,
+    "cp": 4,
+    "blocks": 4,
+    "active": [
+      -4,
+      -3,
+      -2,
+      -1,
+      1,
+      2,
+      3,
+      4
+    ],
+    "guard_samples": 96,
+    "snr_db": [
+      0,
+      10,
+      20
+    ],
+    "words": 256
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "carrier_hz": [
+    2000000000,
+    20000000000
+  ],
+  "config_altitude_m": [
+    600000,
+    1200000
+  ],
+  "elevation_deg": [
+    30,
+    50,
+    85
+  ],
+  "rx_csi_age_s": [
+    0.001,
+    0.003,
+    0.01,
+    0.03,
+    0.1,
+    0.3
+  ],
+  "clock_offset_std_s": 0.01,
+  "altitude_std_m": 2000,
+  "oversight": [
+    0,
+    1
+  ],
+  "independent_orbits_per_cell": 16,
+  "seed": 791500,
+  "analysis_samples": 80,
+  "sample_rate_hz": 480000,
+  "subcarrier_spacing_hz": 30000,
+  "timing_quantum_s": 0.0000020833333333333334,
+  "phase_update_interval_s": 0.001
+}

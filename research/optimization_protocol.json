@@ -1,0 +1,30 @@
+{
+  "protocol": "NTN-V3-OPT-01",
+  "reference_config": "configs/ntn_v2/cd_search.json",
+  "confirmation": {
+    "scenario": "CH6",
+    "development_seed_start": 940100,
+    "development_count": 12,
+    "confirmation_seed_start": 941100,
+    "confirmation_count": 24,
+    "cells": [[10, "R5"], [20, "R1"], [20, "R2"]],
+    "csi": "oracle",
+    "confirmatory_family": "T4",
+    "design_words": 1024,
+    "test_words": 2048,
+    "bootstrap_seed": 945100,
+    "bootstrap_draws": 20000,
+    "familywise_alpha": 0.05,
+    "minimum_gain": 0.002
+  },
+  "optimization": {
+    "cases": [["CH4", 950100, 10, "oracle", "R0"], ["CH6", 951100, 10, "oracle", "R5"], ["CH6", 951101, 10, "observed", "R1"]],
+    "families": ["T0", "T1", "T2", "T3", "T4", "T5", "T6", "T7", "T8", "X4"],
+    "budgets": [12, 48, 160],
+    "starts": 3,
+    "search_seed": 952100,
+    "penalty": 4.0,
+    "test_words": 2048,
+    "design_word_counts": [32, 128, 512, 2048]
+  }
+}

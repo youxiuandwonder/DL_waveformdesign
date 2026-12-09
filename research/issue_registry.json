@@ -1,0 +1,339 @@
+{
+  "base_commit": "4b231a121c24a067447f376256f418644acd9219",
+  "status_meaning": "VERIFIED applies only to the documented scope and evidence, not to all proposed regimes.",
+  "issues": [
+    {
+      "id": "PHY-01",
+      "problem": "主实验没有充分覆盖归一化 Doppler 扩展",
+      "implementation": "ntn_v3/channel_study.py",
+      "experiment": "audit_bundle/statistical_results.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "VERIFIED",
+      "scope": "按测得的 DPS/SCS 扫描。原生最大 0.127 来自少数 Ka 条件。"
+    },
+    {
+      "id": "PHY-02",
+      "problem": "原生信道类型、时延分布及速度配置过少",
+      "implementation": "ntn_v3/openntn_public.py",
+      "experiment": "results/ntn_v3/public_link/summary.json",
+      "independent_evidence": "results/ntn_v3/optimization/public-native.json",
+      "status": "VERIFIED",
+      "scope": "公开 A/B/C/D 路径和 CP-OFDM 控制已实际运行。12 个 A/B 实现和历史原生投影精度一致。轨道物理先验以圆轨道反事实补充，缺实测星历。"
+    },
+    {
+      "id": "PHY-03",
+      "problem": "合成 CH7 为固定物理信道，不能提供跨信道泛化证据",
+      "implementation": "ntn_v3/channel_study.py",
+      "experiment": "audit_bundle/statistical_results.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "VERIFIED",
+      "scope": "27 个随机物理抽样有唯一 tap 哈希。固定 CH7 继续作为控制。"
+    },
+    {
+      "id": "SYN-01",
+      "problem": "原生信道名义公共 Doppler 假设精确已知",
+      "implementation": "ntn_v3/channel_study.py",
+      "experiment": "audit_bundle/statistical_results.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "VERIFIED",
+      "scope": "保持真实信道，注入名义频移误差；部署跟踪仍缺专门验证。"
+    },
+    {
+      "id": "SYN-02",
+      "problem": "重复导频估计混合 CFO 与多径相位演化",
+      "implementation": "ntn_v3/channel_study.py",
+      "experiment": "audit_bundle/statistical_results.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "VERIFIED",
+      "scope": "无噪重复相位、真实公共频移和噪声增量分开记录；单独标记 7500 Hz 折叠。"
+    },
+    {
+      "id": "CSI-01",
+      "problem": "长导频静态 LS 模型与时变信道不匹配",
+      "implementation": "ntn_v3/channel_tracking.py",
+      "experiment": "results/ntn_v3/tracking.json",
+      "independent_evidence": "tests/test_v3_tracking_cache.py",
+      "status": "VERIFIED",
+      "scope": "长、短、分段 LS/BEM，加上先验 Wiener、等价 Kalman 和传播到接收机的后验误差协方差。42 原生和 18 合成实现为探索性，不假设时变模型正确。"
+    },
+    {
+      "id": "CSI-02",
+      "problem": "发射端和接收端共同使用旧 CSI",
+      "implementation": "ntn_v3/aging.py",
+      "experiment": "results/ntn_v3/aging/summary.json",
+      "independent_evidence": "results/ntn_v3/aging/verification_controls.json",
+      "status": "VERIFIED",
+      "scope": "固定载荷对比 TX/RX 独立年龄。本地轨道先验尚未验证。"
+    },
+    {
+      "id": "CSI-03",
+      "problem": "老化实验未固定实际载荷信道",
+      "implementation": "ntn_v3/aging.py",
+      "experiment": "results/ntn_v3/aging/summary.json",
+      "independent_evidence": "results/ntn_v3/aging/verification_controls.json",
+      "status": "VERIFIED",
+      "scope": "六个年龄扫描共用载荷 H、分析方式、数据和噪声。"
+    },
+    {
+      "id": "CSI-04",
+      "problem": "极端 SER 的相位失配机制尚未验证",
+      "implementation": "ntn_v3/aging.py",
+      "experiment": "results/ntn_v3/aging/summary.json",
+      "independent_evidence": "results/ntn_v3/aging/verification_controls.json",
+      "status": "VERIFIED",
+      "scope": "CH5 主要为公共相位。CH6 仍存在明显形变及接收失配。"
+    },
+    {
+      "id": "CSI-05",
+      "problem": "老化实验只有四个独立信道，不能估计稳定总体期望",
+      "implementation": "ntn_v3/aging_extension.py",
+      "experiment": "results/ntn_v3/aging_extension/confirmation.json",
+      "independent_evidence": "results/ntn_v3/aging_extension/verification.json",
+      "status": "VERIFIED",
+      "scope": "原有 4 信道扩到每种 20 开发及 16 独立确认信道，并以信道为重采样单位。效应只覆盖规定对照和两种配置。"
+    },
+    {
+      "id": "TX-01",
+      "problem": "T0–T8 每类只有八个随机候选",
+      "implementation": "ntn_v3/optimization_continuous.py",
+      "experiment": "results/ntn_v3/optimization/continuous.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "IMPLEMENTED",
+      "scope": "连续族、跨符号混合和多个搜索预算已跑。各族总体确认未完成。"
+    },
+    {
+      "id": "TX-02",
+      "problem": "各适用发射算子族未显式包含 CP 基础解",
+      "implementation": "ntn_v3/optimization_continuous.py",
+      "experiment": "results/ntn_v3/optimization/continuous.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "VERIFIED",
+      "scope": "T0–T8 显式 CP 起点与回退。确认试验也保留 CP。"
+    },
+    {
+      "id": "TX-03",
+      "problem": "固定、动态、联合及接收能力收益尚未充分分离",
+      "implementation": "ntn_v3/mechanism_native.py",
+      "experiment": "results/ntn_v3/mechanism_native/results.json",
+      "independent_evidence": "results/ntn_v3/phase4-statistics.json",
+      "status": "VERIFIED",
+      "scope": "相同接收支撑、匹配 CP 和固定候选下拆分联合与分步。108 信道的因果 TX 对最强开发固定波形比较作为独立反驳。"
+    },
+    {
+      "id": "TX-04",
+      "problem": "T4/T5 原生信道收益未进行独立复验",
+      "implementation": "ntn_v3/mechanism_native.py",
+      "experiment": "results/ntn_v3/mechanism_native/results.json",
+      "independent_evidence": "results/ntn_v3/phase4-statistics.json",
+      "status": "VERIFIED",
+      "scope": "T4 对 CP 三项独立抽样确认。T5 在另 24 个原生 CH6 下对 R0-first 的匹配 R4 分步基线确认。全局固定差异很小。"
+    },
+    {
+      "id": "TX-05",
+      "problem": "主要固定发射收益来自合成信道",
+      "implementation": "ntn_v3/mechanism_fixed_check.py",
+      "experiment": "results/ntn_v3/mechanism_fixed_check/results.json",
+      "independent_evidence": "results/ntn_v3/phase4-statistics.json",
+      "status": "VERIFIED",
+      "scope": "比较开发集真值选固定与 plug-in 选固定。所测合成区域迟滞 T4 相对强固定劣化，原生 Oracle 收益边界已登记。"
+    },
+    {
+      "id": "OPT-01",
+      "problem": "E4 搜索预算与问题维度严重不匹配",
+      "implementation": "ntn_v3/optimization_continuous.py",
+      "experiment": "results/ntn_v3/optimization/continuous.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "IMPLEMENTED",
+      "scope": "C 网格上按 12/48/160 预算多起点，密集族搜索仍有限。"
+    },
+    {
+      "id": "OPT-02",
+      "problem": "E4 所有非平凡问题均耗尽迭代预算",
+      "implementation": "ntn_v3/optimization_continuous.py",
+      "experiment": "results/ntn_v3/optimization/continuous.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "scope": "大维可行参考尚无一致收敛或全球性证书。"
+    },
+    {
+      "id": "OPT-03",
+      "problem": "E4 小网格与 C 主网格物理条件不同",
+      "implementation": "ntn_v3/optimization_continuous.py",
+      "experiment": "results/ntn_v3/optimization/continuous.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "VERIFIED",
+      "scope": "三项代表性 E4 搜索采用 V2 C 网格。"
+    },
+    {
+      "id": "OPT-04",
+      "problem": "缺少充分的梯度、驻点及优化预算收敛证据",
+      "implementation": "ntn_v3/optimization_continuous.py",
+      "experiment": "results/ntn_v3/optimization/continuous.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "IMPLEMENTED",
+      "scope": "实梯度及驻点残差提供诊断。密集和非光滑目标仍有停止误差。"
+    },
+    {
+      "id": "DICT-01",
+      "problem": "V1 发射与接收字典共用 K",
+      "implementation": "research/protocol.md",
+      "experiment": "",
+      "independent_evidence": "",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "scope": "K_tx 与 K_rx 的正式二维研究依赖部署条件下的独立优势。"
+    },
+    {
+      "id": "DICT-02",
+      "problem": "字典开发信道数量过少",
+      "implementation": "research/protocol.md",
+      "experiment": "",
+      "independent_evidence": "",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "scope": "正式字典扩样与主子空间稳定性研究由同一门槛控制。"
+    },
+    {
+      "id": "AI-01",
+      "problem": "Hypernetwork 的有效学习对象尚未确定",
+      "implementation": "ntn_v3/replay_v1.py",
+      "experiment": "results/ntn_v3/v1-622203.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "scope": "历史模型输出行为复核，暂无新学习目标的实证动机。"
+    },
+    {
+      "id": "AI-02",
+      "problem": "训练目标主要为教师系数 MSE",
+      "implementation": "ntn_v3/replay_v1.py",
+      "experiment": "results/ntn_v3/v1-622203.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "scope": "仅复核原模型，正式训练及通信目标对照因门槛未启动。"
+    },
+    {
+      "id": "AI-03",
+      "problem": "长时延失败尚未进行机理分析",
+      "implementation": "ntn_v3/replay_v1.py",
+      "experiment": "results/ntn_v3/v1-622203.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "VERIFIED",
+      "scope": "匹配历史计数。系数相位替换效果远大于仅换幅度。"
+    },
+    {
+      "id": "AI-04",
+      "problem": "缺少固定窗、鲁棒接收和模型驱动对照",
+      "implementation": "ntn_v3/aging_extension.py",
+      "experiment": "results/ntn_v3/aging_extension/confirmation.json",
+      "independent_evidence": "results/ntn_v3/aging_extension/verification.json",
+      "status": "IMPLEMENTED",
+      "scope": "同窗解析、因果一位反馈、Wiener/Kalman 和条件 LMMSE 已比较。完整学习算法的新训练因前置实证不足未开始。"
+    },
+    {
+      "id": "AI-05",
+      "problem": "独立训练信道过少、缺少未见场景",
+      "implementation": "research/protocol.md",
+      "experiment": "",
+      "independent_evidence": "",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "scope": "未训练新模型，旧训练集覆盖局限仍在。"
+    },
+    {
+      "id": "ORTH-01",
+      "problem": "发射正交性、传播后正交性、接收符号解耦尚未系统比较",
+      "implementation": "ntn_v3/orthogonality_controls.py",
+      "experiment": "results/ntn_v3/orthogonality/results.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "VERIFIED",
+      "scope": "固定发射协方差/子空间、右酉基变化和严格发射正交路径。匹配局部/完整 LMMSE 和精确解耦干预。在当前有限诊断的范围内成立。"
+    },
+    {
+      "id": "STAT-01",
+      "problem": "大量比较复用少量信道",
+      "implementation": "ntn_v3/optimization_confirmation.py",
+      "experiment": "results/ntn_v3/optimization/native-confirmation.json",
+      "independent_evidence": "results/ntn_v3/optimization/independent-statistics.json",
+      "status": "VERIFIED",
+      "scope": "24 个新独立信道作为配对统计单元。"
+    },
+    {
+      "id": "STAT-02",
+      "problem": "探索性扫描与确认性检验尚未完全分离",
+      "implementation": "ntn_v3/optimization_confirmation.py",
+      "experiment": "results/ntn_v3/optimization/native-confirmation.json",
+      "independent_evidence": "results/ntn_v3/optimization/independent-statistics.json",
+      "status": "VERIFIED",
+      "scope": "12 个开发和 24 个确认种子分开。只有 T4 对 CP 的三项比较为确认性。"
+    },
+    {
+      "id": "STAT-03",
+      "problem": "部分结果的统计精度不足",
+      "implementation": "ntn_v3/mechanism_zoom.py",
+      "experiment": "results/ntn_v3/mechanism_zoom/results.json",
+      "independent_evidence": "results/ntn_v3/mechanism_zoom/independent-verification.json",
+      "status": "INSUFFICIENT_EVIDENCE",
+      "scope": "追加独立 24 信道的时延边界复验。区间仍跨最小效应界，未声明单调阈值。"
+    },
+    {
+      "id": "AUDIT-01",
+      "problem": "关键运行时数学对象没有完整保存",
+      "implementation": "audit/evidence.py",
+      "experiment": "audit_bundle/manifest.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "IMPLEMENTED",
+      "scope": "数百个实际中间对象。全格点运行矩阵覆盖不完整。"
+    },
+    {
+      "id": "AUDIT-02",
+      "problem": "外部审计无法独立重构通信链路",
+      "implementation": "audit/independent_reference.py",
+      "experiment": "audit_bundle/key_cases.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "VERIFIED",
+      "scope": "仅使用标准库、NumPy、SciPy 重构。"
+    },
+    {
+      "id": "AUDIT-03",
+      "problem": "结果评价缺少自动机理诊断",
+      "implementation": "audit/anomalies.py",
+      "experiment": "audit_bundle/anomaly_registry.json",
+      "independent_evidence": "results/ntn_v3/aging/verification_controls.json",
+      "status": "IMPLEMENTED",
+      "scope": "在归档案例中自动执行机制干预。部分比较依赖生产优化重跑。"
+    },
+    {
+      "id": "REPRO-01",
+      "problem": "公开仓库依赖私有上游仓库",
+      "implementation": "ntn_v3/openntn_public.py",
+      "experiment": "results/ntn_v3/optimization/public-native.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "IMPLEMENTED",
+      "scope": "独立审计无私有依赖，公共 OpenNTN 投影对 12 个历史 A/B 达到 3.2e−16。V1/V2 完整原生成仍需要私有和确切版本。"
+    },
+    {
+      "id": "REPRO-02",
+      "problem": "大型二进制实验文件直接进入 Git",
+      "implementation": ".gitignore",
+      "experiment": "audit_bundle/manifest.json",
+      "independent_evidence": "audit_bundle/verification_report.json",
+      "status": "IMPLEMENTED",
+      "scope": "新大件不进入 Git。历史大件保留。"
+    },
+    {
+      "id": "REPRO-03",
+      "problem": "协议与结果的提交顺序缺少独立时间证据",
+      "implementation": "research/protocol.md",
+      "experiment": "research/optimization_protocol.json",
+      "independent_evidence": "",
+      "status": "BLOCKED",
+      "scope": "本地可验证哈希与流程记录，缺独立时间见证。"
+    },
+    {
+      "id": "LIT-01",
+      "problem": "尚未建立完整的研究文献证据体系",
+      "implementation": "research/search_log.csv",
+      "experiment": "research/evidence.xlsx",
+      "independent_evidence": "",
+      "status": "IMPLEMENTED",
+      "scope": "15 项源记录覆盖有限字母、延迟 CSIT、双选择、复杂度、估计与学习。明确作者结果、引用访问级别和当前边界。"
+    }
+  ]
+}

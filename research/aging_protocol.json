@@ -1,0 +1,33 @@
+{
+  "id": "NTN-V3-AGING-01",
+  "registered_scope": "Paired historical replay and exploratory native CSI timing study",
+  "fixed_native_seeds": [
+    940101,
+    940102,
+    940103,
+    940104,
+    940105,
+    940106,
+    940107,
+    940108,
+    940109,
+    940110,
+    940111,
+    940112,
+    940113,
+    940114,
+    940115,
+    940116
+  ],
+  "bootstrap_draws": 10000,
+  "bootstrap_seed": 45311,
+  "smallest_meaningful_ser_delta": 0.01,
+  "independent_unit": "native physical channel seed",
+  "primary_fixed_comparison": "paired SER loss from stale RX versus fresh RX with fixed CP at round-trip age",
+  "interval": "seed-paired percentile bootstrap 95%, separately per channel kind, exploratory",
+  "tolerances": {
+    "stored_ser": 1e-12,
+    "matrix": 1e-10
+  },
+  "stop_rule": "fixed sample count, no sample enlargement based on observed estimate"
+}

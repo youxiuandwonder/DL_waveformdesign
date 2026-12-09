@@ -1,0 +1,18 @@
+{
+  "id": "NTN-V3-MECH-FIXED-CHECK-01",
+  "boundary_config": "configs/ntn_v3/mechanism_boundary.json",
+  "development_start": 977100,
+  "development_count_per_cell": 8,
+  "assessment_start": 979100,
+  "assessment_count_per_cell": 12,
+  "snr_db": 15,
+  "caps": ["R4c", "R5"],
+  "design_words": 512,
+  "score_words": 2048,
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 981100,
+  "resource_seed": 981200,
+  "threshold": 0.002,
+  "main_comparisons": ["lagged T4 vs true-label global fixed at R4c", "lagged T4 vs true-label global fixed at R5"],
+  "scope": "fresh synthetic draws, prior candidate families, development labels use the true channel given a pilot-fitted RX"
+}

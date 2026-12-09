@@ -1,0 +1,14 @@
+{
+  "protocol": "NTN-V3-OPT-SER-01",
+  "reference_config": "configs/ntn_v2/cd_search.json",
+  "scenario": "CH6",
+  "seed": 953100,
+  "snr_db": 10,
+  "csi": "oracle",
+  "receiver": "R5",
+  "families": ["T0", "T4", "T8"],
+  "prefix_sizes": [32, 128, 512, 2048],
+  "held_words": 8192,
+  "penalty": 4.0,
+  "iterations": 64
+}

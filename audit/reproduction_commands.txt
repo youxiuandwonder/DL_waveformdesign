@@ -1,0 +1,13 @@
+# Standalone commands from inside audit_bundle. Requires Python 3.12, NumPy and SciPy.
+OPENBLAS_NUM_THREADS=1 python -I public_replay.py
+OPENBLAS_NUM_THREADS=1 python -I independent_statistics.py native_confirmation_counts.json --output native_recheck.json
+OPENBLAS_NUM_THREADS=1 python -I phase4_statistics.py phase4_native_counts.json phase4_synthetic_counts.json --output phase4_recheck.json
+
+# Full WSL source pipeline. The historical experiments use the pinned private adapter.
+cd /home/alan/waveform-ml
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 pixi run --locked python -B -m research.run_all
+OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 pixi run --locked python -B -m research.run_all --assemble-only
+
+# Public OpenNTN projection and CP-OFDM link controls, with the independently installed public packages.
+python -m ntn_v3.public_native_checks
+python -m ntn_v3.public_link

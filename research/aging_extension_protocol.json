@@ -1,0 +1,93 @@
+{
+  "id": "NTN-V3-AGING-EXT-01",
+  "design": "fixed-native-payload, independent physical seeds; chronological causal pilot acquisition and separate development/confirmation",
+  "development_seeds": [
+    963101,
+    963102,
+    963103,
+    963104,
+    963105,
+    963106,
+    963107,
+    963108,
+    963109,
+    963110,
+    963111,
+    963112,
+    963113,
+    963114,
+    963115,
+    963116,
+    963117,
+    963118,
+    963119,
+    963120
+  ],
+  "confirmation_seeds": [
+    968101,
+    968102,
+    968103,
+    968104,
+    968105,
+    968106,
+    968107,
+    968108,
+    968109,
+    968110,
+    968111,
+    968112,
+    968113,
+    968114,
+    968115,
+    968116
+  ],
+  "scenario_seed_offset": {
+    "CH5": 0,
+    "CH6": 1000
+  },
+  "kinds": [
+    "CH5",
+    "CH6"
+  ],
+  "snr_db": 10,
+  "primary_age": "adjacent_payload",
+  "primary_metric": "paired empirical hard SER on fixed CP with fresh receive pilot",
+  "primary_comparison": "conditional moment LMMSE versus static plug-in LMMSE, separately per kind",
+  "secondary_comparisons": [
+    "round-trip RX conditional static versus static",
+    "round-trip RX conditional phase extrapolation versus uncorrected static",
+    "receiver-only partial out of feedback loss",
+    "prior static TX versus timely TX adaptation with same fresh receiver"
+  ],
+  "minimum_meaningful_ser_change": 0.01,
+  "bootstrap_seed": 923001,
+  "bootstrap_draws": 20000,
+  "confidence_policy": "primary family of two channel identities uses 97.5% paired percentile intervals (Bonferroni two bilateral tests; descriptive, prespecified n); secondary 95% paired intervals are exploratory",
+  "hard_stop": "fixed 16 confirmation physical seeds per kind; no extension conditional on results",
+  "estimator": {
+    "neighbor_features": [
+      "log noise-normalized pilot residual variance",
+      "full-pilot versus late half-pilot operator alignment"
+    ],
+    "feature_bandwidth": 1.5,
+    "minimum_feature_scale": [
+      0.15,
+      0.05
+    ],
+    "weight_floor_fraction": 0.25,
+    "training_prior": "zero-mean unit-power proper complex symbols, finite conditional affine error mixture from developer channels",
+    "error_models": [
+      "static_LS",
+      "two_snapshot_phase"
+    ]
+  },
+  "payload_words": 256,
+  "design_words": 64,
+  "evidence_seed_count_per_kind": 4,
+  "native_orbit_scope": "fixed native nominal frequency shared by all methods; no real or simulator-provided ephemeris uncertainty trajectory",
+  "sources": [
+    "configs/ntn_v2/aging.json",
+    "configs/ntn_v2/cd_search.json"
+  ],
+  "pilot_noise_pairing": "independent AWGN between separate pilot locations in a physical path; shared within each location across counterfactual methods; same raw payload AWGN for every policy"
+}

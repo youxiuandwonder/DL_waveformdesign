@@ -2,3 +2,7 @@
 __pycache__/
 *.py[cod]
 .pytest_cache/
+
+# V3 generated evidence stays outside Git object storage.
+/results/ntn_v3/
+/audit_bundle/

@@ -1,0 +1,18 @@
+{
+  "fractions": [
+    0,
+    0.125,
+    0.25,
+    0.5,
+    0.75,
+    0.875,
+    1
+  ],
+  "decision_baseline": "right unitary preserving sample-domain transmit covariance",
+  "tx_expected_energy_rtol": 1e-10,
+  "resource_screen_seed": 993139,
+  "resource_frames": 2048,
+  "c_papr_increase_db": 0.75,
+  "c_oob_increase_db": 0.25,
+  "trace_invariance_atol": 2e-11
+}

@@ -1,0 +1,29 @@
+{
+  "id": "NTN-V3-MECH-ZOOM-01",
+  "grid": "configs/ntn_v2/cd_search.json",
+  "delay_extent_cp": [0.4, 1.25, 1.75, 2.5],
+  "rms_path_doppler_over_scs": [0.002],
+  "snr_db": [15],
+  "receivers": ["R4c"],
+  "training_seed_start": 974100,
+  "training_count": 12,
+  "new_paired_seed_start": 975100,
+  "new_paired_count": 24,
+  "old_end_to_payload_samples": 3840,
+  "recent_pilot_rows": 72,
+  "pilot_guard_samples": 24,
+  "lag_bounds": [-6, 16],
+  "design_words": 512,
+  "score_words": 2048,
+  "bootstrap_draws": 20000,
+  "bootstrap_seed": 976100,
+  "resource_seed": 976200,
+  "resource_words": 1024,
+  "threshold": 0.002,
+  "main_comparisons": [
+    "fresh oracle adaptation gain over both same-condition and global fixed in extent 2.5",
+    "paired difference of these gains between extent 2.5 and extent 0.4"
+  ],
+  "familywise_alpha": 0.05,
+  "scope": "synthetic subdivision of prior boundary; each seed reused across the four counterfactual delay extents only"
+}
