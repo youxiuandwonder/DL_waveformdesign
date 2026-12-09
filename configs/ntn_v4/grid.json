@@ -1,0 +1,58 @@
+{
+  "delay": [
+    0.1,
+    0.5,
+    1,
+    2,
+    4
+  ],
+  "doppler": [
+    0,
+    0.002,
+    0.01,
+    0.03,
+    0.1,
+    0.2
+  ],
+  "snr_db": [
+    0,
+    10,
+    20,
+    30
+  ],
+  "sample_rate_hz": 480000,
+  "n_fft": 16,
+  "n_cp": 4,
+  "active_bins": [
+    -4,
+    -3,
+    -2,
+    -1,
+    1,
+    2,
+    3,
+    4
+  ],
+  "symbols": 4,
+  "seeds": {
+    "development_base": 1104000,
+    "evaluation_base": 1204000
+  },
+  "draws": {
+    "development": 12,
+    "evaluation": 24
+  },
+  "target_definition": {
+    "delay": "continuous path power p99 delay / T_CP",
+    "doppler": "path-power-weighted RMS spread / subcarrier spacing",
+    "scoring": "Separate pulses/data/noise hashes and paired observations. Each physical draw can be scored at all SNR points."
+  },
+  "bootstrap": {
+    "seed": 1314000,
+    "draws": 5000
+  },
+  "primary_effect_threshold": [
+    0.002,
+    0.01
+  ]
+}
