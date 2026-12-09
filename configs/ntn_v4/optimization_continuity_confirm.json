@@ -1,0 +1,46 @@
+{
+  "id": "NTN-V4-T8-CONTINUITY-CONFIRM-01",
+  "source_report": "results/ntn_v4/optimization_row_reports/CH6-R5.json",
+  "source_report_sha256": "51a1ed627e6876b1427e52c6771f0262ddae66634acd8b27a1c8d24fb6c9e63e",
+  "source_fit_signature": "c7f831691f1b833742ae0d4581b4fe173dc4ccc751b60c93f0463e99eee9714a",
+  "source_optimization_protocol": "configs/ntn_v4/optimization.json",
+  "source_optimization_protocol_sha256": "5bbaae079823a1258d31bb63cb695d14486479704db991c00b9dbd37e2c5b9ea",
+  "native": "CH6",
+  "rx": "R5",
+  "synchronization": "ideal common Doppler, time, and receiver current H",
+  "snr_db": 10,
+  "frozen_baseline": "Haar-frame-fixed",
+  "channel_first_seed": 1686100,
+  "channel_count": 24,
+  "symbol_words": 768,
+  "resource_training_seed": 1687100,
+  "resource_evaluation_seed": 1687200,
+  "resource_training_words": 2048,
+  "resource_evaluation_words": 8192,
+  "boundary_ratios": [
+    0,
+    0.125,
+    0.25,
+    0.4,
+    0.55,
+    0.7,
+    0.85,
+    1
+  ],
+  "two_frame_training_buffer_db": 0.075,
+  "two_frame_max_oob_db_increase": 0.25,
+  "two_frame_max_p99_papr_db_increase": 0.75,
+  "dense_budget": [
+    30,
+    96
+  ],
+  "cp_restart_budget": 30,
+  "bootstrap": {
+    "seed": 1687300,
+    "draws": 20000,
+    "alpha": 0.05,
+    "min_effect_absolute_ser": 0.002
+  },
+  "primary": "Fixed baseline minus detected SER, paired physical seed, CP fallback at held-out final resource failure, strongest fixed endpoint used at isolated-frame T8 failure. Primary above minimum when lower 95% limit exceeds .002. One registered contrast.",
+  "control": "CP reference and resource sensitivity are secondary. Use archived V4 development candidates and device, no retraining. Current-H selection minimizes profiled MSE, never reads scored payload words. Independent spectral words are used once as a pass/fallback rule."
+}
