@@ -1,0 +1,278 @@
+{
+  "tasks": [
+    {
+      "id": "freeze",
+      "state": "COMPLETE",
+      "artifact": "research/v4/prior_hypotheses.json",
+      "depends_on": []
+    },
+    {
+      "id": "v3_evidence",
+      "state": "COMPLETE",
+      "depends_on": [
+        "freeze"
+      ],
+      "module": "ntn_v4.evidence_bundle",
+      "args": [
+        "--archive",
+        "results/ntn_v4/evidence_v3.tar.gz"
+      ],
+      "source": [
+        "ntn_v4/evidence_bundle.py",
+        "ntn_v4/evidence_cases.py",
+        "ntn_v4/evidence_replay.py",
+        "audit/independent_reference.py"
+      ],
+      "outputs": [
+        "results/ntn_v4/evidence_v3/claim_index.json",
+        "results/ntn_v4/evidence_v3/manifest.json",
+        "results/ntn_v4/evidence_v3/verification.json",
+        "results/ntn_v4/evidence_v3.tar.gz"
+      ]
+    },
+    {
+      "id": "classical",
+      "state": "COMPLETE",
+      "module": "ntn_v4.classical_benchmark",
+      "outputs": [
+        "results/ntn_v4/classical_benchmark.json",
+        "results/ntn_v4/classical_verification.json",
+        "results/ntn_v4/classical_cases/*.npz",
+        "results/ntn_v4/classical_cases/*.json"
+      ],
+      "source": [
+        "ntn_v4/waveforms.py",
+        "ntn_v4/classical_benchmark.py",
+        "configs/ntn_v4/classical.json",
+        "ntn_v4/standard_profiles.py",
+        "ntn_v4/audit_classical.py",
+        "ntn_v3/public_native_checks.py",
+        "audit/independent_reference.py"
+      ],
+      "depends_on": [
+        "freeze"
+      ],
+      "audit_module": "ntn_v4.audit_classical"
+    },
+    {
+      "id": "nonlinear",
+      "state": "COMPLETE",
+      "module": "ntn_v4.nonlinear_controls",
+      "depends_on": [
+        "freeze"
+      ],
+      "source": [
+        "ntn_v4/nonlinear_controls.py",
+        "ntn_v4/standard_profiles.py",
+        "ntn_v4/waveforms.py"
+      ],
+      "outputs": [
+        "results/ntn_v4/nonlinear_controls.json"
+      ]
+    },
+    {
+      "id": "maps_ab",
+      "state": "COMPLETE",
+      "depends_on": [
+        "freeze"
+      ],
+      "module": "ntn_v4.receiver_map",
+      "audit_module": "ntn_v4.receiver_map_audit",
+      "source": [
+        "ntn_v4/receiver_map.py",
+        "ntn_v4/receiver_map_audit.py",
+        "ntn_v4/physical_grid.py",
+        "configs/ntn_v4/grid.json",
+        "research/v4/receiver_map_protocol.json"
+      ],
+      "outputs": [
+        "results/ntn_v4/map_distortion.json",
+        "results/ntn_v4/map_receiver_headroom.json",
+        "results/ntn_v4/receiver_map_seed_data.json",
+        "results/ntn_v4/receiver_map_raw_index.json",
+        "results/ntn_v4/receiver_map_independent_audit.json",
+        "results/ntn_v4/receiver_map_cases/*.npz",
+        "results/ntn_v4/receiver_map_cases/*.json"
+      ]
+    },
+    {
+      "id": "h0_h1_h2",
+      "state": "COMPLETE",
+      "depends_on": [
+        "freeze"
+      ],
+      "module": "ntn_v4.optimization",
+      "source": [
+        "ntn_v4/optimization.py",
+        "ntn_v4/optimization_fit.py",
+        "ntn_v4/waveforms.py",
+        "ntn_v4/physical_grid.py",
+        "configs/ntn_v4/optimization.json",
+        "configs/ntn_v4/grid.json",
+        "configs/ntn_v2/cd_search.json",
+        "ntn_v4/optimization_audit.py"
+      ],
+      "outputs": [
+        "results/ntn_v4/optimization_headroom.json",
+        "results/ntn_v4/optimization_evidence/cases/*.npz",
+        "results/ntn_v4/optimization_evidence/cases/*.json",
+        "results/ntn_v4/optimization_native_independent_audit.json",
+        "results/ntn_v4/map_fixed_gain.json",
+        "results/ntn_v4/map_statistical_gain.json",
+        "results/ntn_v4/map_instantaneous_gain.json",
+        "results/ntn_v4/map_cross_receiver.json",
+        "results/ntn_v4/pareto_performance_complexity.json"
+      ],
+      "audit_module": "ntn_v4.optimization_audit"
+    },
+    {
+      "id": "structure_transfer",
+      "state": "COMPLETE",
+      "depends_on": [
+        "h0_h1_h2"
+      ],
+      "module": "ntn_v4.operator_structure",
+      "source": [
+        "ntn_v4/operator_structure.py",
+        "configs/ntn_v4/structure.json",
+        "ntn_v4/waveforms.py"
+      ],
+      "outputs": [
+        "results/ntn_v4/operator_structure.json",
+        "results/ntn_v4/map_effective_dimension.json",
+        "results/ntn_v4/structure_cases/*.npz",
+        "results/ntn_v4/structure_cases/*.json"
+      ]
+    },
+    {
+      "id": "dimension_and_mapping",
+      "state": "COMPLETE",
+      "depends_on": [
+        "structure_transfer"
+      ],
+      "module": "ntn_v4.window_mapping",
+      "source": [
+        "ntn_v4/window_mapping.py",
+        "ntn_v4/physical_grid.py",
+        "research/v4/window_mapping_protocol.json"
+      ],
+      "outputs": [
+        "results/ntn_v4/window_mapping.json",
+        "results/ntn_v4/window_mapping_cases/*.npz"
+      ]
+    },
+    {
+      "id": "practical_h3",
+      "state": "COMPLETE",
+      "depends_on": [
+        "h0_h1_h2"
+      ],
+      "module": "ntn_v4.h3_controls",
+      "source": [
+        "ntn_v4/h3_controls.py",
+        "configs/ntn_v4/h3.json",
+        "configs/ntn_v2/aging.json",
+        "configs/ntn_v4/grid.json",
+        "ntn_v3/aging.py",
+        "ntn_v3/aging_native.py"
+      ],
+      "outputs": [
+        "results/ntn_v4/h3_controls/summary.json",
+        "results/ntn_v4/h3_controls/cases/*.npz",
+        "results/ntn_v4/map_observation_penalty.json"
+      ]
+    },
+    {
+      "id": "native_repair_confirmation",
+      "state": "COMPLETE",
+      "depends_on": [
+        "h0_h1_h2"
+      ],
+      "source": [
+        "configs/ntn_v4/optimization_continuity_confirm.json",
+        "ntn_v4/optimization_continuity_confirm.py",
+        "ntn_v4/optimization_fit.py",
+        "ntn_v4/optimization_continuity.py"
+      ],
+      "outputs": [
+        "results/ntn_v4/optimization_continuity_confirm/confirmation.json",
+        "results/ntn_v4/optimization_continuity_confirm/independent_resource_audit.json",
+        "results/ntn_v4/optimization_continuity_confirm/cases/*.npz",
+        "results/ntn_v4/optimization_continuity_confirm/cases/*.json"
+      ],
+      "module": "ntn_v4.optimization_continuity_confirm",
+      "audit_module": "ntn_v4.optimization_continuity_confirm",
+      "audit_args": [
+        "--audit-only"
+      ]
+    },
+    {
+      "id": "h3_q_error",
+      "state": "COMPLETE",
+      "module": "ntn_v4.h3_feature_error",
+      "source": [
+        "ntn_v4/h3_feature_error.py",
+        "ntn_v4/physical_grid.py",
+        "ntn_v4/window_mapping.py"
+      ],
+      "outputs": [
+        "results/ntn_v4/h3_q_error.json"
+      ],
+      "depends_on": [
+        "dimension_and_mapping"
+      ]
+    },
+    {
+      "id": "oracle_compact_comparison",
+      "state": "COMPLETE",
+      "depends_on": [
+        "structure_transfer",
+        "native_repair_confirmation"
+      ],
+      "next": "Repeat Tx/Rx rank controls on newly confirmed feasible repaired T8 operators, compare prior, PCA and fitted compact selector versus classical interpolation; conditionally decide neural.",
+      "module": "ntn_v4.oracle_compact",
+      "args": [
+        "--bundle",
+        "results/ntn_v4/evidence_v4_confirmation"
+      ],
+      "source": [
+        "ntn_v4/oracle_compact.py",
+        "ntn_v4/operator_structure.py",
+        "configs/ntn_v4/oracle_compact.json"
+      ],
+      "outputs": [
+        "results/ntn_v4/oracle_compact_comparison.json"
+      ]
+    },
+    {
+      "id": "final_audit",
+      "state": "COMPLETE",
+      "depends_on": [
+        "v3_evidence",
+        "classical",
+        "maps_ab",
+        "h0_h1_h2",
+        "structure_transfer",
+        "dimension_and_mapping",
+        "practical_h3",
+        "native_repair_confirmation",
+        "oracle_compact_comparison",
+        "h3_q_error"
+      ],
+      "module": "ntn_v4.evidence_v4_index",
+      "args": [
+        "--archive",
+        "results/ntn_v4/evidence_v4.tar.gz"
+      ],
+      "source": [
+        "ntn_v4/evidence_v4_index.py",
+        "ntn_v4/evidence_replay.py"
+      ],
+      "outputs": [
+        "results/ntn_v4/evidence_v4/claim_index.json",
+        "results/ntn_v4/evidence_v4/verification.json",
+        "results/ntn_v4/evidence_v4.tar.gz"
+      ]
+    }
+  ]
+}
